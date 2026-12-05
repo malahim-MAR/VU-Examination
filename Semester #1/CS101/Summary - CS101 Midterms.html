@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Midterm Study — CS101</title>
+<style>
+:root{
+  --bg:#F7F4EC; --surface:#FBF9F3; --text:#343434; --text2:#77736C;
+  --border:#E5E0D5; --accent:#8B795E; --hl:#EFE8D8;
+  --radius:10px; --serif:Georgia,'Iowan Old Style','Palatino Linotype',serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+  --fs:20px; --lh:1.8; --maxw:760px; --font:var(--serif);
+}
+:root[data-theme="sepia"]{ --bg:#EDE2CC; --surface:#F5ECDA; --text:#4A3C2A; --text2:#8A7A62; --border:#DCCBA8; --accent:#A9752F; --hl:#E6D5AE; }
+:root[data-theme="grey"]{ --bg:#E8E9EA; --surface:#F2F3F4; --text:#36393C; --text2:#767B80; --border:#D4D6D8; --accent:#5B6670; --hl:#DCE0E3; }
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme]){ --bg:#1E1C18; --surface:#262420; --text:#E8E3D8; --text2:#A39C8C; --border:#3A362E; --accent:#C9AD82; --hl:#3A3326; color-scheme:dark; }
+}
+*{box-sizing:border-box;}
+html,body{height:100%;margin:0;}
+body{
+  background:var(--bg); color:var(--text); font-family:var(--sans);
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+button{font-family:inherit;cursor:pointer;}
+.app{display:flex; height:100vh; height:100dvh;}
+/* Sidebar */
+.sidebar{
+  width:260px; min-width:260px; background:var(--surface); border-right:1px solid var(--border);
+  display:flex; flex-direction:column; overflow-y:auto; transition:margin-left .2s ease, width .2s ease;
+}
+.sidebar.collapsed{ margin-left:-260px; }
+.brand{padding:22px 20px 14px; font-family:var(--serif); font-size:17px; letter-spacing:.2px; color:var(--text);}
+.brand small{display:block; font-family:var(--sans); font-size:11.5px; color:var(--text2); margin-top:4px; font-weight:400;}
+.nav{padding:6px 10px;}
+.nav button.navitem{
+  display:flex; align-items:center; gap:10px; width:100%; text-align:left; padding:9px 10px; border:none;
+  background:transparent; color:var(--text2); border-radius:8px; font-size:14px; margin-bottom:1px;
+}
+.nav button.navitem svg{flex-shrink:0;}
+.nav button.navitem:hover{background:var(--hl); color:var(--text);}
+.nav button.navitem.active{background:var(--hl); color:var(--text); font-weight:600;}
+.tree{padding:4px 10px 14px;}
+.chaprow{display:flex; align-items:center; gap:6px; padding:8px 8px; border-radius:8px; color:var(--text); font-size:13.5px; font-weight:600;}
+.chaprow:hover{background:var(--hl); cursor:pointer;}
+.chaprow .chev{transition:transform .15s; color:var(--text2);}
+.chaprow.open .chev{transform:rotate(90deg);}
+.topiclist{padding-left:22px; display:none;}
+.topiclist.open{display:block;}
+.topicrow{display:flex; align-items:center; gap:8px; padding:6px 8px; border-radius:7px; font-size:13px; color:var(--text2); cursor:pointer;}
+.topicrow:hover{background:var(--hl);}
+.topicrow.active{background:var(--hl); color:var(--text); font-weight:600;}
+.dot{width:7px; height:7px; border-radius:50%; border:1.5px solid var(--text2); flex-shrink:0;}
+.dot.done{background:var(--accent); border-color:var(--accent);}
+/* Main */
+.main{flex:1; display:flex; flex-direction:column; min-width:0;}
+.topbar{
+  display:flex; align-items:center; justify-content:space-between; padding:14px 22px;
+  border-bottom:1px solid var(--border); background:var(--bg); gap:12px; flex-wrap:wrap;
+}
+.iconbtn{background:transparent; border:1px solid var(--border); border-radius:8px; padding:7px 9px; color:var(--text2); display:flex; align-items:center;}
+.iconbtn:hover{background:var(--surface); color:var(--text);}
+.topbar .controls{display:flex; gap:8px; align-items:center;}
+.themebtn{width:22px; height:22px; border-radius:50%; border:2px solid var(--border); padding:0;}
+.content{flex:1; overflow-y:auto; display:flex; justify-content:center; padding:36px 24px 80px;}
+.reader{max-width:var(--maxw); width:100%; font-family:var(--font); font-size:var(--fs); line-height:var(--lh);}
+.reader h1{font-size:1.55em; margin:0 0 4px; font-weight:600;}
+.reader .meta{font-family:var(--sans); color:var(--text2); font-size:.58em; margin-bottom:26px; letter-spacing:.2px;}
+.reader h2{font-size:1.05em; font-family:var(--sans); font-weight:700; color:var(--accent); margin:30px 0 10px; text-transform:uppercase; letter-spacing:.06em; font-size:.62em;}
+.reader ul{padding-left:1.3em; margin:0 0 18px;}
+.reader li{margin-bottom:.55em;}
+.reader li::marker{color:var(--accent);}
+mark{background:var(--hl); color:var(--text); border-radius:3px; padding:0 2px;}
+mark.pink{background:#f3d7df;} mark.blue{background:#d6e5ef;} mark.green{background:#dceadb;}
+@media (prefers-color-scheme: dark){ mark.pink{background:#4a2c34;} mark.blue{background:#223a4a;} mark.green{background:#27392a;} }
+.rowactions{display:flex; gap:8px; margin:26px 0 8px; font-family:var(--sans); flex-wrap:wrap;}
+.chip{border:1px solid var(--border); background:var(--surface); color:var(--text2); font-size:12.5px; padding:6px 12px; border-radius:999px; display:flex; align-items:center; gap:6px;}
+.chip:hover{color:var(--text); border-color:var(--accent);}
+.chip.active{background:var(--accent); color:var(--surface); border-color:var(--accent);}
+.swatch{width:13px;height:13px;border-radius:50%;display:inline-block;}
+.notesbox{width:100%; min-height:90px; background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:12px 14px; font-family:var(--sans); font-size:14px; color:var(--text); resize:vertical; margin-top:6px;}
+.navfoot{display:flex; justify-content:space-between; margin-top:34px; font-family:var(--sans); font-size:13.5px;}
+.navfoot button{background:transparent; border:1px solid var(--border); border-radius:8px; padding:9px 16px; color:var(--text);}
+.navfoot button:hover{background:var(--surface);}
+/* Right sidebar */
+.rsidebar{width:230px; min-width:230px; border-left:1px solid var(--border); background:var(--surface); overflow-y:auto; padding:20px 16px; font-family:var(--sans); transition:margin-right .2s ease;}
+.rsidebar.collapsed{margin-right:-230px;}
+.rsidebar h3{font-size:11px; text-transform:uppercase; letter-spacing:.07em; color:var(--text2); margin:18px 0 8px;}
+.rsidebar h3:first-child{margin-top:0;}
+.toclink{display:block; font-size:12.5px; color:var(--text2); padding:5px 0; cursor:pointer; border-left:2px solid transparent; padding-left:8px;}
+.toclink:hover{color:var(--text);}
+.toclink.active{color:var(--accent); border-left-color:var(--accent); font-weight:600;}
+.progwrap{background:var(--bg); border-radius:999px; height:7px; overflow:hidden; margin-top:6px;}
+.progbar{height:100%; background:var(--accent); border-radius:999px; transition:width .3s;}
+/* Dashboard */
+.dgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:14px; margin:22px 0 10px;}
+.stat{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:16px 18px;}
+.stat .num{font-family:var(--serif); font-size:28px;}
+.stat .lbl{font-family:var(--sans); font-size:12.5px; color:var(--text2); margin-top:3px;}
+.contbtn{display:inline-block; margin-top:18px; background:var(--accent); color:var(--surface); padding:11px 22px; border-radius:8px; font-family:var(--sans); font-size:14px; border:none;}
+.recentlist{margin-top:10px;}
+.reclink{display:block; padding:10px 0; border-bottom:1px solid var(--border); font-size:15px; cursor:pointer;}
+.reclink:hover{color:var(--accent);}
+/* Bookmarks page */
+.bmcard{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:16px 18px; margin-bottom:12px; cursor:pointer;}
+.bmcard:hover{border-color:var(--accent);}
+.bmcard .tt{font-weight:600; font-family:var(--serif);}
+.bmcard .ch{font-size:12px; color:var(--text2); font-family:var(--sans); margin-top:3px;}
+/* Quiz */
+.qcard{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:20px; margin-bottom:16px;}
+.qopt{display:block; width:100%; text-align:left; padding:10px 14px; margin:6px 0; border:1px solid var(--border); border-radius:8px; background:var(--bg); font-family:var(--sans); font-size:14.5px;}
+.qopt:hover{border-color:var(--accent);}
+.qopt.correct{background:#dceadb; border-color:#7faa7c;}
+.qopt.wrong{background:#f3d7df; border-color:#c98a9b;}
+@media (prefers-color-scheme: dark){ .qopt.correct{background:#27392a;} .qopt.wrong{background:#4a2c34;} }
+.qexp{font-family:var(--sans); font-size:13.5px; color:var(--text2); margin-top:10px; display:none;}
+.qscore{font-family:var(--sans); font-size:14px; color:var(--text2); margin-bottom:16px;}
+.distraction .sidebar, .distraction .rsidebar, .distraction .topbar{display:none;}
+.distraction .content{padding-top:50px;}
+#fab{position:fixed; bottom:22px; right:22px; background:var(--accent); color:var(--surface); border:none; border-radius:50%; width:44px; height:44px; display:flex; align-items:center; justify-content:center; z-index:50;}
+@media (max-width:860px){
+  .rsidebar{position:fixed; right:0; top:0; bottom:0; z-index:40; height:100%;}
+  .rsidebar.collapsed{margin-right:-230px;}
+  .sidebar{position:fixed; left:0; top:0; bottom:0; z-index:40; height:100%;}
+  .sidebar.collapsed{margin-left:-260px;}
+  .reader{font-size:17px;}
+}
+.hidden{display:none !important;}
+.mono{font-family:var(--sans);}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">Study Platform<small>CS101 Midterm Prep</small></div>
+    <nav class="nav">
+      <button class="navitem" data-view="dashboard">⌂ Dashboard</button>
+      <button class="navitem" data-view="chapters">▤ All Chapters</button>
+      <button class="navitem" data-view="bookmarks">☆ Bookmarks</button>
+      <button class="navitem" data-view="quiz">✓ Practice Questions</button>
+      <button class="navitem" data-view="progress">◷ Study Progress</button>
+    </nav>
+    <div class="tree" id="tree"></div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div style="display:flex;gap:8px;align-items:center;">
+        <button class="iconbtn" id="toggleLeft" title="Toggle sidebar">☰</button>
+        <span class="mono" style="font-size:13px;color:var(--text2);" id="crumb"></span>
+      </div>
+      <div class="controls">
+        <button class="iconbtn" id="fontDown" title="Smaller text">A-</button>
+        <button class="iconbtn" id="fontUp" title="Larger text">A+</button>
+        <button class="themebtn" style="background:#F7F4EC;" data-theme="paper" title="Warm Paper"></button>
+        <button class="themebtn" style="background:#EDE2CC;" data-theme="sepia" title="Sepia"></button>
+        <button class="themebtn" style="background:#E8E9EA;" data-theme="grey" title="Soft Grey"></button>
+        <select id="fontSel" class="iconbtn" style="padding:6px 8px;">
+          <option value="serif">Serif</option>
+          <option value="sans">Sans</option>
+        </select>
+        <button class="iconbtn" id="distractBtn" title="Distraction-free mode">⛶</button>
+        <button class="iconbtn" id="toggleRight" title="Toggle right panel">◫</button>
+      </div>
+    </div>
+    <div class="content"><div class="reader" id="reader"></div></div>
+  </main>
+
+  <aside class="rsidebar" id="rsidebar">
+    <h3>On this chapter</h3>
+    <div id="tocList"></div>
+    <h3>Chapter progress</h3>
+    <div class="progwrap"><div class="progbar" id="chapProg" style="width:0%;"></div></div>
+    <div class="mono" id="chapProgLabel" style="font-size:12px;color:var(--text2);margin-top:6px;"></div>
+  </aside>
+</div>
+<button id="fab" class="hidden" title="Exit distraction-free">✕</button>
+
+<script id="data-json" type="application/json">{"subject": "CS101 - Introduction to Computing", "exam": "Fall 2026 Midterm - Dec 07, 2026 - 60 min, 50 MCQs, best 40 graded", "chapters": [{"id": "c1", "title": "Search & Intro to CS", "range": "Topics 1-9", "topics": [{"id": "t1", "num": 1, "title": "Introduction to Computer Science", "pts": ["CS studies hardware, software, programming, networks, graphics, robots, databases, security, algorithms, info processing.", "Hardware = physical parts; Software = instructions telling hardware what to do.", "Algorithm = set of instructions to perform a task.", "CS jobs rank #1 internationally (Forbes); strong local job market too."]}, {"id": "t2", "num": 2, "title": "Breadth First Learning", "pts": ["Breadth First = intro to many courses before specializing; opposite is Depth First Learning.", "Preview list: search, history, storage, manipulation, OS, networking, algorithms, programming, SE, data abstraction, DB, AI, Word/Excel/PowerPoint/Access/web dev."]}, {"id": "t3", "num": 3, "title": "Search Engines", "pts": ["Query = words typed to search engine; Google returns pages containing all query terms.", "Query formulation matters: use the right term (e.g. 'headache' not 'head hurts').", "Google is case-insensitive.", "Can search via microphone; 'Flip a Coin' works as a query."]}, {"id": "t4", "num": 4, "title": "Searching Tricks", "pts": ["'Weather <city>' shows weather.", "Google calculator: 12*391, sin 90, tan 80 etc.", "Currency/unit conversion queries work directly in search box."]}, {"id": "t5", "num": 5, "title": "Search Operators (1)", "pts": ["@site searches social media (query @facebook).", "pkr <number> searches by price.", "#tag searches hashtags.", "'-word' excludes a word; \"exact phrase\" in quotes; * is wildcard."]}, {"id": "t6", "num": 6, "title": "Search Operators (2)", "pts": ["num1..num2 searches a numeric range.", "AND/OR are Boolean operators.", "site:, related:, info:, cache:, filetype:/ext: are operators."]}, {"id": "t7", "num": 7, "title": "Search Operators (3)", "pts": ["stocks:, map:, movie:, define: operators.", "images.google.com for reverse/image search.", "'Tilt' query rotates the Google results page for fun."]}, {"id": "t8", "num": 8, "title": "Advanced Search Operators", "pts": ["intitle/allintitle = term(s) in page title.", "inurl/allinurl = term(s) in URL.", "intext/allintext = term(s) in body text.", "AROUND(n) = proximity search within n words."]}, {"id": "t9", "num": 9, "title": "What We Should Not Search", "pts": ["3 reasons to avoid certain searches: ads targeting, security agency attention, malware risk.", "Avoid: email, medical issues, name, location (ads); bombs/weapons/hacking/religion/politics (dangerous); free music (viruses); smokers' lungs/skin conditions (unpleasant results)."]}]}, {"id": "c2", "title": "Number Systems & Data Representation", "range": "Topics 10-31", "topics": [{"id": "t10", "num": 10, "title": "Roots of Computing", "pts": ["Abacus -> gear machines (Pascal, Leibniz, Babbage) -> punch cards (Hollerith, led to IBM) -> electromechanical (Mark I) -> ENIAC (vacuum tubes, Mauchly & Eckert).", "ENIAC: 1800 sq ft, 20,000 vacuum tubes, $487,000, 30 tons.", "Milestones: transistor, ICs, Apple 1976, IBM PC 1981."]}, {"id": "t11", "num": 11, "title": "Bits", "pts": ["Bit = basic storage unit, 0 or 1. Byte=8 bits, KB=1024B, MB=1024KB, GB=1024MB.", "n bits give 2^n patterns (8 bits = 256).", "Decimal-to-binary place values: 128 64 32 16 8 4 2 1. e.g. 65=01000001 (ASCII 'A')."]}, {"id": "t12", "num": 12, "title": "Boolean Operations", "pts": ["AND: 1 only if both inputs 1. OR: 1 if any input 1.", "XOR: 1 if inputs differ. NOT: flips the bit.", "Named after George Boole."]}, {"id": "t13", "num": 13, "title": "Hexadecimal Notation", "pts": ["Hex = shorthand for 4-bit groups (0-9,A-F).", "Split binary into 4-bit chunks from the right, convert each.", "Example: 111010000101010100010111 -> E85517."]}, {"id": "t14", "num": 14, "title": "Storing a Bit", "pts": ["Main memory = cells of 8 bits (bytes), each with a unique address.", "RAM = random access memory (any order).", "DRAM stores charge, refreshes often; SDRAM = faster synchronized DRAM."]}, {"id": "t15", "num": 15, "title": "Magnetic Systems", "pts": ["Mass/secondary storage: magnetic disks, CDs, tapes, flash, SSDs - less volatile, cheaper, bigger than RAM.", "Disk has tracks (circles) divided into sectors; seek time + rotation delay = access time; transfer rate = speed of data movement."]}, {"id": "t16", "num": 16, "title": "Optical Systems", "pts": ["CD: 12cm, single spiral track, ~600-700MB, laser reads reflective pits.", "DVD: multiple layers, GBs. Blu-ray: blue-violet laser, 5x DVD capacity.", "Optical slower for random access than magnetic (single track)."]}, {"id": "t17", "num": 17, "title": "Flash Drives", "pts": ["Stores bits via trapped electrons in silicon dioxide; no power needed to retain data; wears out with repeated erasing.", "SSD = flash replacing magnetic disks (fast, quiet, costly).", "SD/SDHC(32GB)/SDXC(>TB) card types."]}, {"id": "t18", "num": 18, "title": "Representing Text", "pts": ["Each character = unique bit pattern, usually 8 bits.", "ASCII: 7 bits = 128 characters.", "Unicode: ~21-bit, supports world languages. UTF-8: 24-32 bits, compatible with ASCII."]}, {"id": "t19", "num": 19, "title": "Representing Numeric Values", "pts": ["Storing numbers as Unicode text is inefficient.", "n bits represent 2^n values (16 bits = 65,536 values).", "Two main methods: Two's complement (whole numbers) and Floating point (fractions)."]}, {"id": "t20", "num": 20, "title": "Representing Images", "pts": ["Pixel = picture element; image = bitmap of pixel values.", "B/W = 1 bit/pixel; grayscale = 8 bits; color RGB = 3 bytes/pixel (1 byte each R,G,B).", "Scalable fonts: TrueType (MS/Apple), PostScript (Adobe)."]}, {"id": "t21", "num": 21, "title": "Representing Sound", "pts": ["Amplitude sampled at regular intervals; telephone=8000 samples/sec, CD=44,100 samples/sec (16-bit, 32-bit stereo).", "MIDI encodes performance instructions (like sheet music), not actual sound - very compact but synthesizer-dependent."]}, {"id": "t22", "num": 22, "title": "Binary Notation", "pts": ["Place values double leftward: 1,2,4,8,16,32,64,128 (base 2) vs base 10 (1,10,100).", "255 = 11111111 (sum of all place values).", "Algorithm: repeated division by 2, read remainders bottom-to-top (13 -> 1101)."]}, {"id": "t23", "num": 23, "title": "Binary Addition", "pts": ["Rules: 0+0=0, 1+0=1, 0+1=1, 1+1=0 carry 1.", "Add right to left like decimal addition, carrying on reaching '10'."]}, {"id": "t24", "num": 24, "title": "Fraction in Binary", "pts": ["Radix point = binary's decimal point; left=whole number, right=fraction.", "Align radix points before adding, e.g. 10.011 + 100.11 = 111.001."]}, {"id": "t25", "num": 25, "title": "2's Complement Notation", "pts": ["Most popular way to store signed integers (usually 32 bits); leftmost bit = sign bit.", "Convert pos<->neg: copy bits from right until first 1, then flip remaining bits (7=0111 -> -7=1001).", "Overflow: 4 bits max is 7/-8; 32-bit max positive = 2,147,483,647."]}, {"id": "t26", "num": 26, "title": "Excess Notation", "pts": ["Another integer scheme: fixed bits, first pattern with leading 1 = zero.", "Each value = binary value minus the excess amount, e.g. Excess-8: 1011(=11 binary) represents 3.", "Used later for floating point exponent field."]}, {"id": "t27", "num": 27, "title": "Floating Point Notation", "pts": ["8-bit demo format: 1 sign bit + 3-bit exponent (Excess-4) + 4-bit mantissa.", "Decode: shift radix point per exponent value; sign bit decides +/-.", "Normalized form: mantissa starts with leftmost 1 (except zero = all 0s)."]}, {"id": "t28", "num": 28, "title": "Truncation Errors in Floating Point", "pts": ["Mantissa field limits cause round-off/truncation errors (e.g. 2 5/8 truncates to 2 1/2 in 8-bit system).", "Fixes: longer mantissa (real systems use 32+ bits); add small values together first before adding to large ones; store money in pennies (integers) to avoid nonterminating binary fractions."]}, {"id": "t29", "num": 29, "title": "Data Compression: Generic Techniques", "pts": ["Lossless (no data lost) vs Lossy (some loss, more compression - good for images/audio).", "Run-length encoding: replaces repeated sequences with value+count.", "Huffman/frequency-dependent encoding: short codes for frequent items.", "Dictionary encoding (word processors); adaptive/LZW grows dictionary during encoding."]}, {"id": "t30", "num": 30, "title": "Data Compression: Compressing Images", "pts": ["GIF: 256-color palette (dictionary), lossy, good for simple animation/transparency.", "JPEG: baseline standard is lossy; averages chrominance in 2x2 blocks, applies discrete cosine transform on 8x8 blocks; compresses 10-30x with little visible loss.", "TIFF: mainly a storage format (with metadata), not primarily for compression."]}, {"id": "t31", "num": 31, "title": "Data Compression: Audio and Video", "pts": ["MPEG = video/audio compression standard family (ISO).", "Video: I-frames fully encoded; in-between frames use relative encoding.", "MP3 (MPEG layer 3): exploits temporal masking & frequency masking of human ear.", "Speed units: bps, Kbps, Mbps, Gbps."]}]}, {"id": "c3", "title": "CPU & Data Manipulation", "range": "Topics 32-44", "topics": [{"id": "t32", "num": 32, "title": "CPU Basics", "pts": ["CPU = ALU (arithmetic/logic) + Control unit + Register unit.", "General-purpose registers hold temp data for ALU operations.", "Bus connects CPU & main memory for read/write by address.", "Adding memory values needs: load, load, add, store (5 steps incl. halt/next)."]}, {"id": "t33", "num": 33, "title": "Stored Program Concept", "pts": ["Early computers were rewired by hand (pegboards) - inflexible.", "Stored-program concept: program stored in memory like data, so changing the program = changing memory contents, not rewiring.", "Often (loosely) credited to von Neumann."]}, {"id": "t34", "num": 34, "title": "CPU Architecture Philosophies", "pts": ["Machine language = CPU's instruction set as bit patterns.", "RISC = reduced instruction set (efficient, cheap) e.g. ARM, old PowerPC.", "CISC = complex instruction set (rich, handles complexity) e.g. Intel/AMD.", "ARM dominates low-power mobile devices."]}, {"id": "t35", "num": 35, "title": "Machine Instruction Categories", "pts": ["Data transfer group: LOAD (memory->register), STORE (register->memory), I/O instructions.", "Arithmetic/logic group: tells ALU to operate.", "Control group: directs program flow (jumps, halts), not data."]}, {"id": "t36", "num": 36, "title": "Program Execution", "pts": ["Machine cycle: fetch -> decode -> execute, in memory order unless JUMP.", "Instruction register = current instruction; Program counter = address of next instruction."]}, {"id": "t37", "num": 37, "title": "Program Execution Example", "pts": ["Worked example: LOAD reg5, LOAD reg6, ADD (two's complement) -> reg0, STORE reg0 to memory, HALT.", "Program counter increments after each fetch (e.g. A2->A4->A6->A8->AA)."]}, {"id": "t38", "num": 38, "title": "Logic Operators (Bitwise)", "pts": ["AND with mask of 0s forces 0s (masking); AND with 1s copies through other operand.", "OR with mask of 1s forces 1s; OR with 0s copies through.", "XOR with all 1s = complement (bit inversion) - e.g. invert image colors."]}, {"id": "t39", "num": 39, "title": "Rotation and Shift", "pts": ["Circular shift (rotation): bit that falls off wraps to the other end.", "Logical shift: falls-off bit discarded, hole filled with 0. Left shift = x2, right shift = /2.", "Arithmetic shift: preserves sign bit on right shift."]}, {"id": "t40", "num": 40, "title": "Arithmetic Operators", "pts": ["Subtraction = addition of the negative (two's complement).", "Multiplication = repeated addition; Division = repeated subtraction.", "Floating point addition needs separate sign/exponent/mantissa handling - different process than integer addition."]}, {"id": "t41", "num": 41, "title": "Role of Controller", "pts": ["Controller = intermediary between CPU/bus and peripheral devices; may be its own small computer.", "Port = external connector on the back of a computer.", "USB/FireWire = standardized controllers handling many device types."]}, {"id": "t42", "num": 42, "title": "DMA and Handshaking", "pts": ["DMA = controller accesses main memory directly, without CPU, freeing CPU for other work.", "Downside: complicates bus coordination.", "Von Neumann bottleneck = central bus becomes the performance limiter."]}, {"id": "t43", "num": 43, "title": "Communication Media and Rates", "pts": ["Parallel: multiple lines at once, fast, complex wiring.", "Serial: one bit after another, simpler, slower; USB/FireWire (short, fast), Ethernet (longer).", "Units: bps, Kbps, Mbps, Gbps. 8Kbps = 1KB/sec."]}, {"id": "t44", "num": 44, "title": "Pipelining", "pts": ["Signals travel at light speed max (~1ft/nanosecond) - a physical speed limit.", "Throughput = total work done in given time (the real goal, not just speed).", "Pipelining overlaps machine-cycle steps (fetch next while executing current); JUMP wastes pipeline gains."]}]}, {"id": "c4", "title": "Operating Systems", "range": "Topics 45-58", "topics": [{"id": "t45", "num": 45, "title": "Operating Systems: History", "pts": ["Early computers: room-sized, manual setup per 'job', sign-up sheets for time blocks.", "Computer operator separated users from machine; batch processing = jobs run as a collected batch.", "Job queue usually FIFO but priority can bump jobs; JCL = job control language.", "Interactive processing let programs dialogue with users via terminals."]}, {"id": "t46", "num": 46, "title": "OS Basic Concepts (I)", "pts": ["Real-time processing: meets external-world deadlines (e.g. missile guidance, radar).", "Time-sharing: services multiple users via rapid switching (ready/active/waiting states).", "Multiprogramming = small time-slices per job; Multitasking = one user, multiple tasks at once."]}, {"id": "t47", "num": 47, "title": "OS Basic Concepts (II)", "pts": ["Multiuser systems reduced need for a human operator -> role shifted to system administrator (installs, manages accounts, troubleshoots).", "Multiprocessor OS handles load balancing and scaling.", "Embedded systems (phones, vehicles, appliances): VxWorks, Windows CE, Palm OS."]}, {"id": "t48", "num": 48, "title": "Software Classification", "pts": ["Application software: task-specific (spreadsheets, games, DB systems).", "System software: OS + utility software (formatting disks, compression, multimedia, networking tools) that supports applications."]}, {"id": "t49", "num": 49, "title": "OS Components (I)", "pts": ["User interface: shells (text) vs GUI (icons, mouse/touch).", "UNIX offers multiple shells (Bourne, C, Korn) and GUI (X11).", "Window manager allocates screen space and routes input to the right app (e.g. KDE, GNOME on Linux)."]}, {"id": "t50", "num": 50, "title": "OS Components (II)", "pts": ["Kernel = internal OS core: file manager (tracks files/dirs/paths, access, free space), device drivers (translate to device-specific steps), memory manager (allocates RAM, handles paging/virtual memory).", "Scheduler & dispatcher also live in the kernel (detailed in Topic 53)."]}, {"id": "t51", "num": 51, "title": "Process of Booting", "pts": ["Booting = loading OS from storage into volatile main memory on startup.", "ROM (nonvolatile) holds the boot loader, which transfers the OS into RAM then jumps execution to it.", "Why not store whole OS in ROM: inefficient + frequent OS updates needed."]}, {"id": "t52", "num": 52, "title": "Process and Administration (1)", "pts": ["Program (static) vs Process (dynamic activity of running a program) - like sheet music vs a performance.", "Process state = snapshot: program counter, registers, memory values at a moment."]}, {"id": "t53", "num": 53, "title": "Process and Administration (2)", "pts": ["Scheduler maintains the process table (ready/waiting, priority, memory).", "Dispatcher allocates CPU time slices; process switch (context switch) changes active process.", "Interrupt signals end of a time slice -> interrupt handler saves state and hands control back to dispatcher."]}, {"id": "t54", "num": 54, "title": "Competition Between Processes", "pts": ["Resources allocated by file manager, memory manager, scheduler, dispatcher.", "Key issues: two processes wanting the same resource; circular wait (A holds R1 wants R2, B holds R2 wants R1) -> sets up deadlock."]}, {"id": "t55", "num": 55, "title": "Semaphores", "pts": ["Simple flag (set/clear) for resource access can fail if interrupted between check and set.", "Fix: interrupt disable/enable, or atomic test-and-set instruction.", "Semaphore guards a critical region; mutual exclusion = only one process in critical region at a time."]}, {"id": "t56", "num": 56, "title": "Deadlock", "pts": ["Deadlock = processes permanently blocked, each waiting on a resource the other holds.", "3 necessary conditions: non-sharable resource competition; partial resource requests; resources can't be forcibly retrieved.", "Fixes: detection+correction (kill a process) or avoidance (request all at once; spooling makes resources sharable, e.g. virtual printers)."]}, {"id": "t57", "num": 57, "title": "Security Attacks from Outside", "pts": ["Accounts (name/password/privileges) control login access; administrator/super user has elevated privileges.", "Auditing software detects failed-login floods or abnormal user behavior; sniffing software records/reports activity to intruders (e.g. fake login screens).", "Biggest weakness: careless users (weak passwords, sharing passwords)."]}, {"id": "t58", "num": 58, "title": "Security Attacks from Inside", "pts": ["Intruders explore to exceed their granted privileges (trick memory/file manager).", "CPU memory-limit registers restrict a process's memory area; violation triggers interrupt back to OS.", "Privileged mode (all instructions) vs non-privileged mode (restricted); privileged instructions only run in privileged mode."]}]}, {"id": "c5", "title": "Networking & the Internet", "range": "Topics 59-81", "topics": [{"id": "t59", "num": 59, "title": "Network Classification", "pts": ["By size: PAN (meters), LAN (building), MAN (city), WAN (countries/world).", "By ownership: open (public standards, e.g. Internet/TCP-IP) vs closed/proprietary.", "By topology: bus (shared line, Ethernet) vs star (central AP, common in wireless)."]}, {"id": "t60", "num": 60, "title": "Protocols", "pts": ["Protocol = rules for network communication so different vendors' products work together.", "CSMA/CD (Ethernet bus): wait for silence, transmit, detect+retry on collision.", "CSMA/CA (wireless): avoid collisions (wait before transmitting); hidden terminal problem solved via request/ack to AP."]}, {"id": "t61", "num": 61, "title": "Combining Networks", "pts": ["Repeater: passes signals, ignores content. Bridge: forwards by destination address (2 buses). Switch: bridge with multiple spokes.", "Router: connects different network types into an 'internet' (network of networks), each keeping its own addressing/internal rules.", "Gateway = the connection point to the wider internet (often router + AP combined for home WiFi)."]}, {"id": "t62", "num": 62, "title": "Methods of Process Communication", "pts": ["Client/server model: client requests, server fulfills (e.g. print server, file server).", "Peer-to-peer (P2P): processes both give and receive service (IM, games, file sharing via 'swarms').", "P2P describes communication style, not a network property."]}, {"id": "t63", "num": 63, "title": "Distributed Systems", "pts": ["Cluster computing: tightly coupled machines acting as one, giving high availability + load balancing.", "Grid computing: loosely coupled, volunteer computing power (Condor, BOINC).", "Cloud computing: shared pooled computers rented as needed (AWS EC2, Google Drive) - scalable but raises privacy/security concerns."]}, {"id": "t64", "num": 64, "title": "Internet Architecture", "pts": ["ISPs build/maintain networks; Tier-1 = backbone (huge WANs), Tier-2 = regional, Tier-3/access ISPs = connect homes/businesses.", "End systems/hosts = user devices (laptops, phones, cars, appliances).", "WiFi hot spot = AP coverage area; cellular 'cells' = similar concept."]}, {"id": "t65", "num": 65, "title": "Internet Addressing", "pts": ["IP address: unique id per device; 32-bit (IPv4) transitioning to 128-bit (IPv6); assigned in blocks by ICANN.", "Dotted decimal notation: e.g. 192.207.177.133.", "Domain names (mnemonic) + TLD (.edu/.com/.gov/.org + country codes); DNS = system translating names to IP via name servers (DNS lookup)."]}, {"id": "t66", "num": 66, "title": "Internet Applications", "pts": ["Early apps had separate protocols: NNTP (news), FTP (files), Telnet/SSH (remote access) - many now handled via HTTP/web.", "Email is one of the oldest Internet applications.", "VoIP = voice calls over Internet (P2P audio); streaming = real-time audio/video delivery (huge share of traffic)."]}, {"id": "t67", "num": 67, "title": "Internet Applications: Email", "pts": ["SMTP = protocol for sending email.", "MIME converts non-ASCII content (attachments) to SMTP-compatible form.", "POP3 downloads mail to local machine; IMAP keeps mail on the server (multi-device access)."]}, {"id": "t68", "num": 68, "title": "VoIP", "pts": ["VoIP = voice over Internet, basically P2P audio transfer between processes.", "Forms: soft phones (e.g. Skype), analog telephone adapters, embedded VoIP phones, and smartphones' native VoIP (4G is IP-based end to end).", "Complications: call setup, 911 service, interoperation with traditional phone networks; some governments tax/ban VoIP."]}, {"id": "t69", "num": 69, "title": "Internet Multimedia Streaming", "pts": ["Streaming = real-time audio/video delivery; huge share of Internet traffic.", "N-unicast = separate message per client (heavy server load); multicast = routers replicate to multiple destinations (not widespread); P2P redistributes among peers.", "On-demand streaming lets users pause/rewind; CDNs (content delivery networks) + anycast serve users from nearby servers."]}, {"id": "t70", "num": 70, "title": "World Wide Web", "pts": ["Invented by Tim Berners-Lee (first software released Dec 1990); combined internet tech with hypertext (linked documents).", "Core original pieces: hypertext doc format with hyperlinks, a transfer protocol, and a server process.", "Became the dominant Internet application by mid-1990s."]}, {"id": "t71", "num": 71, "title": "Web Implementations", "pts": ["Browser (client, e.g. Firefox/Safari) vs Webserver (hosts documents).", "HTTP = protocol transferring hypertext between browser and server.", "URL = protocol + mnemonic address + directory path + document name (e.g. http://eagle.mu.edu/authors/Shakespeare/Julius_Caesar.html); shortened URLs return a home page."]}, {"id": "t72", "num": 72, "title": "HTML", "pts": ["HTML = Hypertext Markup Language; tags describe appearance, multimedia, and links in a text document.", "Analogy: tags are like red-pen typesetting marks; browser = typesetter reading them to render the page."]}, {"id": "t73", "num": 73, "title": "HTML (more)", "pts": ["Anchor tags <a href=\"URL\">text</a> create hyperlinks.", "Image tag <img src=\"URL\"> embeds an image at that point in the document."]}, {"id": "t74", "num": 74, "title": "More on HTML", "pts": ["W3Schools (w3schools.com/tags) documents all HTML tags with live 'Try it Yourself' editors.", "Practical reference tool rather than a conceptual topic."]}, {"id": "t75", "num": 75, "title": "XML", "pts": ["XML = standardized tag-based style for building markup languages (derived from SGML); HTML is one XML-based markup language (XHTML conforms strictly).", "Semantic tags (e.g. <ingredient>) describe meaning, not just appearance - enabling smarter search (e.g. recipes without spinach) - the 'Semantic Web' idea vs today's 'Syntactic Web'."]}, {"id": "t76", "num": 76, "title": "Client Side and Server Side", "pts": ["Client-side = actions performed by the browser; server-side = actions performed by the server.", "Examples: form input = client-side, building a custom page from that input = server-side (travel sites, search engines, webmail).", "Technologies: JavaScript (Netscape), Java applets (Sun), Flash (Macromedia)."]}, {"id": "t77", "num": 77, "title": "Layered Internet Software (I)", "pts": ["4 layers: Application -> Transport -> Network -> Link (sender side), reversed at receiver.", "Analogy: like a package-shipping chain of handling."]}, {"id": "t78", "num": 78, "title": "Layered Internet Software (II)", "pts": ["Application layer: uses transport layer, may use DNS for name->IP translation.", "Transport layer: splits long messages into segments ('packets'), adds sequence numbers for reassembly; packets can take different paths."]}, {"id": "t79", "num": 79, "title": "Layered Internet Software (III)", "pts": ["Network layer: decides forwarding direction using the router's forwarding table.", "Link layer: handles actual transmission (CSMA/CD for Ethernet, CSMA/CA for WiFi).", "Routers only run network+link layers; port numbers route to the right app (HTTP=80, SMTP=25)."]}, {"id": "t80", "num": 80, "title": "TCP/IP Protocol Suite", "pts": ["OSI = 7-layer ISO reference model; TCP/IP's 4-layer model became the de facto Internet standard.", "TCP: connection-based, reliable (ack+retransmit), flow+congestion control - used for email.", "UDP: connectionless, unreliable, efficient - used for DNS lookups & VoIP.", "IP handles forwarding+routing; hop count/TTL (often 64) prevents endless packet loops."]}, {"id": "t81", "num": 81, "title": "Security: Forms of Attacks", "pts": ["Malware types: Virus (infects existing programs), Worm (self-spreading via network), Trojan horse (disguised as desirable program, often email attachments), Spyware/sniffing software (secretly reports activity).", "Phishing = asking directly for info via fake emails (banks, govt agencies).", "DoS attack = overload a target with messages, often via a botnet; Spam = unwanted junk email, often a phishing/malware vehicle."]}]}]}</script>
+<script id="quiz-json" type="application/json">[{"q": "How many bits make one byte?", "opts": ["4", "8", "16", "1024"], "a": 1, "exp": "1 Byte = 8 bits.", "t": 11}, {"q": "What does the AND Boolean operation output when both inputs are 1?", "opts": ["0", "1", "Undefined", "Depends on NOT"], "a": 1, "exp": "AND gives 1 only when both inputs are 1.", "t": 12}, {"q": "What is the hexadecimal equivalent of the 4-bit pattern 1110?", "opts": ["D", "E", "F", "C"], "a": 1, "exp": "1110 = 14 decimal = E in hex.", "t": 13}, {"q": "Which memory type is described as 'random access memory' because cells can be accessed in any order?", "opts": ["ROM", "RAM", "Cache", "Flash"], "a": 1, "exp": "RAM = random access memory.", "t": 14}, {"q": "How many bits are used to represent one pixel in a basic black-and-white image?", "opts": ["1", "3", "8", "24"], "a": 0, "exp": "Black and white images use 1 bit per pixel (0=black, 1=white).", "t": 20}, {"q": "What does MIDI store instead of the actual sound?", "opts": ["Compressed audio samples", "Instructions for producing the music", "A video of the performance", "Nothing, it stores raw sound"], "a": 1, "exp": "MIDI encodes directions for producing music (like sheet music), not the performance itself.", "t": 21}, {"q": "In binary place values, what does the 5th position from the right (2^4) represent?", "opts": ["8", "16", "32", "4"], "a": 1, "exp": "2^4 = 16.", "t": 22}, {"q": "What is 1 + 1 in binary addition?", "opts": ["2", "10 (0, carry 1)", "11", "0"], "a": 1, "exp": "1+1 = 0 with a carry of 1, written as '10'.", "t": 23}, {"q": "In 2's complement, which bit indicates the sign of the number?", "opts": ["Rightmost bit", "Leftmost bit", "Middle bit", "All bits equally"], "a": 1, "exp": "The leftmost bit is the sign bit in two's complement.", "t": 25}, {"q": "In an 8-bit floating point format with 1 sign bit, 3 exponent bits, and 4 mantissa bits, what happens if a value needs more precision than 4 mantissa bits allow?", "opts": ["Rounding is impossible", "A truncation (round-off) error occurs", "The sign bit is corrupted", "Nothing, it stores perfectly"], "a": 1, "exp": "Limited mantissa size causes truncation errors.", "t": 28}, {"q": "Which compression technique replaces repeated sequences of the same value with a code for the value and count?", "opts": ["Huffman coding", "Run-length encoding", "LZW", "MIME"], "a": 1, "exp": "Run-length encoding replaces repeated sequences with value+count.", "t": 29}, {"q": "Which image format limits images to 256 colors using a palette?", "opts": ["JPEG", "TIFF", "GIF", "BMP"], "a": 2, "exp": "GIF uses a 256-color palette (dictionary encoding).", "t": 30}, {"q": "What does MP3 stand for in terms of its origin?", "opts": ["MPEG Layer 3", "Music Protocol 3", "Multi Player 3", "Media Package 3"], "a": 0, "exp": "MP3 is short for MPEG layer 3.", "t": 31}, {"q": "Which part of the CPU performs arithmetic and logic operations?", "opts": ["Control unit", "Register unit", "Arithmetic/Logic Unit (ALU)", "Bus"], "a": 2, "exp": "The ALU performs arithmetic and logic operations.", "t": 32}, {"q": "The idea that a program can be stored in main memory just like data is called:", "opts": ["The bus concept", "The stored-program concept", "Pipelining", "Multithreading"], "a": 1, "exp": "This is the stored-program concept.", "t": 33}, {"q": "Which CPU architecture philosophy uses a minimal set of machine instructions?", "opts": ["CISC", "RISC", "DMA", "ARM-only"], "a": 1, "exp": "RISC = Reduced Instruction Set Computer.", "t": 34}, {"q": "An instruction that copies data from memory into a register is called:", "opts": ["STORE", "LOAD", "JUMP", "HALT"], "a": 1, "exp": "LOAD fills a register from memory.", "t": 35}, {"q": "Which register holds the address of the next instruction to be executed?", "opts": ["Instruction register", "Program counter", "Accumulator", "Status register"], "a": 1, "exp": "The program counter holds the next instruction's address.", "t": 36}, {"q": "ANDing a byte with a mask of 00001111 will do what to the four most significant bits of the result?", "opts": ["Leave them unchanged", "Force them to 0", "Force them to 1", "Invert them"], "a": 1, "exp": "ANDing with 0s in those positions forces 0s in the result (masking).", "t": 38}, {"q": "A right shift that preserves the sign bit is called:", "opts": ["Logical shift", "Circular shift", "Arithmetic shift", "Rotation shift"], "a": 2, "exp": "Arithmetic shifts preserve the sign bit.", "t": 39}, {"q": "DMA stands for:", "opts": ["Data Memory Allocation", "Direct Memory Access", "Dynamic Memory Addressing", "Device Management Architecture"], "a": 1, "exp": "DMA = Direct Memory Access.", "t": 42}, {"q": "Pipelining improves which of the following?", "opts": ["Clock speed only", "Throughput, by overlapping machine cycle steps", "Memory size", "Disk capacity"], "a": 1, "exp": "Pipelining increases throughput by overlapping fetch/execute steps.", "t": 44}, {"q": "Executing jobs collected together and run without user interaction is called:", "opts": ["Interactive processing", "Batch processing", "Time sharing", "Multitasking"], "a": 1, "exp": "Batch processing runs collected jobs without user interaction.", "t": 45}, {"q": "One user running several tasks at the same time is called:", "opts": ["Time sharing", "Multitasking", "Batch processing", "Spooling"], "a": 1, "exp": "Multitasking = one user, multiple simultaneous tasks.", "t": 46}, {"q": "Which OS component coordinates use of mass storage, tracking file locations and access permissions?", "opts": ["Memory manager", "File manager", "Device driver", "Scheduler"], "a": 1, "exp": "The file manager coordinates mass storage use.", "t": 50}, {"q": "The process that loads the OS from storage into main memory on startup is called:", "opts": ["Spooling", "Booting", "Paging", "Scheduling"], "a": 1, "exp": "Booting loads the OS into main memory at startup.", "t": 51}, {"q": "A snapshot of a process's program counter, registers, and memory at a point in time is its:", "opts": ["Process state", "Process table", "Interrupt handler", "Time slice"], "a": 0, "exp": "This snapshot is called the process state.", "t": 52}, {"q": "The requirement that only one process executes a critical region at a time is called:", "opts": ["Deadlock avoidance", "Mutual exclusion", "Load balancing", "Spooling"], "a": 1, "exp": "Mutual exclusion restricts a critical region to one process at a time.", "t": 55}, {"q": "Which of these is NOT one of the three necessary conditions for deadlock?", "opts": ["Competition for non-sharable resources", "Resources requested on a partial basis", "Resources allocated can be forcibly retrieved", "Resources cannot be forcibly retrieved once allocated"], "a": 2, "exp": "Deadlock requires that resources CANNOT be forcibly retrieved, not that they can.", "t": 56}, {"q": "Software that secretly collects and reports activity on a computer is called:", "opts": ["A worm", "Spyware", "A firewall", "A router"], "a": 1, "exp": "Spyware secretly collects/reports activity.", "t": 57}, {"q": "A LAN typically covers what scale?", "opts": ["A few meters", "A single building or complex", "A whole city", "Multiple countries"], "a": 1, "exp": "LAN = Local Area Network, one building/complex.", "t": 59}, {"q": "Which protocol do Ethernet bus networks use to manage who can transmit?", "opts": ["CSMA/CA", "CSMA/CD", "TCP", "DNS"], "a": 1, "exp": "Ethernet uses CSMA/CD (Collision Detection).", "t": 60}, {"q": "A device that connects different types of networks (e.g., WiFi and Ethernet) into an internet is a:", "opts": ["Repeater", "Bridge", "Switch", "Router"], "a": 3, "exp": "Routers connect different network types into an internet.", "t": 61}, {"q": "In the client/server model, the process that fulfills requests is the:", "opts": ["Client", "Server", "Peer", "Router"], "a": 1, "exp": "The server fulfills client requests.", "t": 62}, {"q": "Huge pools of shared computers allocated to clients as needed describes:", "opts": ["Cluster computing", "Grid computing", "Cloud computing", "Peer-to-peer computing"], "a": 2, "exp": "Cloud computing allocates shared pooled computers as needed.", "t": 63}, {"q": "Which ISP tier represents the high-speed international WAN backbone of the Internet?", "opts": ["Tier-1", "Tier-2", "Tier-3 / Access ISP", "Intranet"], "a": 0, "exp": "Tier-1 ISPs form the Internet's backbone.", "t": 64}, {"q": "What system translates mnemonic domain names into IP addresses?", "opts": ["HTTP", "DNS", "SMTP", "FTP"], "a": 1, "exp": "DNS = Domain Name System translates names to IP addresses.", "t": 65}, {"q": "Which protocol is primarily used to send email?", "opts": ["POP3", "IMAP", "SMTP", "HTTP"], "a": 2, "exp": "SMTP (Simple Mail Transfer Protocol) sends email.", "t": 67}, {"q": "Which email protocol keeps mail stored on the server for multi-device access?", "opts": ["POP3", "IMAP", "SMTP", "MIME"], "a": 1, "exp": "IMAP keeps mail on the server.", "t": 67}, {"q": "What do we call a group of servers distributed around the Internet that stream content from locations near end users?", "opts": ["Botnet", "CDN (Content Delivery Network)", "VPN", "Multicast tree"], "a": 1, "exp": "CDNs are distributed server groups serving nearby users.", "t": 69}, {"q": "Who is credited with the first software implementing the World Wide Web?", "opts": ["Bill Gates", "Tim Berners-Lee", "Steve Jobs", "David Huffman"], "a": 1, "exp": "Tim Berners-Lee created the first Web software (1990).", "t": 70}, {"q": "In a URL, what does 'href' stand for in an anchor tag?", "opts": ["Hyperlink reference frame", "Hypertext reference", "Home reference", "High reference"], "a": 1, "exp": "href = hypertext reference.", "t": 73}, {"q": "XML tags that describe meaning rather than appearance are called:", "opts": ["Syntactic tags", "Semantic tags", "Anchor tags", "CSS tags"], "a": 1, "exp": "Semantic tags describe meaning (vs appearance).", "t": 75}, {"q": "Filling out a form in the browser before it's sent to the server is an example of:", "opts": ["Server-side activity", "Client-side activity", "A DoS attack", "DNS lookup"], "a": 1, "exp": "Actions performed by the browser are client-side.", "t": 76}, {"q": "Which Internet software layer is responsible for dividing long messages into smaller segments (packets)?", "opts": ["Application layer", "Transport layer", "Network layer", "Link layer"], "a": 1, "exp": "The transport layer splits messages into packets.", "t": 78}, {"q": "Which transport protocol is connectionless and unreliable, but efficient - commonly used for DNS lookups and VoIP?", "opts": ["TCP", "UDP", "HTTP", "FTP"], "a": 1, "exp": "UDP is connectionless/unreliable but efficient.", "t": 80}, {"q": "A program that enters a system disguised as a useful program, like a game, is a:", "opts": ["Worm", "Virus", "Trojan horse", "Spam filter"], "a": 2, "exp": "A Trojan horse disguises itself as a desirable program.", "t": 81}, {"q": "An attack that overloads a target with messages, often using a network of infected computers, is a:", "opts": ["Phishing attack", "Denial of Service (DoS) attack", "Spoofing attack", "Spam attack"], "a": 1, "exp": "DoS attacks overload a target, often via a botnet.", "t": 81}]</script>
+<script>
+const DATA = JSON.parse(document.getElementById('data-json').textContent);
+const QUIZ = JSON.parse(document.getElementById('quiz-json').textContent);
+const ALL_TOPICS = DATA.chapters.flatMap(c => c.topics.map(t => ({...t, chapId:c.id, chapTitle:c.title})));
+const totalTopics = ALL_TOPICS.length;
+
+function load(key, def){ try{ const v = localStorage.getItem(key); return v ? JSON.parse(v) : def; }catch(e){ return def; } }
+function save(key, val){ try{ localStorage.setItem(key, JSON.stringify(val)); }catch(e){} }
+
+let state = {
+  completed: load('sp_completed', {}),
+  bookmarks: load('sp_bookmarks', {}),
+  notes: load('sp_notes', {}),
+  highlights: load('sp_highlights', {}),
+  prefs: load('sp_prefs', {theme:'paper', fontSize:20, font:'serif', leftOpen:true, rightOpen:true}),
+  openChaps: load('sp_openchaps', {c1:true}),
+  quizAnswers: load('sp_quiz', {}),
+  lastTopic: load('sp_last', ALL_TOPICS[0].id)
+};
+
+let currentView = 'topic';
+let currentTopicId = state.lastTopic;
+
+function applyPrefs(){
+  const r = document.documentElement;
+  if(state.prefs.theme === 'paper'){ r.removeAttribute('data-theme'); } else { r.setAttribute('data-theme', state.prefs.theme); }
+  r.style.setProperty('--fs', state.prefs.fontSize+'px');
+  r.style.setProperty('--font', state.prefs.font === 'sans' ? 'var(--sans)' : 'var(--serif)');
+  document.getElementById('fontSel').value = state.prefs.font;
+  document.getElementById('sidebar').classList.toggle('collapsed', !state.prefs.leftOpen);
+  document.getElementById('rsidebar').classList.toggle('collapsed', !state.prefs.rightOpen);
+}
+
+function buildTree(){
+  const tree = document.getElementById('tree');
+  tree.innerHTML = '';
+  DATA.chapters.forEach(c => {
+    const open = !!state.openChaps[c.id];
+    const row = document.createElement('div');
+    row.className = 'chaprow' + (open ? ' open' : '');
+    row.innerHTML = `<span class="chev">›</span><span>${c.title}</span>`;
+    row.onclick = () => { state.openChaps[c.id] = !state.openChaps[c.id]; save('sp_openchaps', state.openChaps); buildTree(); };
+    tree.appendChild(row);
+    const list = document.createElement('div');
+    list.className = 'topiclist' + (open ? ' open' : '');
+    c.topics.forEach(t => {
+      const tr = document.createElement('div');
+      tr.className = 'topicrow' + (t.id === currentTopicId && currentView==='topic' ? ' active' : '');
+      tr.innerHTML = `<span class="dot ${state.completed[t.id]?'done':''}"></span><span>${t.num}. ${t.title}</span>`;
+      tr.onclick = () => openTopic(t.id);
+      list.appendChild(tr);
+    });
+    tree.appendChild(list);
+  });
+}
+
+function setActiveNav(view){
+  document.querySelectorAll('.navitem').forEach(b => b.classList.toggle('active', b.dataset.view === view));
+}
+
+function wordHighlightToolbar(){
+  return `<div class="rowactions">
+    <button class="chip" id="bmBtn">☆ Bookmark</button>
+    <span class="chip" style="gap:8px;">Highlight:
+      <span class="swatch" style="background:#EFE8D8;cursor:pointer;" data-c=""></span>
+      <span class="swatch" style="background:#f3d7df;cursor:pointer;" data-c="pink"></span>
+      <span class="swatch" style="background:#d6e5ef;cursor:pointer;" data-c="blue"></span>
+      <span class="swatch" style="background:#dceadb;cursor:pointer;" data-c="green"></span>
+    </span>
+    <button class="chip" id="doneBtn"></button>
+  </div>`;
+}
+
+function openTopic(id){
+  currentView = 'topic'; currentTopicId = id; state.lastTopic = id; save('sp_last', id);
+  const t = ALL_TOPICS.find(x => x.id === id);
+  const chap = DATA.chapters.find(c => c.id === t.chapId);
+  document.getElementById('crumb').textContent = `${DATA.subject} / ${chap.title}`;
+  const saved = state.highlights[id];
+  const bodyHtml = saved || `<ul>${t.pts.map(p=>`<li>${p}</li>`).join('')}</ul>`;
+  const idx = chap.topics.findIndex(x => x.id === id);
+  const prev = chap.topics[idx-1], next = chap.topics[idx+1];
+  document.getElementById('reader').innerHTML = `
+    <h1>${t.num}. ${t.title}</h1>
+    <div class="meta">${chap.title} · ${DATA.exam}</div>
+    <h2>Key points</h2>
+    <div id="bodyText">${bodyHtml}</div>
+    ${wordHighlightToolbar()}
+    <h2>My notes</h2>
+    <textarea class="notesbox" id="noteArea" placeholder="Write your own notes here...">${state.notes[id] || ''}</textarea>
+    <div class="navfoot">
+      <button id="prevBtn" ${!prev?'disabled style="opacity:.4"':''}>← ${prev ? prev.num+'. '+prev.title : 'Start'}</button>
+      <button id="nextBtn" ${!next?'disabled style="opacity:.4"':''}>${next ? next.num+'. '+next.title : 'End'} →</button>
+    </div>`;
+  const doneBtn = document.getElementById('doneBtn');
+  doneBtn.textContent = state.completed[id] ? '✓ Completed' : '○ Mark complete';
+  doneBtn.classList.toggle('active', !!state.completed[id]);
+  doneBtn.onclick = () => { state.completed[id] = !state.completed[id]; save('sp_completed', state.completed); openTopic(id); buildTree(); updateRight(); };
+  const bmBtn = document.getElementById('bmBtn');
+  bmBtn.textContent = state.bookmarks[id] ? '★ Bookmarked' : '☆ Bookmark';
+  bmBtn.classList.toggle('active', !!state.bookmarks[id]);
+  bmBtn.onclick = () => { if(state.bookmarks[id]) delete state.bookmarks[id]; else state.bookmarks[id] = true; save('sp_bookmarks', state.bookmarks); openTopic(id); };
+  document.querySelectorAll('.swatch').forEach(sw => {
+    sw.onclick = () => {
+      const sel = window.getSelection();
+      if(!sel || sel.rangeCount===0 || sel.isCollapsed) return;
+      const range = sel.getRangeAt(0);
+      const container = document.getElementById('bodyText');
+      if(!container.contains(range.commonAncestorContainer)) return;
+      const mark = document.createElement('mark');
+      if(sw.dataset.c) mark.className = sw.dataset.c;
+      try{ range.surroundContents(mark); }catch(e){ return; }
+      sel.removeAllRanges();
+      state.highlights[id] = container.innerHTML;
+      save('sp_highlights', state.highlights);
+    };
+  });
+  const noteArea = document.getElementById('noteArea');
+  let noteTimer;
+  noteArea.oninput = () => { clearTimeout(noteTimer); noteTimer = setTimeout(()=>{ state.notes[id] = noteArea.value; save('sp_notes', state.notes); }, 400); };
+  if(prev) document.getElementById('prevBtn').onclick = () => openTopic(prev.id);
+  if(next) document.getElementById('nextBtn').onclick = () => openTopic(next.id);
+  setActiveNav('');
+  buildTree();
+  updateRight();
+  document.querySelector('.content').scrollTop = 0;
+}
+
+function updateRight(){
+  const t = ALL_TOPICS.find(x => x.id === currentTopicId);
+  if(!t || currentView !== 'topic'){ document.getElementById('tocList').innerHTML=''; document.getElementById('chapProg').style.width='0%'; document.getElementById('chapProgLabel').textContent=''; return; }
+  const chap = DATA.chapters.find(c => c.id === t.chapId);
+  const toc = document.getElementById('tocList');
+  toc.innerHTML = chap.topics.map(x => `<div class="toclink ${x.id===t.id?'active':''}" data-id="${x.id}">${x.num}. ${x.title}</div>`).join('');
+  toc.querySelectorAll('.toclink').forEach(el => el.onclick = () => openTopic(el.dataset.id));
+  const done = chap.topics.filter(x => state.completed[x.id]).length;
+  document.getElementById('chapProg').style.width = (done/chap.topics.length*100)+'%';
+  document.getElementById('chapProgLabel').textContent = `${done} / ${chap.topics.length} topics complete`;
+}
+
+function renderDashboard(){
+  currentView = 'dashboard'; setActiveNav('dashboard');
+  document.getElementById('crumb').textContent = DATA.subject;
+  const doneCount = Object.values(state.completed).filter(Boolean).length;
+  const pct = Math.round(doneCount/totalTopics*100);
+  const recent = ALL_TOPICS.filter(t => state.notes[t.id] || state.completed[t.id] || t.id===state.lastTopic).slice(0,1);
+  const last = ALL_TOPICS.find(x=>x.id===state.lastTopic) || ALL_TOPICS[0];
+  document.getElementById('reader').innerHTML = `
+    <h1>Welcome back</h1>
+    <div class="meta">${DATA.exam}</div>
+    <div class="dgrid">
+      <div class="stat"><div class="num">${DATA.chapters.length}</div><div class="lbl">Subjects/Chapters</div></div>
+      <div class="stat"><div class="num">${totalTopics}</div><div class="lbl">Total Topics</div></div>
+      <div class="stat"><div class="num">${doneCount}</div><div class="lbl">Completed</div></div>
+      <div class="stat"><div class="num">${pct}%</div><div class="lbl">Overall Progress</div></div>
+    </div>
+    <div class="progwrap"><div class="progbar" style="width:${pct}%"></div></div>
+    <button class="contbtn" id="contBtn">Continue reading: ${last.num}. ${last.title}</button>
+    <h2>Recently studied</h2>
+    <div class="recentlist">${DATA.chapters.map(c=>`<div class="reclink" data-id="${c.topics[0].id}">${c.title} <span style="color:var(--text2);font-size:13px;">(${c.range})</span></div>`).join('')}</div>
+  `;
+  document.getElementById('contBtn').onclick = () => openTopic(last.id);
+  document.querySelectorAll('.recentlist .reclink').forEach(el=> el.onclick = () => openTopic(el.dataset.id));
+  document.getElementById('tocList').innerHTML=''; document.getElementById('chapProg').style.width='0%'; document.getElementById('chapProgLabel').textContent='';
+}
+
+function renderChapters(){
+  currentView = 'chapters'; setActiveNav('chapters');
+  document.getElementById('crumb').textContent = 'All Chapters';
+  document.getElementById('reader').innerHTML = `<h1>All Chapters</h1><div class="meta">${DATA.exam}</div>` +
+    DATA.chapters.map(c => {
+      const done = c.topics.filter(x=>state.completed[x.id]).length;
+      return `<h2 style="margin-top:34px;">${c.title} · ${c.range}</h2>
+      <ul>${c.topics.map(t=>`<li style="cursor:pointer;" class="jumplink" data-id="${t.id}">${t.num}. ${t.title} ${state.completed[t.id]?'✓':''}</li>`).join('')}</ul>`;
+    }).join('');
+  document.querySelectorAll('.jumplink').forEach(el => el.onclick = () => openTopic(el.dataset.id));
+  document.getElementById('tocList').innerHTML=''; document.getElementById('chapProg').style.width='0%'; document.getElementById('chapProgLabel').textContent='';
+}
+
+function renderBookmarks(){
+  currentView = 'bookmarks'; setActiveNav('bookmarks');
+  document.getElementById('crumb').textContent = 'Bookmarks';
+  const ids = Object.keys(state.bookmarks).filter(id=>state.bookmarks[id]);
+  const items = ids.map(id => ALL_TOPICS.find(t=>t.id===id)).filter(Boolean);
+  document.getElementById('reader').innerHTML = `<h1>Bookmarks</h1><div class="meta">Saved sections</div>` +
+    (items.length ? items.map(t=>`<div class="bmcard" data-id="${t.id}"><div class="tt">${t.num}. ${t.title}</div><div class="ch">${t.chapTitle}</div></div>`).join('')
+    : `<p style="color:var(--text2)">No bookmarks yet. Open a topic and tap ☆ Bookmark to save it here.</p>`);
+  document.querySelectorAll('.bmcard').forEach(el => el.onclick = () => openTopic(el.dataset.id));
+  document.getElementById('tocList').innerHTML=''; document.getElementById('chapProg').style.width='0%'; document.getElementById('chapProgLabel').textContent='';
+}
+
+function renderProgress(){
+  currentView = 'progress'; setActiveNav('progress');
+  document.getElementById('crumb').textContent = 'Study Progress';
+  document.getElementById('reader').innerHTML = `<h1>Study Progress</h1><div class="meta">Per-chapter completion</div>` +
+    DATA.chapters.map(c=>{
+      const done = c.topics.filter(x=>state.completed[x.id]).length;
+      const pct = Math.round(done/c.topics.length*100);
+      return `<h2 style="margin-top:28px;">${c.title}</h2>
+      <div class="progwrap"><div class="progbar" style="width:${pct}%"></div></div>
+      <div class="mono" style="font-size:13px;color:var(--text2);margin-top:6px;">${done} / ${c.topics.length} topics (${pct}%)</div>`;
+    }).join('');
+  document.getElementById('tocList').innerHTML=''; document.getElementById('chapProg').style.width='0%'; document.getElementById('chapProgLabel').textContent='';
+}
+
+function renderQuiz(){
+  currentView = 'quiz'; setActiveNav('quiz');
+  document.getElementById('crumb').textContent = 'Practice Questions';
+  const answered = Object.keys(state.quizAnswers).length;
+  const correct = Object.values(state.quizAnswers).filter(v=>v.correct).length;
+  document.getElementById('reader').innerHTML = `<h1>Practice Questions</h1>
+    <div class="meta">${QUIZ.length} multiple-choice questions covering all 81 topics</div>
+    <div class="qscore">Score: ${correct} correct out of ${answered} answered (${QUIZ.length} total)</div>
+    <div id="qlist"></div>`;
+  const qlist = document.getElementById('qlist');
+  QUIZ.forEach((q, i) => {
+    const card = document.createElement('div'); card.className='qcard';
+    const prev = state.quizAnswers[i];
+    card.innerHTML = `<div style="font-weight:600;margin-bottom:10px;">${i+1}. ${q.q}</div>
+      ${q.opts.map((o,j)=>`<button class="qopt" data-j="${j}">${o}</button>`).join('')}
+      <div class="qexp" id="exp${i}">${q.exp}</div>`;
+    qlist.appendChild(card);
+    const opts = card.querySelectorAll('.qopt');
+    function lockIn(j){
+      opts.forEach((b,k)=>{ b.disabled=true; if(k===q.a) b.classList.add('correct'); else if(k===j) b.classList.add('wrong'); });
+      card.querySelector('.qexp').style.display='block';
+    }
+    if(prev !== undefined) lockIn(prev.picked);
+    opts.forEach((b,j) => b.onclick = () => {
+      if(opts[0].disabled) return;
+      state.quizAnswers[i] = {picked:j, correct:j===q.a};
+      save('sp_quiz', state.quizAnswers);
+      lockIn(j);
+      renderQuiz();
+    });
+  });
+  document.getElementById('tocList').innerHTML=''; document.getElementById('chapProg').style.width='0%'; document.getElementById('chapProgLabel').textContent='';
+}
+
+document.querySelectorAll('.navitem').forEach(b => b.onclick = () => {
+  const v = b.dataset.view;
+  if(v==='dashboard') renderDashboard();
+  else if(v==='chapters') renderChapters();
+  else if(v==='bookmarks') renderBookmarks();
+  else if(v==='progress') renderProgress();
+  else if(v==='quiz') renderQuiz();
+});
+
+document.getElementById('toggleLeft').onclick = () => { state.prefs.leftOpen = !state.prefs.leftOpen; save('sp_prefs', state.prefs); applyPrefs(); };
+document.getElementById('toggleRight').onclick = () => { state.prefs.rightOpen = !state.prefs.rightOpen; save('sp_prefs', state.prefs); applyPrefs(); };
+document.getElementById('fontUp').onclick = () => { state.prefs.fontSize = Math.min(28, state.prefs.fontSize+1); save('sp_prefs', state.prefs); applyPrefs(); };
+document.getElementById('fontDown').onclick = () => { state.prefs.fontSize = Math.max(16, state.prefs.fontSize-1); save('sp_prefs', state.prefs); applyPrefs(); };
+document.getElementById('fontSel').onchange = (e) => { state.prefs.font = e.target.value; save('sp_prefs', state.prefs); applyPrefs(); };
+document.querySelectorAll('.themebtn').forEach(b => b.onclick = () => { state.prefs.theme = b.dataset.theme; save('sp_prefs', state.prefs); applyPrefs(); });
+document.getElementById('distractBtn').onclick = () => { document.getElementById('app').classList.add('distraction'); document.getElementById('fab').classList.remove('hidden'); };
+document.getElementById('fab').onclick = () => { document.getElementById('app').classList.remove('distraction'); document.getElementById('fab').classList.add('hidden'); };
+
+applyPrefs();
+buildTree();
+openTopic(currentTopicId);
+</script>
+</body>
+</html>
