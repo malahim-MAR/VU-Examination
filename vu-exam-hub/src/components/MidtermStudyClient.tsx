@@ -118,7 +118,10 @@ export function MidtermStudyClient({
   const [quizOrder, setQuizOrder] = useState<number[]>([]);
   const [quizIdx, setQuizIdx] = useState(0);
   const [quizScore, setQuizScore] = useState(0);
-  const [quizWrong, setQuizWrong] = useState<QuizQuestion[]>([]);
+  const [optionOrders, setOptionOrders] = useState<number[][]>([]);
+  const [quizAnswers, setQuizAnswers] = useState<
+    Array<{ question: QuizQuestion; chosen: number }>
+  >([]);
   const [selectedOpt, setSelectedOpt] = useState<number | null>(null);
 
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -172,9 +175,10 @@ export function MidtermStudyClient({
       const group = quizzes[qi];
       if (group) {
         setQuizOrder(shuffleIndices(group.qs.length));
+        setOptionOrders(group.qs.map((q) => shuffleIndices(q.opts.length)));
         setQuizIdx(0);
         setQuizScore(0);
-        setQuizWrong([]);
+        setQuizAnswers([]);
         setSelectedOpt(null);
       }
     }
@@ -279,12 +283,11 @@ export function MidtermStudyClient({
   const handleOptionClick = (optIdx: number, question: QuizQuestion) => {
     if (selectedOpt !== null) return;
     setSelectedOpt(optIdx);
+    setQuizAnswers((answers) => [...answers, { question, chosen: optIdx }]);
     const isCorrect = optIdx === question.a;
     const nextScore = isCorrect ? quizScore + 1 : quizScore;
     if (isCorrect) {
       setQuizScore(nextScore);
-    } else {
-      setQuizWrong((prev) => [...prev, question]);
     }
 
     // If this was the last question, record best score when advancing or right away
@@ -305,9 +308,10 @@ export function MidtermStudyClient({
   const restartQuiz = () => {
     if (!currentQuiz) return;
     setQuizOrder(shuffleIndices(currentQuiz.qs.length));
+    setOptionOrders(currentQuiz.qs.map((q) => shuffleIndices(q.opts.length)));
     setQuizIdx(0);
     setQuizScore(0);
-    setQuizWrong([]);
+    setQuizAnswers([]);
     setSelectedOpt(null);
   };
 
@@ -613,7 +617,7 @@ export function MidtermStudyClient({
                         </p>
 
                         <div>
-                          {q.opts.map((opt, k) => {
+                          {(optionOrders[quizOrder[quizIdx]] ?? []).map((k) => {
                             const answered = selectedOpt !== null;
                             const isCorrectOpt = k === q.a;
                             const isChosenWrong =
@@ -639,7 +643,7 @@ export function MidtermStudyClient({
                                     : "cursor-default"
                                 }`}
                               >
-                                {opt}
+                                {q.opts[k]}
                               </button>
                             );
                           })}
@@ -679,7 +683,7 @@ export function MidtermStudyClient({
                       pct >= 80
                         ? "Strong. Move on."
                         : pct >= 60
-                        ? "Decent. Review the misses below."
+                        ? "Decent. Review your answers below."
                         : "Worth another pass through these topics first.";
                     return (
                       <div>
@@ -703,18 +707,29 @@ export function MidtermStudyClient({
                           </button>
                         </div>
 
-                        {quizWrong.length > 0 && (
+                        {quizAnswers.length > 0 && (
                           <div className="mt-7">
-                            <div className="py-2 font-semibold">To review</div>
-                            {quizWrong.map((wq, idx) => (
+                            <h2 className="py-2 text-lg font-semibold">Your answer review</h2>
+                            {quizAnswers.map(({ question: wq, chosen }, idx) => (
                               <div
                                 key={idx}
-                                className="border-t border-[var(--border)] py-3 text-[14.5px] leading-relaxed"
+                                className="mb-4 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 text-[14.5px] leading-relaxed"
                               >
-                                {wq.q.split("\n")[0]}
-                                <small className="mt-1 block text-[var(--muted)]">
-                                  {wq.opts[wq.a]} — {wq.exp}
-                                </small>
+                                <p className="mb-2 text-sm font-semibold text-[var(--accent)]">
+                                  Question {idx + 1} · {chosen === wq.a ? "Correct" : "Incorrect"}
+                                </p>
+                                <p className="whitespace-pre-line font-semibold">{wq.q}</p>
+                                <dl className="mt-3 space-y-2">
+                                  <div className={`rounded-lg p-3 ${chosen === wq.a ? "bg-[var(--good)]" : "bg-[var(--bad)]"}`}>
+                                    <dt className="text-xs font-semibold uppercase tracking-wide">Your choice</dt>
+                                    <dd className="mt-1">{wq.opts[chosen]}</dd>
+                                  </div>
+                                  <div className="rounded-lg bg-[var(--good)] p-3">
+                                    <dt className="text-xs font-semibold uppercase tracking-wide">Correct answer</dt>
+                                    <dd className="mt-1">{wq.opts[wq.a]}</dd>
+                                  </div>
+                                </dl>
+                                <p className="mt-3 text-[var(--muted)]">{wq.exp}</p>
                               </div>
                             ))}
                           </div>
