@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Literata", Georgia, "Iowan Old Style", serif;
+}
+
+/* Study Reader Theme Variables (matches Summary - CS101 Midterms.html) */
+.study-shell {
+  --bg: #FAF8F4;
+  --surface: #FFFFFF;
+  --text: #2B2A28;
+  --muted: #7A766E;
+  --border: #E8E3DA;
+  --accent: #3F6B5B;
+  --soft: #EEF3F0;
+  --good: #DDEBE2;
+  --bad: #F4DEDB;
+  --fs: 19px;
+}
+
+.study-shell[data-theme="sepia"] {
+  --bg: #F3EBDC;
+  --surface: #F9F3E6;
+  --text: #3B3123;
+  --muted: #8A7A62;
+  --border: #E0D3B8;
+  --accent: #8E5F28;
+  --soft: #EBDFC6;
+  --good: #DCE5C8;
+  --bad: #F0D5C8;
+}
+
+.study-shell[data-theme="dark"] {
+  --bg: #1B1C1B;
+  --surface: #232524;
+  --text: #E6E3DC;
+  --muted: #9A968D;
+  --border: #343634;
+  --accent: #8FBFA9;
+  --soft: #2A3330;
+  --good: #26382E;
+  --bad: #3E2A28;
+}

@@ -1,0 +1,2291 @@
+{
+  "study": {
+    "subject": "CS101 - Introduction to Computing",
+    "exam": "Fall 2026 Midterm - Dec 07, 2026 - 60 min, 50 MCQs, best 40 graded",
+    "chapters": [
+      {
+        "id": "c1",
+        "title": "Search & Intro to CS",
+        "range": "Topics 1-9",
+        "topics": [
+          {
+            "id": "t1",
+            "num": 1,
+            "title": "Introduction to Computer Science",
+            "pts": [
+              "CS studies hardware, software, programming, networks, graphics, robots, databases, security, algorithms, info processing.",
+              "Hardware = physical parts; Software = instructions telling hardware what to do.",
+              "Algorithm = set of instructions to perform a task.",
+              "CS jobs rank #1 internationally (Forbes); strong local job market too."
+            ]
+          },
+          {
+            "id": "t2",
+            "num": 2,
+            "title": "Breadth First Learning",
+            "pts": [
+              "Breadth First = intro to many courses before specializing; opposite is Depth First Learning.",
+              "Preview list: search, history, storage, manipulation, OS, networking, algorithms, programming, SE, data abstraction, DB, AI, Word/Excel/PowerPoint/Access/web dev."
+            ]
+          },
+          {
+            "id": "t3",
+            "num": 3,
+            "title": "Search Engines",
+            "pts": [
+              "Query = words typed to search engine; Google returns pages containing all query terms.",
+              "Query formulation matters: use the right term (e.g. 'headache' not 'head hurts').",
+              "Google is case-insensitive.",
+              "Can search via microphone; 'Flip a Coin' works as a query."
+            ]
+          },
+          {
+            "id": "t4",
+            "num": 4,
+            "title": "Searching Tricks",
+            "pts": [
+              "'Weather <city>' shows weather.",
+              "Google calculator: 12*391, sin 90, tan 80 etc.",
+              "Currency/unit conversion queries work directly in search box."
+            ]
+          },
+          {
+            "id": "t5",
+            "num": 5,
+            "title": "Search Operators (1)",
+            "pts": [
+              "@site searches social media (query @facebook).",
+              "pkr <number> searches by price.",
+              "#tag searches hashtags.",
+              "'-word' excludes a word; \"exact phrase\" in quotes; * is wildcard."
+            ]
+          },
+          {
+            "id": "t6",
+            "num": 6,
+            "title": "Search Operators (2)",
+            "pts": [
+              "num1..num2 searches a numeric range.",
+              "AND/OR are Boolean operators.",
+              "site:, related:, info:, cache:, filetype:/ext: are operators."
+            ]
+          },
+          {
+            "id": "t7",
+            "num": 7,
+            "title": "Search Operators (3)",
+            "pts": [
+              "stocks:, map:, movie:, define: operators.",
+              "images.google.com for reverse/image search.",
+              "'Tilt' query rotates the Google results page for fun."
+            ]
+          },
+          {
+            "id": "t8",
+            "num": 8,
+            "title": "Advanced Search Operators",
+            "pts": [
+              "intitle/allintitle = term(s) in page title.",
+              "inurl/allinurl = term(s) in URL.",
+              "intext/allintext = term(s) in body text.",
+              "AROUND(n) = proximity search within n words."
+            ]
+          },
+          {
+            "id": "t9",
+            "num": 9,
+            "title": "What We Should Not Search",
+            "pts": [
+              "3 reasons to avoid certain searches: ads targeting, security agency attention, malware risk.",
+              "Avoid: email, medical issues, name, location (ads); bombs/weapons/hacking/religion/politics (dangerous); free music (viruses); smokers' lungs/skin conditions (unpleasant results)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "title": "Number Systems & Data Representation",
+        "range": "Topics 10-31",
+        "topics": [
+          {
+            "id": "t10",
+            "num": 10,
+            "title": "Roots of Computing",
+            "pts": [
+              "Abacus -> gear machines (Pascal, Leibniz, Babbage) -> punch cards (Hollerith, led to IBM) -> electromechanical (Mark I) -> ENIAC (vacuum tubes, Mauchly & Eckert).",
+              "ENIAC: 1800 sq ft, 20,000 vacuum tubes, $487,000, 30 tons.",
+              "Milestones: transistor, ICs, Apple 1976, IBM PC 1981."
+            ]
+          },
+          {
+            "id": "t11",
+            "num": 11,
+            "title": "Bits",
+            "pts": [
+              "Bit = basic storage unit, 0 or 1. Byte=8 bits, KB=1024B, MB=1024KB, GB=1024MB.",
+              "n bits give 2^n patterns (8 bits = 256).",
+              "Decimal-to-binary place values: 128 64 32 16 8 4 2 1. e.g. 65=01000001 (ASCII 'A')."
+            ]
+          },
+          {
+            "id": "t12",
+            "num": 12,
+            "title": "Boolean Operations",
+            "pts": [
+              "AND: 1 only if both inputs 1. OR: 1 if any input 1.",
+              "XOR: 1 if inputs differ. NOT: flips the bit.",
+              "Named after George Boole."
+            ]
+          },
+          {
+            "id": "t13",
+            "num": 13,
+            "title": "Hexadecimal Notation",
+            "pts": [
+              "Hex = shorthand for 4-bit groups (0-9,A-F).",
+              "Split binary into 4-bit chunks from the right, convert each.",
+              "Example: 111010000101010100010111 -> E85517."
+            ]
+          },
+          {
+            "id": "t14",
+            "num": 14,
+            "title": "Storing a Bit",
+            "pts": [
+              "Main memory = cells of 8 bits (bytes), each with a unique address.",
+              "RAM = random access memory (any order).",
+              "DRAM stores charge, refreshes often; SDRAM = faster synchronized DRAM."
+            ]
+          },
+          {
+            "id": "t15",
+            "num": 15,
+            "title": "Magnetic Systems",
+            "pts": [
+              "Mass/secondary storage: magnetic disks, CDs, tapes, flash, SSDs - less volatile, cheaper, bigger than RAM.",
+              "Disk has tracks (circles) divided into sectors; seek time + rotation delay = access time; transfer rate = speed of data movement."
+            ]
+          },
+          {
+            "id": "t16",
+            "num": 16,
+            "title": "Optical Systems",
+            "pts": [
+              "CD: 12cm, single spiral track, ~600-700MB, laser reads reflective pits.",
+              "DVD: multiple layers, GBs. Blu-ray: blue-violet laser, 5x DVD capacity.",
+              "Optical slower for random access than magnetic (single track)."
+            ]
+          },
+          {
+            "id": "t17",
+            "num": 17,
+            "title": "Flash Drives",
+            "pts": [
+              "Stores bits via trapped electrons in silicon dioxide; no power needed to retain data; wears out with repeated erasing.",
+              "SSD = flash replacing magnetic disks (fast, quiet, costly).",
+              "SD/SDHC(32GB)/SDXC(>TB) card types."
+            ]
+          },
+          {
+            "id": "t18",
+            "num": 18,
+            "title": "Representing Text",
+            "pts": [
+              "Each character = unique bit pattern, usually 8 bits.",
+              "ASCII: 7 bits = 128 characters.",
+              "Unicode: ~21-bit, supports world languages. UTF-8: 24-32 bits, compatible with ASCII."
+            ]
+          },
+          {
+            "id": "t19",
+            "num": 19,
+            "title": "Representing Numeric Values",
+            "pts": [
+              "Storing numbers as Unicode text is inefficient.",
+              "n bits represent 2^n values (16 bits = 65,536 values).",
+              "Two main methods: Two's complement (whole numbers) and Floating point (fractions)."
+            ]
+          },
+          {
+            "id": "t20",
+            "num": 20,
+            "title": "Representing Images",
+            "pts": [
+              "Pixel = picture element; image = bitmap of pixel values.",
+              "B/W = 1 bit/pixel; grayscale = 8 bits; color RGB = 3 bytes/pixel (1 byte each R,G,B).",
+              "Scalable fonts: TrueType (MS/Apple), PostScript (Adobe)."
+            ]
+          },
+          {
+            "id": "t21",
+            "num": 21,
+            "title": "Representing Sound",
+            "pts": [
+              "Amplitude sampled at regular intervals; telephone=8000 samples/sec, CD=44,100 samples/sec (16-bit, 32-bit stereo).",
+              "MIDI encodes performance instructions (like sheet music), not actual sound - very compact but synthesizer-dependent."
+            ]
+          },
+          {
+            "id": "t22",
+            "num": 22,
+            "title": "Binary Notation",
+            "pts": [
+              "Place values double leftward: 1,2,4,8,16,32,64,128 (base 2) vs base 10 (1,10,100).",
+              "255 = 11111111 (sum of all place values).",
+              "Algorithm: repeated division by 2, read remainders bottom-to-top (13 -> 1101)."
+            ]
+          },
+          {
+            "id": "t23",
+            "num": 23,
+            "title": "Binary Addition",
+            "pts": [
+              "Rules: 0+0=0, 1+0=1, 0+1=1, 1+1=0 carry 1.",
+              "Add right to left like decimal addition, carrying on reaching '10'."
+            ]
+          },
+          {
+            "id": "t24",
+            "num": 24,
+            "title": "Fraction in Binary",
+            "pts": [
+              "Radix point = binary's decimal point; left=whole number, right=fraction.",
+              "Align radix points before adding, e.g. 10.011 + 100.11 = 111.001."
+            ]
+          },
+          {
+            "id": "t25",
+            "num": 25,
+            "title": "2's Complement Notation",
+            "pts": [
+              "Most popular way to store signed integers (usually 32 bits); leftmost bit = sign bit.",
+              "Convert pos<->neg: copy bits from right until first 1, then flip remaining bits (7=0111 -> -7=1001).",
+              "Overflow: 4 bits max is 7/-8; 32-bit max positive = 2,147,483,647."
+            ]
+          },
+          {
+            "id": "t26",
+            "num": 26,
+            "title": "Excess Notation",
+            "pts": [
+              "Another integer scheme: fixed bits, first pattern with leading 1 = zero.",
+              "Each value = binary value minus the excess amount, e.g. Excess-8: 1011(=11 binary) represents 3.",
+              "Used later for floating point exponent field."
+            ]
+          },
+          {
+            "id": "t27",
+            "num": 27,
+            "title": "Floating Point Notation",
+            "pts": [
+              "8-bit demo format: 1 sign bit + 3-bit exponent (Excess-4) + 4-bit mantissa.",
+              "Decode: shift radix point per exponent value; sign bit decides +/-.",
+              "Normalized form: mantissa starts with leftmost 1 (except zero = all 0s)."
+            ]
+          },
+          {
+            "id": "t28",
+            "num": 28,
+            "title": "Truncation Errors in Floating Point",
+            "pts": [
+              "Mantissa field limits cause round-off/truncation errors (e.g. 2 5/8 truncates to 2 1/2 in 8-bit system).",
+              "Fixes: longer mantissa (real systems use 32+ bits); add small values together first before adding to large ones; store money in pennies (integers) to avoid nonterminating binary fractions."
+            ]
+          },
+          {
+            "id": "t29",
+            "num": 29,
+            "title": "Data Compression: Generic Techniques",
+            "pts": [
+              "Lossless (no data lost) vs Lossy (some loss, more compression - good for images/audio).",
+              "Run-length encoding: replaces repeated sequences with value+count.",
+              "Huffman/frequency-dependent encoding: short codes for frequent items.",
+              "Dictionary encoding (word processors); adaptive/LZW grows dictionary during encoding."
+            ]
+          },
+          {
+            "id": "t30",
+            "num": 30,
+            "title": "Data Compression: Compressing Images",
+            "pts": [
+              "GIF: 256-color palette (dictionary), lossy, good for simple animation/transparency.",
+              "JPEG: baseline standard is lossy; averages chrominance in 2x2 blocks, applies discrete cosine transform on 8x8 blocks; compresses 10-30x with little visible loss.",
+              "TIFF: mainly a storage format (with metadata), not primarily for compression."
+            ]
+          },
+          {
+            "id": "t31",
+            "num": 31,
+            "title": "Data Compression: Audio and Video",
+            "pts": [
+              "MPEG = video/audio compression standard family (ISO).",
+              "Video: I-frames fully encoded; in-between frames use relative encoding.",
+              "MP3 (MPEG layer 3): exploits temporal masking & frequency masking of human ear.",
+              "Speed units: bps, Kbps, Mbps, Gbps."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c3",
+        "title": "CPU & Data Manipulation",
+        "range": "Topics 32-44",
+        "topics": [
+          {
+            "id": "t32",
+            "num": 32,
+            "title": "CPU Basics",
+            "pts": [
+              "CPU = ALU (arithmetic/logic) + Control unit + Register unit.",
+              "General-purpose registers hold temp data for ALU operations.",
+              "Bus connects CPU & main memory for read/write by address.",
+              "Adding memory values needs: load, load, add, store (5 steps incl. halt/next)."
+            ]
+          },
+          {
+            "id": "t33",
+            "num": 33,
+            "title": "Stored Program Concept",
+            "pts": [
+              "Early computers were rewired by hand (pegboards) - inflexible.",
+              "Stored-program concept: program stored in memory like data, so changing the program = changing memory contents, not rewiring.",
+              "Often (loosely) credited to von Neumann."
+            ]
+          },
+          {
+            "id": "t34",
+            "num": 34,
+            "title": "CPU Architecture Philosophies",
+            "pts": [
+              "Machine language = CPU's instruction set as bit patterns.",
+              "RISC = reduced instruction set (efficient, cheap) e.g. ARM, old PowerPC.",
+              "CISC = complex instruction set (rich, handles complexity) e.g. Intel/AMD.",
+              "ARM dominates low-power mobile devices."
+            ]
+          },
+          {
+            "id": "t35",
+            "num": 35,
+            "title": "Machine Instruction Categories",
+            "pts": [
+              "Data transfer group: LOAD (memory->register), STORE (register->memory), I/O instructions.",
+              "Arithmetic/logic group: tells ALU to operate.",
+              "Control group: directs program flow (jumps, halts), not data."
+            ]
+          },
+          {
+            "id": "t36",
+            "num": 36,
+            "title": "Program Execution",
+            "pts": [
+              "Machine cycle: fetch -> decode -> execute, in memory order unless JUMP.",
+              "Instruction register = current instruction; Program counter = address of next instruction."
+            ]
+          },
+          {
+            "id": "t37",
+            "num": 37,
+            "title": "Program Execution Example",
+            "pts": [
+              "Worked example: LOAD reg5, LOAD reg6, ADD (two's complement) -> reg0, STORE reg0 to memory, HALT.",
+              "Program counter increments after each fetch (e.g. A2->A4->A6->A8->AA)."
+            ]
+          },
+          {
+            "id": "t38",
+            "num": 38,
+            "title": "Logic Operators (Bitwise)",
+            "pts": [
+              "AND with mask of 0s forces 0s (masking); AND with 1s copies through other operand.",
+              "OR with mask of 1s forces 1s; OR with 0s copies through.",
+              "XOR with all 1s = complement (bit inversion) - e.g. invert image colors."
+            ]
+          },
+          {
+            "id": "t39",
+            "num": 39,
+            "title": "Rotation and Shift",
+            "pts": [
+              "Circular shift (rotation): bit that falls off wraps to the other end.",
+              "Logical shift: falls-off bit discarded, hole filled with 0. Left shift = x2, right shift = /2.",
+              "Arithmetic shift: preserves sign bit on right shift."
+            ]
+          },
+          {
+            "id": "t40",
+            "num": 40,
+            "title": "Arithmetic Operators",
+            "pts": [
+              "Subtraction = addition of the negative (two's complement).",
+              "Multiplication = repeated addition; Division = repeated subtraction.",
+              "Floating point addition needs separate sign/exponent/mantissa handling - different process than integer addition."
+            ]
+          },
+          {
+            "id": "t41",
+            "num": 41,
+            "title": "Role of Controller",
+            "pts": [
+              "Controller = intermediary between CPU/bus and peripheral devices; may be its own small computer.",
+              "Port = external connector on the back of a computer.",
+              "USB/FireWire = standardized controllers handling many device types."
+            ]
+          },
+          {
+            "id": "t42",
+            "num": 42,
+            "title": "DMA and Handshaking",
+            "pts": [
+              "DMA = controller accesses main memory directly, without CPU, freeing CPU for other work.",
+              "Downside: complicates bus coordination.",
+              "Von Neumann bottleneck = central bus becomes the performance limiter."
+            ]
+          },
+          {
+            "id": "t43",
+            "num": 43,
+            "title": "Communication Media and Rates",
+            "pts": [
+              "Parallel: multiple lines at once, fast, complex wiring.",
+              "Serial: one bit after another, simpler, slower; USB/FireWire (short, fast), Ethernet (longer).",
+              "Units: bps, Kbps, Mbps, Gbps. 8Kbps = 1KB/sec."
+            ]
+          },
+          {
+            "id": "t44",
+            "num": 44,
+            "title": "Pipelining",
+            "pts": [
+              "Signals travel at light speed max (~1ft/nanosecond) - a physical speed limit.",
+              "Throughput = total work done in given time (the real goal, not just speed).",
+              "Pipelining overlaps machine-cycle steps (fetch next while executing current); JUMP wastes pipeline gains."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c4",
+        "title": "Operating Systems",
+        "range": "Topics 45-58",
+        "topics": [
+          {
+            "id": "t45",
+            "num": 45,
+            "title": "Operating Systems: History",
+            "pts": [
+              "Early computers: room-sized, manual setup per 'job', sign-up sheets for time blocks.",
+              "Computer operator separated users from machine; batch processing = jobs run as a collected batch.",
+              "Job queue usually FIFO but priority can bump jobs; JCL = job control language.",
+              "Interactive processing let programs dialogue with users via terminals."
+            ]
+          },
+          {
+            "id": "t46",
+            "num": 46,
+            "title": "OS Basic Concepts (I)",
+            "pts": [
+              "Real-time processing: meets external-world deadlines (e.g. missile guidance, radar).",
+              "Time-sharing: services multiple users via rapid switching (ready/active/waiting states).",
+              "Multiprogramming = small time-slices per job; Multitasking = one user, multiple tasks at once."
+            ]
+          },
+          {
+            "id": "t47",
+            "num": 47,
+            "title": "OS Basic Concepts (II)",
+            "pts": [
+              "Multiuser systems reduced need for a human operator -> role shifted to system administrator (installs, manages accounts, troubleshoots).",
+              "Multiprocessor OS handles load balancing and scaling.",
+              "Embedded systems (phones, vehicles, appliances): VxWorks, Windows CE, Palm OS."
+            ]
+          },
+          {
+            "id": "t48",
+            "num": 48,
+            "title": "Software Classification",
+            "pts": [
+              "Application software: task-specific (spreadsheets, games, DB systems).",
+              "System software: OS + utility software (formatting disks, compression, multimedia, networking tools) that supports applications."
+            ]
+          },
+          {
+            "id": "t49",
+            "num": 49,
+            "title": "OS Components (I)",
+            "pts": [
+              "User interface: shells (text) vs GUI (icons, mouse/touch).",
+              "UNIX offers multiple shells (Bourne, C, Korn) and GUI (X11).",
+              "Window manager allocates screen space and routes input to the right app (e.g. KDE, GNOME on Linux)."
+            ]
+          },
+          {
+            "id": "t50",
+            "num": 50,
+            "title": "OS Components (II)",
+            "pts": [
+              "Kernel = internal OS core: file manager (tracks files/dirs/paths, access, free space), device drivers (translate to device-specific steps), memory manager (allocates RAM, handles paging/virtual memory).",
+              "Scheduler & dispatcher also live in the kernel (detailed in Topic 53)."
+            ]
+          },
+          {
+            "id": "t51",
+            "num": 51,
+            "title": "Process of Booting",
+            "pts": [
+              "Booting = loading OS from storage into volatile main memory on startup.",
+              "ROM (nonvolatile) holds the boot loader, which transfers the OS into RAM then jumps execution to it.",
+              "Why not store whole OS in ROM: inefficient + frequent OS updates needed."
+            ]
+          },
+          {
+            "id": "t52",
+            "num": 52,
+            "title": "Process and Administration (1)",
+            "pts": [
+              "Program (static) vs Process (dynamic activity of running a program) - like sheet music vs a performance.",
+              "Process state = snapshot: program counter, registers, memory values at a moment."
+            ]
+          },
+          {
+            "id": "t53",
+            "num": 53,
+            "title": "Process and Administration (2)",
+            "pts": [
+              "Scheduler maintains the process table (ready/waiting, priority, memory).",
+              "Dispatcher allocates CPU time slices; process switch (context switch) changes active process.",
+              "Interrupt signals end of a time slice -> interrupt handler saves state and hands control back to dispatcher."
+            ]
+          },
+          {
+            "id": "t54",
+            "num": 54,
+            "title": "Competition Between Processes",
+            "pts": [
+              "Resources allocated by file manager, memory manager, scheduler, dispatcher.",
+              "Key issues: two processes wanting the same resource; circular wait (A holds R1 wants R2, B holds R2 wants R1) -> sets up deadlock."
+            ]
+          },
+          {
+            "id": "t55",
+            "num": 55,
+            "title": "Semaphores",
+            "pts": [
+              "Simple flag (set/clear) for resource access can fail if interrupted between check and set.",
+              "Fix: interrupt disable/enable, or atomic test-and-set instruction.",
+              "Semaphore guards a critical region; mutual exclusion = only one process in critical region at a time."
+            ]
+          },
+          {
+            "id": "t56",
+            "num": 56,
+            "title": "Deadlock",
+            "pts": [
+              "Deadlock = processes permanently blocked, each waiting on a resource the other holds.",
+              "3 necessary conditions: non-sharable resource competition; partial resource requests; resources can't be forcibly retrieved.",
+              "Fixes: detection+correction (kill a process) or avoidance (request all at once; spooling makes resources sharable, e.g. virtual printers)."
+            ]
+          },
+          {
+            "id": "t57",
+            "num": 57,
+            "title": "Security Attacks from Outside",
+            "pts": [
+              "Accounts (name/password/privileges) control login access; administrator/super user has elevated privileges.",
+              "Auditing software detects failed-login floods or abnormal user behavior; sniffing software records/reports activity to intruders (e.g. fake login screens).",
+              "Biggest weakness: careless users (weak passwords, sharing passwords)."
+            ]
+          },
+          {
+            "id": "t58",
+            "num": 58,
+            "title": "Security Attacks from Inside",
+            "pts": [
+              "Intruders explore to exceed their granted privileges (trick memory/file manager).",
+              "CPU memory-limit registers restrict a process's memory area; violation triggers interrupt back to OS.",
+              "Privileged mode (all instructions) vs non-privileged mode (restricted); privileged instructions only run in privileged mode."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c5",
+        "title": "Networking & the Internet",
+        "range": "Topics 59-81",
+        "topics": [
+          {
+            "id": "t59",
+            "num": 59,
+            "title": "Network Classification",
+            "pts": [
+              "By size: PAN (meters), LAN (building), MAN (city), WAN (countries/world).",
+              "By ownership: open (public standards, e.g. Internet/TCP-IP) vs closed/proprietary.",
+              "By topology: bus (shared line, Ethernet) vs star (central AP, common in wireless)."
+            ]
+          },
+          {
+            "id": "t60",
+            "num": 60,
+            "title": "Protocols",
+            "pts": [
+              "Protocol = rules for network communication so different vendors' products work together.",
+              "CSMA/CD (Ethernet bus): wait for silence, transmit, detect+retry on collision.",
+              "CSMA/CA (wireless): avoid collisions (wait before transmitting); hidden terminal problem solved via request/ack to AP."
+            ]
+          },
+          {
+            "id": "t61",
+            "num": 61,
+            "title": "Combining Networks",
+            "pts": [
+              "Repeater: passes signals, ignores content. Bridge: forwards by destination address (2 buses). Switch: bridge with multiple spokes.",
+              "Router: connects different network types into an 'internet' (network of networks), each keeping its own addressing/internal rules.",
+              "Gateway = the connection point to the wider internet (often router + AP combined for home WiFi)."
+            ]
+          },
+          {
+            "id": "t62",
+            "num": 62,
+            "title": "Methods of Process Communication",
+            "pts": [
+              "Client/server model: client requests, server fulfills (e.g. print server, file server).",
+              "Peer-to-peer (P2P): processes both give and receive service (IM, games, file sharing via 'swarms').",
+              "P2P describes communication style, not a network property."
+            ]
+          },
+          {
+            "id": "t63",
+            "num": 63,
+            "title": "Distributed Systems",
+            "pts": [
+              "Cluster computing: tightly coupled machines acting as one, giving high availability + load balancing.",
+              "Grid computing: loosely coupled, volunteer computing power (Condor, BOINC).",
+              "Cloud computing: shared pooled computers rented as needed (AWS EC2, Google Drive) - scalable but raises privacy/security concerns."
+            ]
+          },
+          {
+            "id": "t64",
+            "num": 64,
+            "title": "Internet Architecture",
+            "pts": [
+              "ISPs build/maintain networks; Tier-1 = backbone (huge WANs), Tier-2 = regional, Tier-3/access ISPs = connect homes/businesses.",
+              "End systems/hosts = user devices (laptops, phones, cars, appliances).",
+              "WiFi hot spot = AP coverage area; cellular 'cells' = similar concept."
+            ]
+          },
+          {
+            "id": "t65",
+            "num": 65,
+            "title": "Internet Addressing",
+            "pts": [
+              "IP address: unique id per device; 32-bit (IPv4) transitioning to 128-bit (IPv6); assigned in blocks by ICANN.",
+              "Dotted decimal notation: e.g. 192.207.177.133.",
+              "Domain names (mnemonic) + TLD (.edu/.com/.gov/.org + country codes); DNS = system translating names to IP via name servers (DNS lookup)."
+            ]
+          },
+          {
+            "id": "t66",
+            "num": 66,
+            "title": "Internet Applications",
+            "pts": [
+              "Early apps had separate protocols: NNTP (news), FTP (files), Telnet/SSH (remote access) - many now handled via HTTP/web.",
+              "Email is one of the oldest Internet applications.",
+              "VoIP = voice calls over Internet (P2P audio); streaming = real-time audio/video delivery (huge share of traffic)."
+            ]
+          },
+          {
+            "id": "t67",
+            "num": 67,
+            "title": "Internet Applications: Email",
+            "pts": [
+              "SMTP = protocol for sending email.",
+              "MIME converts non-ASCII content (attachments) to SMTP-compatible form.",
+              "POP3 downloads mail to local machine; IMAP keeps mail on the server (multi-device access)."
+            ]
+          },
+          {
+            "id": "t68",
+            "num": 68,
+            "title": "VoIP",
+            "pts": [
+              "VoIP = voice over Internet, basically P2P audio transfer between processes.",
+              "Forms: soft phones (e.g. Skype), analog telephone adapters, embedded VoIP phones, and smartphones' native VoIP (4G is IP-based end to end).",
+              "Complications: call setup, 911 service, interoperation with traditional phone networks; some governments tax/ban VoIP."
+            ]
+          },
+          {
+            "id": "t69",
+            "num": 69,
+            "title": "Internet Multimedia Streaming",
+            "pts": [
+              "Streaming = real-time audio/video delivery; huge share of Internet traffic.",
+              "N-unicast = separate message per client (heavy server load); multicast = routers replicate to multiple destinations (not widespread); P2P redistributes among peers.",
+              "On-demand streaming lets users pause/rewind; CDNs (content delivery networks) + anycast serve users from nearby servers."
+            ]
+          },
+          {
+            "id": "t70",
+            "num": 70,
+            "title": "World Wide Web",
+            "pts": [
+              "Invented by Tim Berners-Lee (first software released Dec 1990); combined internet tech with hypertext (linked documents).",
+              "Core original pieces: hypertext doc format with hyperlinks, a transfer protocol, and a server process.",
+              "Became the dominant Internet application by mid-1990s."
+            ]
+          },
+          {
+            "id": "t71",
+            "num": 71,
+            "title": "Web Implementations",
+            "pts": [
+              "Browser (client, e.g. Firefox/Safari) vs Webserver (hosts documents).",
+              "HTTP = protocol transferring hypertext between browser and server.",
+              "URL = protocol + mnemonic address + directory path + document name (e.g. http://eagle.mu.edu/authors/Shakespeare/Julius_Caesar.html); shortened URLs return a home page."
+            ]
+          },
+          {
+            "id": "t72",
+            "num": 72,
+            "title": "HTML",
+            "pts": [
+              "HTML = Hypertext Markup Language; tags describe appearance, multimedia, and links in a text document.",
+              "Analogy: tags are like red-pen typesetting marks; browser = typesetter reading them to render the page."
+            ]
+          },
+          {
+            "id": "t73",
+            "num": 73,
+            "title": "HTML (more)",
+            "pts": [
+              "Anchor tags <a href=\"URL\">text</a> create hyperlinks.",
+              "Image tag <img src=\"URL\"> embeds an image at that point in the document."
+            ]
+          },
+          {
+            "id": "t74",
+            "num": 74,
+            "title": "More on HTML",
+            "pts": [
+              "W3Schools (w3schools.com/tags) documents all HTML tags with live 'Try it Yourself' editors.",
+              "Practical reference tool rather than a conceptual topic."
+            ]
+          },
+          {
+            "id": "t75",
+            "num": 75,
+            "title": "XML",
+            "pts": [
+              "XML = standardized tag-based style for building markup languages (derived from SGML); HTML is one XML-based markup language (XHTML conforms strictly).",
+              "Semantic tags (e.g. <ingredient>) describe meaning, not just appearance - enabling smarter search (e.g. recipes without spinach) - the 'Semantic Web' idea vs today's 'Syntactic Web'."
+            ]
+          },
+          {
+            "id": "t76",
+            "num": 76,
+            "title": "Client Side and Server Side",
+            "pts": [
+              "Client-side = actions performed by the browser; server-side = actions performed by the server.",
+              "Examples: form input = client-side, building a custom page from that input = server-side (travel sites, search engines, webmail).",
+              "Technologies: JavaScript (Netscape), Java applets (Sun), Flash (Macromedia)."
+            ]
+          },
+          {
+            "id": "t77",
+            "num": 77,
+            "title": "Layered Internet Software (I)",
+            "pts": [
+              "4 layers: Application -> Transport -> Network -> Link (sender side), reversed at receiver.",
+              "Analogy: like a package-shipping chain of handling."
+            ]
+          },
+          {
+            "id": "t78",
+            "num": 78,
+            "title": "Layered Internet Software (II)",
+            "pts": [
+              "Application layer: uses transport layer, may use DNS for name->IP translation.",
+              "Transport layer: splits long messages into segments ('packets'), adds sequence numbers for reassembly; packets can take different paths."
+            ]
+          },
+          {
+            "id": "t79",
+            "num": 79,
+            "title": "Layered Internet Software (III)",
+            "pts": [
+              "Network layer: decides forwarding direction using the router's forwarding table.",
+              "Link layer: handles actual transmission (CSMA/CD for Ethernet, CSMA/CA for WiFi).",
+              "Routers only run network+link layers; port numbers route to the right app (HTTP=80, SMTP=25)."
+            ]
+          },
+          {
+            "id": "t80",
+            "num": 80,
+            "title": "TCP/IP Protocol Suite",
+            "pts": [
+              "OSI = 7-layer ISO reference model; TCP/IP's 4-layer model became the de facto Internet standard.",
+              "TCP: connection-based, reliable (ack+retransmit), flow+congestion control - used for email.",
+              "UDP: connectionless, unreliable, efficient - used for DNS lookups & VoIP.",
+              "IP handles forwarding+routing; hop count/TTL (often 64) prevents endless packet loops."
+            ]
+          },
+          {
+            "id": "t81",
+            "num": 81,
+            "title": "Security: Forms of Attacks",
+            "pts": [
+              "Malware types: Virus (infects existing programs), Worm (self-spreading via network), Trojan horse (disguised as desirable program, often email attachments), Spyware/sniffing software (secretly reports activity).",
+              "Phishing = asking directly for info via fake emails (banks, govt agencies).",
+              "DoS attack = overload a target with messages, often via a botnet; Spam = unwanted junk email, often a phishing/malware vehicle."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quizzes": [
+    {
+      "from": 1,
+      "to": 10,
+      "qs": [
+        {
+          "q": "What does CS stand for as a discipline covering hardware, software, networks, graphics, robots, databases, security, and algorithms?",
+          "opts": [
+            "Computer Science",
+            "Computer Systems",
+            "Coding Standards",
+            "Computational Statistics"
+          ],
+          "a": 0,
+          "exp": "CS = Computer Science, the broad discipline covering all these areas."
+        },
+        {
+          "q": "Which learning approach covers a little of many courses before specializing, as opposed to finishing one course fully first?",
+          "opts": [
+            "Depth First Learning",
+            "Breadth First Learning",
+            "Linear Learning",
+            "Modular Learning"
+          ],
+          "a": 1,
+          "exp": "Breadth First Learning previews many topics before going deep into any one."
+        },
+        {
+          "q": "How does Google treat the query 'COMPUTER SCIENCE' compared to 'computer science'?",
+          "opts": [
+            "Returns different results",
+            "Treats them identically (case-insensitive)",
+            "Rejects the all-caps query",
+            "Only searches images"
+          ],
+          "a": 1,
+          "exp": "Google search is case-insensitive."
+        },
+        {
+          "q": "Which query correctly uses Google's built-in calculator?",
+          "opts": [
+            "weather Lahore",
+            "12*391",
+            "site:youtube.com",
+            "define:computer"
+          ],
+          "a": 1,
+          "exp": "Typing a math expression like 12*391 directly triggers Google's calculator."
+        },
+        {
+          "q": "Which operator excludes a word from Google search results?",
+          "opts": [
+            "+word",
+            "-word",
+            "#word",
+            "@word"
+          ],
+          "a": 1,
+          "exp": "A minus sign before a word excludes pages containing it."
+        },
+        {
+          "q": "Which operator finds an exact phrase in Google search?",
+          "opts": [
+            "Putting the phrase in double quotes",
+            "Using the wildcard *",
+            "Using the AND operator",
+            "Using filetype:"
+          ],
+          "a": 0,
+          "exp": "Double quotes force an exact-phrase match."
+        },
+        {
+          "q": "What does the 'laptop pkr25000..pkr35000' query demonstrate?",
+          "opts": [
+            "Boolean OR",
+            "A numeric price range search",
+            "Exact phrase search",
+            "Social media search"
+          ],
+          "a": 1,
+          "exp": "Two dots between numbers specify a numeric range."
+        },
+        {
+          "q": "Which operator restricts results to one specific website?",
+          "opts": [
+            "related:",
+            "site:",
+            "cache:",
+            "info:"
+          ],
+          "a": 1,
+          "exp": "site: restricts results to a given domain."
+        },
+        {
+          "q": "Which advanced operator requires the search term to appear in the page's URL?",
+          "opts": [
+            "intitle:",
+            "intext:",
+            "inurl:",
+            "define:"
+          ],
+          "a": 2,
+          "exp": "inurl: requires the term to appear in the URL."
+        },
+        {
+          "q": "What does AROUND(n) do in an advanced Google search?",
+          "opts": [
+            "Finds pages within n miles",
+            "Finds two terms within n words of each other",
+            "Searches the last n days",
+            "Limits results to n pages"
+          ],
+          "a": 1,
+          "exp": "AROUND(n) is a proximity search operator."
+        },
+        {
+          "q": "Why should searching your own medical symptoms or location be avoided?",
+          "opts": [
+            "It slows the browser",
+            "It can be used to target you with ads",
+            "It is illegal",
+            "It uses too much bandwidth"
+          ],
+          "a": 1,
+          "exp": "Such searches feed targeted advertising based on personal data."
+        },
+        {
+          "q": "Why is searching for 'free music' sites considered risky?",
+          "opts": [
+            "They are usually illegal only",
+            "Hackers often seed such sites with viruses/malware",
+            "They use too much data",
+            "They are always paid services"
+          ],
+          "a": 1,
+          "exp": "Free content sites are commonly used to spread malware."
+        },
+        {
+          "q": "Which early computing device used beads on rods to perform calculations?",
+          "opts": [
+            "ENIAC",
+            "Abacus",
+            "Punch card reader",
+            "Mark I"
+          ],
+          "a": 1,
+          "exp": "The abacus is one of the earliest computing devices."
+        },
+        {
+          "q": "Whose system of punched cards sped up the 1890 US census and later led to IBM?",
+          "opts": [
+            "Charles Babbage",
+            "Blaise Pascal",
+            "Herman Hollerith",
+            "Gottfried Leibniz"
+          ],
+          "a": 2,
+          "exp": "Herman Hollerith's punch card system led to the founding of IBM."
+        },
+        {
+          "q": "Which machine is described with facts like 20,000 vacuum tubes and 30 tons of weight?",
+          "opts": [
+            "Mark I",
+            "ENIAC",
+            "Apple I",
+            "IBM PC"
+          ],
+          "a": 1,
+          "exp": "ENIAC was the room-sized vacuum-tube computer with these specifications."
+        }
+      ]
+    },
+    {
+      "from": 11,
+      "to": 20,
+      "qs": [
+        {
+          "q": "How many bits are needed to represent 256 distinct patterns?",
+          "opts": [
+            "4",
+            "6",
+            "8",
+            "16"
+          ],
+          "a": 2,
+          "exp": "2^8 = 256, so 8 bits give 256 patterns."
+        },
+        {
+          "q": "What is the binary representation of the decimal number 65 (used for ASCII 'A')?",
+          "opts": [
+            "01000001",
+            "01000010",
+            "00100001",
+            "01000000"
+          ],
+          "a": 0,
+          "exp": "65 = 64+1 = 01000001 in binary."
+        },
+        {
+          "q": "In Boolean logic, what does XOR output when both inputs are the same?",
+          "opts": [
+            "1",
+            "0",
+            "Undefined",
+            "Depends on NOT"
+          ],
+          "a": 1,
+          "exp": "XOR outputs 0 when inputs are the same, 1 when they differ."
+        },
+        {
+          "q": "What is the 4-bit binary group for hexadecimal digit 'C'?",
+          "opts": [
+            "1010",
+            "1011",
+            "1100",
+            "1101"
+          ],
+          "a": 2,
+          "exp": "1100 = 12 decimal = C in hex."
+        },
+        {
+          "q": "What does RAM stand for, and what key property does it have?",
+          "opts": [
+            "Read Access Memory; sequential access only",
+            "Random Access Memory; cells accessed in any order",
+            "Rapid Access Memory; volatile only when off",
+            "Remote Access Memory; network based"
+          ],
+          "a": 1,
+          "exp": "RAM = Random Access Memory, accessible in any order."
+        },
+        {
+          "q": "On a magnetic disk, what is the sum of seek time and rotation delay called?",
+          "opts": [
+            "Transfer rate",
+            "Access time",
+            "Zoned-bit time",
+            "Track time"
+          ],
+          "a": 1,
+          "exp": "Access time = seek time + rotation delay."
+        },
+        {
+          "q": "Why is optical storage (like a CD) generally slower than magnetic disks for random access?",
+          "opts": [
+            "It has more tracks",
+            "It uses only a single spiral track",
+            "It is always smaller capacity",
+            "It requires more power"
+          ],
+          "a": 1,
+          "exp": "A single spiral track makes random access slower than magnetic disks' multiple tracks."
+        },
+        {
+          "q": "Which storage technology traps electrons in silicon dioxide chambers and needs no power to retain data?",
+          "opts": [
+            "Magnetic disk",
+            "Optical disk",
+            "Flash memory",
+            "DRAM"
+          ],
+          "a": 2,
+          "exp": "Flash memory stores data via trapped electrons, retained without power."
+        },
+        {
+          "q": "How many bits does ASCII use per character?",
+          "opts": [
+            "6",
+            "7",
+            "8",
+            "16"
+          ],
+          "a": 1,
+          "exp": "ASCII uses 7 bits per character (128 characters)."
+        },
+        {
+          "q": "Roughly how many bits does Unicode use to support a much larger character set than ASCII?",
+          "opts": [
+            "7",
+            "8",
+            "About 21",
+            "64"
+          ],
+          "a": 2,
+          "exp": "Unicode uses roughly 21 bits to support many languages' character sets."
+        },
+        {
+          "q": "In a basic grayscale image, how many bits are typically used per pixel?",
+          "opts": [
+            "1",
+            "8",
+            "24",
+            "32"
+          ],
+          "a": 1,
+          "exp": "Grayscale typically uses 8 bits per pixel for shades of gray."
+        },
+        {
+          "q": "What encoding method records only the differences between consecutive data units, such as video frames?",
+          "opts": [
+            "Run-length encoding",
+            "Relative (differential) encoding",
+            "Huffman encoding",
+            "Dictionary encoding"
+          ],
+          "a": 1,
+          "exp": "Relative/differential encoding stores differences between consecutive units."
+        },
+        {
+          "q": "How many samples per second does standard CD-quality audio use?",
+          "opts": [
+            "8,000",
+            "16,000",
+            "44,100",
+            "96,000"
+          ],
+          "a": 2,
+          "exp": "CD audio uses 44,100 samples per second."
+        },
+        {
+          "q": "What does MIDI primarily encode?",
+          "opts": [
+            "The actual recorded sound waveform",
+            "Instructions for producing music (like sheet music)",
+            "A compressed MP3 file",
+            "An image of the sound wave"
+          ],
+          "a": 1,
+          "exp": "MIDI encodes performance instructions, not the recorded sound itself."
+        },
+        {
+          "q": "What is a 'pixel' short for?",
+          "opts": [
+            "Pixel Element",
+            "Picture Element",
+            "Pigment Cell",
+            "Point Element"
+          ],
+          "a": 1,
+          "exp": "Pixel = Picture Element."
+        }
+      ]
+    },
+    {
+      "from": 21,
+      "to": 30,
+      "qs": [
+        {
+          "q": "What place value does the binary digit 5 positions from the right (2^4) represent?",
+          "opts": [
+            "8",
+            "16",
+            "32",
+            "4"
+          ],
+          "a": 1,
+          "exp": "2^4 = 16."
+        },
+        {
+          "q": "What is the result of adding binary 1 + 1?",
+          "opts": [
+            "0, carry 1 (written as 10)",
+            "1, no carry",
+            "Undefined",
+            "2, no carry"
+          ],
+          "a": 0,
+          "exp": "1+1 in binary = 0 with a carry of 1."
+        },
+        {
+          "q": "In binary fractions, what is the binary equivalent of the decimal point called?",
+          "opts": [
+            "Decimal point",
+            "Radix point",
+            "Binary marker",
+            "Floating marker"
+          ],
+          "a": 1,
+          "exp": "The 'radix point' separates whole and fractional parts in binary."
+        },
+        {
+          "q": "In 2's complement, which bit position indicates whether a number is positive or negative?",
+          "opts": [
+            "Rightmost bit",
+            "Leftmost (sign) bit",
+            "The middle bit",
+            "None, a separate byte is used"
+          ],
+          "a": 1,
+          "exp": "The leftmost bit is the sign bit in two's complement."
+        },
+        {
+          "q": "What is the two's complement of +7 (0111) in 4 bits?",
+          "opts": [
+            "1000",
+            "1001",
+            "0110",
+            "1111"
+          ],
+          "a": 1,
+          "exp": "Copy bits until the first 1, then flip the rest: 0111 -> 1001 = -7."
+        },
+        {
+          "q": "With 4-bit two's complement, what is the maximum positive value representable?",
+          "opts": [
+            "15",
+            "8",
+            "7",
+            "3"
+          ],
+          "a": 2,
+          "exp": "4-bit two's complement max positive value is 7 (0111)."
+        },
+        {
+          "q": "In Excess-8 notation, what decimal value does the pattern 1011 (11 in plain binary) represent?",
+          "opts": [
+            "11",
+            "3",
+            "19",
+            "8"
+          ],
+          "a": 1,
+          "exp": "11 - 8 = 3 in Excess-8 notation."
+        },
+        {
+          "q": "In an 8-bit floating point format (1 sign + 3 exponent + 4 mantissa), what does the exponent field typically use?",
+          "opts": [
+            "Two's complement",
+            "Excess notation",
+            "ASCII",
+            "Unicode"
+          ],
+          "a": 1,
+          "exp": "The exponent field commonly uses Excess notation (e.g., Excess-4)."
+        },
+        {
+          "q": "What must be true about a normalized floating-point mantissa?",
+          "opts": [
+            "It must end in 1",
+            "It must start with the leftmost 1 (except for zero)",
+            "It must be all zeros",
+            "It must equal the exponent"
+          ],
+          "a": 1,
+          "exp": "A normalized mantissa starts with the leftmost 1, except for the special case of zero."
+        },
+        {
+          "q": "What causes a 'truncation error' in floating point representation?",
+          "opts": [
+            "Too many exponent bits",
+            "The mantissa field being too small to hold all needed bits",
+            "Using two's complement instead",
+            "An invalid sign bit"
+          ],
+          "a": 1,
+          "exp": "A mantissa field too small to hold the full value causes truncation/round-off errors."
+        },
+        {
+          "q": "Why is storing money as pennies (integers) preferred over storing it as a floating-point dollar amount?",
+          "opts": [
+            "It uses less memory",
+            "It avoids fractional values that can't be stored exactly in binary",
+            "It is required by law",
+            "It is faster to add"
+          ],
+          "a": 1,
+          "exp": "Some decimal fractions (like 1/10) cannot be represented exactly in binary, so using integer pennies avoids this error."
+        },
+        {
+          "q": "Which compression technique replaces repeated sequences with a value and a count?",
+          "opts": [
+            "Huffman coding",
+            "Run-length encoding",
+            "Dictionary encoding",
+            "LZW"
+          ],
+          "a": 1,
+          "exp": "Run-length encoding records (value, count) pairs for repeated sequences."
+        },
+        {
+          "q": "What kind of code assigns shorter bit patterns to more frequent symbols?",
+          "opts": [
+            "Fixed-length code",
+            "Variable-length code (e.g., Huffman)",
+            "Run-length code",
+            "ASCII code"
+          ],
+          "a": 1,
+          "exp": "Variable-length (Huffman) codes give shorter codes to frequent symbols."
+        },
+        {
+          "q": "In adaptive dictionary encoding (LZW), what happens as encoding proceeds?",
+          "opts": [
+            "The dictionary stays fixed",
+            "The dictionary grows as new patterns are found",
+            "The message gets re-encoded from scratch",
+            "The dictionary is deleted after each word"
+          ],
+          "a": 1,
+          "exp": "LZW dynamically grows its dictionary as new patterns appear."
+        },
+        {
+          "q": "GIF images are limited to how many colors via their palette?",
+          "opts": [
+            "16",
+            "64",
+            "256",
+            "1024"
+          ],
+          "a": 2,
+          "exp": "GIF uses a palette limited to 256 colors."
+        }
+      ]
+    },
+    {
+      "from": 31,
+      "to": 40,
+      "qs": [
+        {
+          "q": "JPEG's lossy baseline compression typically achieves what compression factor with little visible quality loss?",
+          "opts": [
+            "2-3x",
+            "10-30x",
+            "100-200x",
+            "500x+"
+          ],
+          "a": 1,
+          "exp": "JPEG baseline compression typically achieves a 10 to 30 times reduction."
+        },
+        {
+          "q": "In MPEG video compression, what is an 'I-frame'?",
+          "opts": [
+            "A frame storing only the difference from the previous frame",
+            "A fully encoded reference picture",
+            "An audio-only frame",
+            "A frame used only for error correction"
+          ],
+          "a": 1,
+          "exp": "I-frames are fully encoded reference pictures; later frames store differences."
+        },
+        {
+          "q": "What hearing phenomenon does MP3 compression exploit where a loud sound hides a softer one right after it?",
+          "opts": [
+            "Frequency masking",
+            "Temporal masking",
+            "Echo cancellation",
+            "Harmonic distortion"
+          ],
+          "a": 1,
+          "exp": "Temporal masking: a loud sound briefly masks quieter sounds that follow."
+        },
+        {
+          "q": "Which part of the CPU coordinates the fetch-decode-execute process?",
+          "opts": [
+            "ALU",
+            "Control unit",
+            "Register unit",
+            "Bus"
+          ],
+          "a": 1,
+          "exp": "The control unit coordinates the machine's fetch-decode-execute activities."
+        },
+        {
+          "q": "What connects the CPU and main memory for reading/writing data by address?",
+          "opts": [
+            "The bus",
+            "The ALU",
+            "The register file",
+            "The cache controller"
+          ],
+          "a": 0,
+          "exp": "The bus is the set of wires connecting CPU and memory."
+        },
+        {
+          "q": "The idea that a program can be stored in memory just like data is called:",
+          "opts": [
+            "The Von Neumann bottleneck",
+            "The stored-program concept",
+            "Pipelining",
+            "Multiprogramming"
+          ],
+          "a": 1,
+          "exp": "This is the stored-program concept, commonly (if loosely) credited to von Neumann."
+        },
+        {
+          "q": "Which CPU design philosophy uses a large, complex instruction set to handle software more directly?",
+          "opts": [
+            "RISC",
+            "CISC",
+            "ARM",
+            "DMA"
+          ],
+          "a": 1,
+          "exp": "CISC = Complex Instruction Set Computer."
+        },
+        {
+          "q": "Which processor family is designed for low power and dominates phones and embedded devices?",
+          "opts": [
+            "Intel x86",
+            "AMD",
+            "ARM",
+            "PowerPC"
+          ],
+          "a": 2,
+          "exp": "ARM is designed for low power use, common in mobile devices."
+        },
+        {
+          "q": "Which instruction copies data from a register into memory?",
+          "opts": [
+            "LOAD",
+            "STORE",
+            "JUMP",
+            "HALT"
+          ],
+          "a": 1,
+          "exp": "STORE copies data from a register to memory."
+        },
+        {
+          "q": "Which register holds the instruction currently being executed?",
+          "opts": [
+            "Program counter",
+            "Instruction register",
+            "Accumulator",
+            "Status register"
+          ],
+          "a": 1,
+          "exp": "The instruction register holds the instruction currently executing."
+        },
+        {
+          "q": "ANDing a bit pattern with a mask of all 1s in certain positions will:",
+          "opts": [
+            "Force those bits to 0",
+            "Copy through the other operand's bits unchanged in those positions",
+            "Invert those bits",
+            "Always set result to 0"
+          ],
+          "a": 1,
+          "exp": "ANDing with 1s copies through the original bits in those positions."
+        },
+        {
+          "q": "XORing any value with all 1s produces what result?",
+          "opts": [
+            "The original value unchanged",
+            "The complement (every bit flipped)",
+            "All zeros",
+            "An error"
+          ],
+          "a": 1,
+          "exp": "XOR with all 1s flips every bit, producing the complement."
+        },
+        {
+          "q": "A right shift that preserves the sign bit (fills with the original sign value) is called:",
+          "opts": [
+            "Logical shift",
+            "Circular shift",
+            "Arithmetic shift",
+            "Rotation"
+          ],
+          "a": 2,
+          "exp": "Arithmetic shift preserves the sign bit when shifting right."
+        },
+        {
+          "q": "In binary arithmetic, how is subtraction typically implemented in hardware?",
+          "opts": [
+            "As a separate subtraction circuit only",
+            "As addition of the negative value (two's complement)",
+            "By repeated division",
+            "By bitwise NOT only"
+          ],
+          "a": 1,
+          "exp": "Subtraction is implemented as addition of the two's complement (negative)."
+        },
+        {
+          "q": "What does DMA (Direct Memory Access) allow a controller to do?",
+          "opts": [
+            "Access main memory directly without going through the CPU",
+            "Replace the CPU entirely",
+            "Only access ROM",
+            "Control the power supply"
+          ],
+          "a": 0,
+          "exp": "DMA lets a controller access main memory directly, freeing the CPU."
+        },
+        {
+          "q": "What term describes the central bus becoming a performance bottleneck shared by CPU and controllers?",
+          "opts": [
+            "Pipelining",
+            "Von Neumann bottleneck",
+            "Pipelining hazard",
+            "Clock skew"
+          ],
+          "a": 1,
+          "exp": "This shared-bus limitation is called the Von Neumann bottleneck."
+        },
+        {
+          "q": "Which communication method sends multiple signals at the same time, each on its own line?",
+          "opts": [
+            "Serial communication",
+            "Parallel communication",
+            "Streaming communication",
+            "Wireless communication"
+          ],
+          "a": 1,
+          "exp": "Parallel communication sends multiple signals simultaneously on separate lines."
+        },
+        {
+          "q": "What is the main goal pipelining tries to improve?",
+          "opts": [
+            "Clock frequency",
+            "Throughput (total work done per unit time)",
+            "Memory capacity",
+            "Disk speed"
+          ],
+          "a": 1,
+          "exp": "Pipelining aims to improve throughput by overlapping instruction stages."
+        },
+        {
+          "q": "What event reduces the benefit of instruction pipelining the most?",
+          "opts": [
+            "A LOAD instruction",
+            "A JUMP instruction",
+            "A STORE instruction",
+            "An AND instruction"
+          ],
+          "a": 1,
+          "exp": "A JUMP can waste prefetched instructions in the pipeline, since they may not be needed."
+        },
+        {
+          "q": "What physical limit explains why fetching an instruction can't happen instantaneously even over a short distance?",
+          "opts": [
+            "The speed of sound",
+            "The speed of light (signals can't travel faster)",
+            "Memory cell size",
+            "Clock drift"
+          ],
+          "a": 1,
+          "exp": "Electrical signals cannot travel faster than the speed of light, creating a physical delay."
+        }
+      ]
+    },
+    {
+      "from": 41,
+      "to": 50,
+      "qs": [
+        {
+          "q": "What is the external connector where peripheral devices attach to a computer called?",
+          "opts": [
+            "A port",
+            "A bus",
+            "A register",
+            "A gateway"
+          ],
+          "a": 0,
+          "exp": "A port is the external connector for attaching peripheral devices."
+        },
+        {
+          "q": "Which standardized controller type allows one controller to handle many different device types?",
+          "opts": [
+            "PCI only",
+            "USB / FireWire",
+            "ROM",
+            "DRAM"
+          ],
+          "a": 1,
+          "exp": "USB and FireWire are standardized controllers handling many device types."
+        },
+        {
+          "q": "Jobs collected and run one after another without user interaction describes:",
+          "opts": [
+            "Interactive processing",
+            "Batch processing",
+            "Time sharing",
+            "Multitasking"
+          ],
+          "a": 1,
+          "exp": "Batch processing runs a collected batch of jobs without interaction."
+        },
+        {
+          "q": "What does JCL stand for in early batch-processing systems?",
+          "opts": [
+            "Job Control Language",
+            "Job Completion List",
+            "Java Control Layer",
+            "Job Classification Log"
+          ],
+          "a": 0,
+          "exp": "JCL = Job Control Language, describing how to prepare a machine for a job."
+        },
+        {
+          "q": "A system that must meet deadlines imposed by the external real world (e.g., missile guidance) is called:",
+          "opts": [
+            "Batch processing",
+            "Real-time processing",
+            "Time-sharing",
+            "Interactive processing"
+          ],
+          "a": 1,
+          "exp": "Real-time processing must meet external-world deadlines."
+        },
+        {
+          "q": "One user running several tasks simultaneously is called:",
+          "opts": [
+            "Time-sharing",
+            "Multitasking",
+            "Multiprogramming (for multiple users)",
+            "Batch processing"
+          ],
+          "a": 1,
+          "exp": "Multitasking refers to one user running multiple tasks at once."
+        },
+        {
+          "q": "Who typically manages equipment, accounts, and storage limits in a modern multiuser system?",
+          "opts": [
+            "The computer operator",
+            "The system administrator",
+            "The scheduler",
+            "The dispatcher"
+          ],
+          "a": 1,
+          "exp": "The system administrator took over this managerial role from the earlier computer operator."
+        },
+        {
+          "q": "Operating systems for dedicated devices like medical equipment or car electronics are called:",
+          "opts": [
+            "Multiprocessor systems",
+            "Embedded systems",
+            "Time-sharing systems",
+            "Batch systems"
+          ],
+          "a": 1,
+          "exp": "Embedded systems run on dedicated devices with real-time and power constraints."
+        },
+        {
+          "q": "Which of these is an example of system software rather than application software?",
+          "opts": [
+            "A spreadsheet program",
+            "A video game",
+            "A disk formatting utility",
+            "An accounting program"
+          ],
+          "a": 2,
+          "exp": "Disk formatting utilities are system (utility) software, not application software."
+        },
+        {
+          "q": "In an operating system, what is a 'shell'?",
+          "opts": [
+            "A graphical window manager",
+            "A text-based command interface",
+            "A type of hard disk",
+            "A memory management unit"
+          ],
+          "a": 1,
+          "exp": "A shell is a text-based (command-line) user interface."
+        },
+        {
+          "q": "What is the role of a 'window manager' in a GUI?",
+          "opts": [
+            "To compile programs",
+            "To allocate screen space and route input to the right application",
+            "To manage network traffic",
+            "To format the hard disk"
+          ],
+          "a": 1,
+          "exp": "The window manager allocates screen space and directs input to the correct window/app."
+        },
+        {
+          "q": "Which OS component tracks file locations, access permissions, and free storage space?",
+          "opts": [
+            "Memory manager",
+            "File manager",
+            "Device driver",
+            "Scheduler"
+          ],
+          "a": 1,
+          "exp": "The file manager coordinates mass storage, tracking files and free space."
+        },
+        {
+          "q": "What technique rotates programs/data between main memory and mass storage to simulate more memory than physically exists?",
+          "opts": [
+            "Spooling",
+            "Paging (virtual memory)",
+            "Pipelining",
+            "Multicasting"
+          ],
+          "a": 1,
+          "exp": "Paging creates virtual memory by shuffling data between RAM and disk."
+        },
+        {
+          "q": "What is the role of a device driver?",
+          "opts": [
+            "To execute user programs directly",
+            "To translate generic OS requests into device-specific technical steps",
+            "To manage CPU registers",
+            "To schedule processes"
+          ],
+          "a": 1,
+          "exp": "Device drivers translate generic requests into steps specific to a device."
+        }
+      ]
+    },
+    {
+      "from": 51,
+      "to": 60,
+      "qs": [
+        {
+          "q": "What is the process of loading the OS from storage into main memory at startup called?",
+          "opts": [
+            "Paging",
+            "Booting",
+            "Spooling",
+            "Scheduling"
+          ],
+          "a": 1,
+          "exp": "Booting loads the OS into volatile main memory when the computer starts."
+        },
+        {
+          "q": "Where is the boot loader program permanently stored?",
+          "opts": [
+            "In RAM",
+            "In ROM",
+            "On a network drive only",
+            "In the page file"
+          ],
+          "a": 1,
+          "exp": "The boot loader resides in ROM, which survives power-off."
+        },
+        {
+          "q": "What is the key difference between a program and a process?",
+          "opts": [
+            "A program is dynamic, a process is static",
+            "A program is static (instructions); a process is the dynamic activity of running it",
+            "They are exactly the same thing",
+            "A process only exists in ROM"
+          ],
+          "a": 1,
+          "exp": "A program is static instructions; a process is the active execution of it."
+        },
+        {
+          "q": "What does a 'process state' capture?",
+          "opts": [
+            "Only the program's source code",
+            "A snapshot of the program counter, registers, and memory values at a moment",
+            "The user's login password",
+            "The disk's file system structure"
+          ],
+          "a": 1,
+          "exp": "Process state is a snapshot of counter, registers, and memory at a given time."
+        },
+        {
+          "q": "Which OS component maintains the process table, tracking all current processes?",
+          "opts": [
+            "Dispatcher",
+            "Scheduler",
+            "File manager",
+            "Device driver"
+          ],
+          "a": 1,
+          "exp": "The scheduler maintains the process table."
+        },
+        {
+          "q": "What is a 'time slice' in the context of a dispatcher?",
+          "opts": [
+            "The total runtime of the OS",
+            "A short period of CPU time given to a process",
+            "The time to boot the system",
+            "The disk access time"
+          ],
+          "a": 1,
+          "exp": "A time slice is a short period of CPU time allocated to a process."
+        },
+        {
+          "q": "A 'circular wait', where Process A holds Resource 1 and waits for Resource 2 (held by Process B, which waits for Resource 1), sets up:",
+          "opts": [
+            "A semaphore",
+            "Deadlock",
+            "Pipelining",
+            "Spooling"
+          ],
+          "a": 1,
+          "exp": "Circular wait is one condition that leads to deadlock."
+        },
+        {
+          "q": "What machine instruction reads and sets a flag atomically, preventing interruption during the check-and-set?",
+          "opts": [
+            "LOAD",
+            "Test-and-set",
+            "JUMP",
+            "STORE"
+          ],
+          "a": 1,
+          "exp": "The test-and-set instruction performs the check and set as one atomic step."
+        },
+        {
+          "q": "What is the requirement that only one process may execute a critical region at a time called?",
+          "opts": [
+            "Load balancing",
+            "Mutual exclusion",
+            "Paging",
+            "Spooling"
+          ],
+          "a": 1,
+          "exp": "Mutual exclusion ensures only one process is in a critical region at once."
+        },
+        {
+          "q": "Which technique converts a non-sharable resource like a printer into a sharable one by storing output and sending it later?",
+          "opts": [
+            "Paging",
+            "Spooling",
+            "Multiprogramming",
+            "Multitasking"
+          ],
+          "a": 1,
+          "exp": "Spooling stores output and sends it to the printer later, making it effectively shared."
+        },
+        {
+          "q": "What is the role of auditing software in operating system security?",
+          "opts": [
+            "To compress files",
+            "To record and analyze system activity for signs of intrusion",
+            "To format disks",
+            "To manage virtual memory"
+          ],
+          "a": 1,
+          "exp": "Auditing software detects failed logins and unusual activity that may signal intrusion."
+        },
+        {
+          "q": "What does 'privileged mode' allow a CPU to do that 'non-privileged mode' does not?",
+          "opts": [
+            "Nothing different",
+            "Execute all instructions, including privileged ones",
+            "Only run user applications",
+            "Only access ROM"
+          ],
+          "a": 1,
+          "exp": "Privileged mode allows execution of all instructions, including privileged ones reserved for the OS."
+        },
+        {
+          "q": "A PAN (Personal Area Network) typically covers what range?",
+          "opts": [
+            "A whole city",
+            "A single building",
+            "A few meters",
+            "Across countries"
+          ],
+          "a": 2,
+          "exp": "PAN = Personal Area Network, covering just a few meters."
+        },
+        {
+          "q": "Which network topology connects all machines to one shared communication line, popularized by Ethernet?",
+          "opts": [
+            "Star",
+            "Bus",
+            "Ring",
+            "Mesh"
+          ],
+          "a": 1,
+          "exp": "Bus topology connects all machines to a shared line; popularized by Ethernet."
+        }
+      ]
+    },
+    {
+      "from": 61,
+      "to": 70,
+      "qs": [
+        {
+          "q": "Which protocol handles collision avoidance in wireless (WiFi) networks?",
+          "opts": [
+            "CSMA/CD",
+            "CSMA/CA",
+            "TCP",
+            "UDP"
+          ],
+          "a": 1,
+          "exp": "CSMA/CA (Collision Avoidance) is used in wireless networks."
+        },
+        {
+          "q": "A device that connects networks of the same type, forwarding only messages meant for the other side, is a:",
+          "opts": [
+            "Repeater",
+            "Bridge",
+            "Router",
+            "Gateway"
+          ],
+          "a": 1,
+          "exp": "A bridge forwards only relevant messages (unlike a repeater, which forwards everything)."
+        },
+        {
+          "q": "A device that connects different types of networks into a larger 'internet' is called a:",
+          "opts": [
+            "Switch",
+            "Bridge",
+            "Router",
+            "Repeater"
+          ],
+          "a": 2,
+          "exp": "A router connects different network types into an internet."
+        },
+        {
+          "q": "In the client/server model, which role makes requests?",
+          "opts": [
+            "The server",
+            "The client",
+            "The peer",
+            "The gateway"
+          ],
+          "a": 1,
+          "exp": "The client makes requests; the server fulfills them."
+        },
+        {
+          "q": "What distinguishes peer-to-peer (P2P) communication from client/server?",
+          "opts": [
+            "P2P requires a central server",
+            "In P2P, processes both provide and receive services from each other",
+            "P2P only works for email",
+            "P2P cannot share files"
+          ],
+          "a": 1,
+          "exp": "In P2P, processes act as both providers and receivers of service."
+        },
+        {
+          "q": "Which distributed computing model uses loosely coupled, often volunteered idle computing power (e.g., BOINC)?",
+          "opts": [
+            "Cluster computing",
+            "Grid computing",
+            "Cloud computing",
+            "Batch computing"
+          ],
+          "a": 1,
+          "exp": "Grid computing uses loosely coupled, often volunteer-contributed resources."
+        },
+        {
+          "q": "Which ISP tier represents the high-capacity international backbone of the Internet?",
+          "opts": [
+            "Tier-3/Access ISP",
+            "Tier-2",
+            "Tier-1",
+            "Intranet"
+          ],
+          "a": 2,
+          "exp": "Tier-1 ISPs form the Internet's backbone."
+        },
+        {
+          "q": "What organization assigns blocks of IP addresses to ISPs?",
+          "opts": [
+            "W3C",
+            "ICANN",
+            "IEEE",
+            "ISO"
+          ],
+          "a": 1,
+          "exp": "ICANN assigns IP address blocks to ISPs."
+        },
+        {
+          "q": "What is the process of translating a domain name into an IP address called?",
+          "opts": [
+            "DNS lookup",
+            "DMA transfer",
+            "Port forwarding",
+            "Packet switching"
+          ],
+          "a": 0,
+          "exp": "A DNS lookup translates a mnemonic domain name into an IP address."
+        },
+        {
+          "q": "Which protocol is used to send email from a client to a mail server?",
+          "opts": [
+            "POP3",
+            "IMAP",
+            "SMTP",
+            "HTTP"
+          ],
+          "a": 2,
+          "exp": "SMTP (Simple Mail Transfer Protocol) sends email."
+        },
+        {
+          "q": "Which email protocol keeps messages stored on the server, allowing access from multiple devices?",
+          "opts": [
+            "POP3",
+            "IMAP",
+            "SMTP",
+            "MIME"
+          ],
+          "a": 1,
+          "exp": "IMAP keeps mail on the server for multi-device access."
+        },
+        {
+          "q": "VoIP calls are typically transferred between two processes using which model?",
+          "opts": [
+            "Client/server",
+            "Peer-to-peer (P2P)",
+            "Broadcast",
+            "Multicast only"
+          ],
+          "a": 1,
+          "exp": "VoIP typically uses the P2P model for direct audio transfer."
+        },
+        {
+          "q": "A group of distributed servers that stream content from a location near the end user is called a:",
+          "opts": [
+            "Botnet",
+            "CDN (Content Delivery Network)",
+            "VPN",
+            "Gateway cluster"
+          ],
+          "a": 1,
+          "exp": "A CDN places servers near end users to speed up content delivery."
+        },
+        {
+          "q": "In on-demand streaming, why is 'multicast' of limited help?",
+          "opts": [
+            "Multicast is too fast",
+            "Each user expects to start, pause, or rewind at their own pace, unlike a shared live stream",
+            "Multicast only works for text",
+            "Multicast cannot use routers"
+          ],
+          "a": 1,
+          "exp": "On-demand streaming needs per-user control, which fixed multicast streams don't support well."
+        },
+        {
+          "q": "Who is credited with releasing the first software implementing the World Wide Web, in December 1990?",
+          "opts": [
+            "Bill Gates",
+            "Steve Jobs",
+            "Tim Berners-Lee",
+            "Vint Cerf"
+          ],
+          "a": 2,
+          "exp": "Tim Berners-Lee released the first Web software in December 1990."
+        }
+      ]
+    },
+    {
+      "from": 71,
+      "to": 81,
+      "qs": [
+        {
+          "q": "Which protocol transfers hypertext documents between browsers and webservers?",
+          "opts": [
+            "FTP",
+            "HTTP",
+            "SMTP",
+            "DNS"
+          ],
+          "a": 1,
+          "exp": "HTTP (Hypertext Transfer Protocol) transfers hypertext documents."
+        },
+        {
+          "q": "A URL that consists only of a protocol and mnemonic address (e.g., http://www.google.com) typically returns:",
+          "opts": [
+            "An error",
+            "A predetermined home page",
+            "A random document",
+            "A directory listing only"
+          ],
+          "a": 1,
+          "exp": "A shortened URL with no path returns the site's home page."
+        },
+        {
+          "q": "What are the special symbols in a hypertext document called that describe its appearance and structure?",
+          "opts": [
+            "Scripts",
+            "Tags",
+            "Protocols",
+            "Ports"
+          ],
+          "a": 1,
+          "exp": "Tags are the special symbols that make up HTML markup."
+        },
+        {
+          "q": "In an HTML anchor tag <a href=\"url\">text</a>, what does href stand for?",
+          "opts": [
+            "Hyperlink reformat",
+            "Hypertext reference",
+            "Home reference",
+            "High reliability"
+          ],
+          "a": 1,
+          "exp": "href stands for hypertext reference."
+        },
+        {
+          "q": "XML tags that describe the meaning of content (like <ingredient>) rather than its appearance are called:",
+          "opts": [
+            "Syntactic tags",
+            "Semantic tags",
+            "Anchor tags",
+            "Style tags"
+          ],
+          "a": 1,
+          "exp": "Semantic tags describe meaning, enabling the 'Semantic Web' idea."
+        },
+        {
+          "q": "Filling out a form in a browser before submission is an example of a:",
+          "opts": [
+            "Server-side activity",
+            "Client-side activity",
+            "DNS lookup",
+            "Routing activity"
+          ],
+          "a": 1,
+          "exp": "Actions performed by the browser (client) are client-side activities."
+        },
+        {
+          "q": "Which language, developed by Netscape, is commonly embedded in HTML to control client-side behavior?",
+          "opts": [
+            "Java",
+            "JavaScript",
+            "Flash",
+            "XML"
+          ],
+          "a": 1,
+          "exp": "JavaScript (by Netscape) is embedded in HTML for client-side scripting."
+        },
+        {
+          "q": "Which Internet software layer splits long messages into smaller segments and adds sequence numbers?",
+          "opts": [
+            "Application layer",
+            "Transport layer",
+            "Network layer",
+            "Link layer"
+          ],
+          "a": 1,
+          "exp": "The transport layer divides messages into segments with sequence numbers."
+        },
+        {
+          "q": "Which layer is responsible for deciding which direction to forward a packet, using a forwarding table?",
+          "opts": [
+            "Application layer",
+            "Transport layer",
+            "Network layer",
+            "Link layer"
+          ],
+          "a": 2,
+          "exp": "The network layer uses the forwarding table to direct packets."
+        },
+        {
+          "q": "Which two layers of software are present on an Internet router?",
+          "opts": [
+            "Application and transport",
+            "Network and link",
+            "Application and link",
+            "Transport and network"
+          ],
+          "a": 1,
+          "exp": "Routers only run the network and link layers, not application/transport."
+        },
+        {
+          "q": "Which port number is conventionally used by the HTTP protocol?",
+          "opts": [
+            "21",
+            "25",
+            "80",
+            "443 only"
+          ],
+          "a": 2,
+          "exp": "Port 80 is the conventional port for HTTP."
+        },
+        {
+          "q": "Which transport protocol establishes a connection first and guarantees reliable delivery via acknowledgments?",
+          "opts": [
+            "UDP",
+            "TCP",
+            "IP",
+            "DNS"
+          ],
+          "a": 1,
+          "exp": "TCP establishes a connection and guarantees reliable delivery."
+        },
+        {
+          "q": "Which transport protocol is connectionless and is commonly used for DNS lookups and VoIP?",
+          "opts": [
+            "TCP",
+            "UDP",
+            "HTTP",
+            "FTP"
+          ],
+          "a": 1,
+          "exp": "UDP is connectionless and efficient, suited to DNS and VoIP."
+        },
+        {
+          "q": "What does a packet's 'hop count' (time to live) do?",
+          "opts": [
+            "Encrypts the packet",
+            "Limits how many times a packet can be forwarded, preventing endless loops",
+            "Speeds up transmission",
+            "Identifies the sender's ISP"
+          ],
+          "a": 1,
+          "exp": "Hop count limits forwarding attempts and prevents packets circling forever."
+        },
+        {
+          "q": "A program that disguises itself as a desirable program, like a game, but performs harmful actions once installed is a:",
+          "opts": [
+            "Worm",
+            "Virus",
+            "Trojan horse",
+            "Spam filter"
+          ],
+          "a": 2,
+          "exp": "A Trojan horse disguises itself as something desirable."
+        },
+        {
+          "q": "An autonomous program that spreads itself through a network, copying itself to other computers, is a:",
+          "opts": [
+            "Virus",
+            "Worm",
+            "Trojan horse",
+            "Spyware"
+          ],
+          "a": 1,
+          "exp": "A worm is an autonomous, self-spreading program."
+        },
+        {
+          "q": "Technique of obtaining sensitive information by directly asking for it, often via fake emails posing as a bank, is called:",
+          "opts": [
+            "Spyware",
+            "Phishing",
+            "Spoofing",
+            "Sniffing"
+          ],
+          "a": 1,
+          "exp": "Phishing obtains information by directly, deceptively asking for it."
+        },
+        {
+          "q": "A Denial of Service (DoS) attack typically overloads a target using a network of infected computers called a:",
+          "opts": [
+            "Honeypot",
+            "Botnet",
+            "Firewall",
+            "VPN"
+          ],
+          "a": 1,
+          "exp": "A botnet is a network of infected computers used to flood a target."
+        },
+        {
+          "q": "How is spam different from a Denial of Service attack in its typical effect?",
+          "opts": [
+            "Spam overwhelms the system; DoS overwhelms the person",
+            "Spam overwhelms the person receiving it; DoS overwhelms the system",
+            "They have identical effects",
+            "Spam only affects mobile phones"
+          ],
+          "a": 1,
+          "exp": "Spam overwhelms the recipient, while DoS overwhelms the target system/network."
+        }
+      ]
+    }
+  ]
+}
