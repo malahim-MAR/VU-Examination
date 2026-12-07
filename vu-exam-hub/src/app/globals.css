@@ -7,6 +7,7 @@
 
 /* Study Reader Theme Variables (matches Summary - CS101 Midterms.html) */
 .study-shell {
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
   --bg: #FAF8F4;
   --surface: #FFFFFF;
   --text: #2B2A28;

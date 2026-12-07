@@ -2,12 +2,13 @@
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
+import { StudyPoints, type StudyPoint } from "./StudyPoints";
 
 export interface TopicData {
   id: string;
   num: number;
   title: string;
-  pts: string[];
+  pts: StudyPoint[];
 }
 
 export interface ChapterData {
@@ -480,10 +481,10 @@ export function MidtermStudyClient({
                 <div className="mb-2.5 text-[12.5px] tracking-[0.04em] text-[var(--muted)]">
                   {study.subject}
                 </div>
-                <h1 className="mb-7 font-serif text-[1.6em] font-semibold leading-tight tracking-[-0.01em]">
+                <h1 className="mb-7 font-sans text-2xl font-bold leading-tight tracking-[-0.02em] sm:text-3xl">
                   Midterm study guide
                 </h1>
-                <p className="mb-1.5 font-serif text-[17px] leading-[1.7] text-[var(--muted)]">
+                <p className="mb-1.5 font-sans text-[17px] leading-[1.7] text-[var(--muted)]">
                   {flatTopics.length} topics in {quizzes.length} parts. A{" "}
                   {quizzes[0]?.qs.length ?? 15}-question quiz follows every 10
                   topics.
@@ -491,7 +492,7 @@ export function MidtermStudyClient({
 
                 <div className="my-6 grid grid-cols-3 gap-2 sm:gap-3">
                   <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
-                    <b className="block font-serif text-2xl font-semibold sm:text-[26px]">
+                    <b className="block font-sans text-2xl font-semibold sm:text-[26px]">
                       {doneCount}/{flatTopics.length}
                     </b>
                     <span className="text-[12.5px] text-[var(--muted)]">
@@ -499,7 +500,7 @@ export function MidtermStudyClient({
                     </span>
                   </div>
                   <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
-                    <b className="block font-serif text-2xl font-semibold sm:text-[26px]">
+                    <b className="block font-sans text-2xl font-semibold sm:text-[26px]">
                       {quizScoresCount}/{quizzes.length}
                     </b>
                     <span className="text-[12.5px] text-[var(--muted)]">
@@ -507,7 +508,7 @@ export function MidtermStudyClient({
                     </span>
                   </div>
                   <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
-                    <b className="block font-serif text-2xl font-semibold sm:text-[26px]">
+                    <b className="block font-sans text-2xl font-semibold sm:text-[26px]">
                       {avgBestPct !== null ? `${avgBestPct}%` : "–"}
                     </b>
                     <span className="text-[12.5px] text-[var(--muted)]">
@@ -536,23 +537,18 @@ export function MidtermStudyClient({
                   {currentTopic.chap} · Topic {currentTopic.num} of{" "}
                   {flatTopics.length}
                 </div>
-                <h1 className="mb-7 font-serif text-[1.6em] font-semibold leading-tight tracking-[-0.01em]">
+                <h1 className="mb-7 font-sans text-2xl font-bold leading-tight tracking-[-0.02em] sm:text-3xl">
                   {currentTopic.title}
                 </h1>
 
-                <ul
-                  className="m-0 list-none p-0 font-serif leading-[1.8]"
-                  style={{ fontSize: "var(--fs)" }}
-                >
-                  {currentTopic.pts.map((pt, idx) => (
-                    <li
-                      key={idx}
-                      className="relative mb-[1.05em] pl-[22px] before:absolute before:top-[0.82em] before:left-[2px] before:h-[6px] before:w-[6px] before:rounded-full before:bg-[var(--accent)] before:opacity-70 before:content-['']"
-                    >
-                      {pt}
-                    </li>
-                  ))}
-                </ul>
+                <p className="mb-5 text-sm leading-relaxed text-[var(--muted)]">
+                  Read one point at a time. Opening another closes the previous one.
+                </p>
+                <StudyPoints
+                  key={currentTopic.id}
+                  topicId={currentTopic.id}
+                  points={currentTopic.pts}
+                />
 
                 <div className="mt-8 flex flex-wrap gap-2.5">
                   <button
@@ -607,7 +603,7 @@ export function MidtermStudyClient({
                           />
                         </div>
 
-                        <p className="mb-5 font-serif text-[1.12em] leading-[1.6]">
+                        <p className="mb-5 font-sans text-[1.12em] leading-[1.6]">
                           {parts[0]}
                           {parts[1] && (
                             <em className="mt-2.5 block border-l-[3px] border-[var(--border)] pl-3.5 text-[0.92em] not-italic text-[var(--muted)]">
@@ -690,10 +686,10 @@ export function MidtermStudyClient({
                         <div className="mb-2.5 text-[12.5px] tracking-[0.04em] text-[var(--muted)]">
                           Quiz {currentQuizIndex + 1} complete
                         </div>
-                        <div className="my-2 font-serif text-[46px] font-semibold leading-none">
+                        <div className="my-2 font-sans text-[46px] font-semibold leading-none">
                           {quizScore}/{quizOrder.length}
                         </div>
-                        <p className="mt-2 font-serif text-[17px] leading-[1.7] text-[var(--muted)]">
+                        <p className="mt-2 font-sans text-[17px] leading-[1.7] text-[var(--muted)]">
                           {pct}% — {msg}
                         </p>
 
