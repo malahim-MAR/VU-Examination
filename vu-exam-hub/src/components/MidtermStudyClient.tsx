@@ -40,6 +40,8 @@ export interface QuizGroup {
 export interface MidtermBundle {
   study: StudyData;
   quizzes: QuizGroup[];
+  examNotes?: string[];
+  subjective?: { marks: number; question: string; answer: string }[];
 }
 
 type ThemeMode = "light" | "sepia" | "dark";
@@ -53,7 +55,6 @@ interface StoredState {
 
 type SeqItem = { k: "t"; id: number } | { k: "q"; id: number };
 
-const STORAGE_KEY = "cs101-study";
 const THEMES: ThemeMode[] = ["light", "sepia", "dark"];
 
 function shuffleIndices(length: number): number[] {
@@ -75,6 +76,7 @@ export function MidtermStudyClient({
   courseCode: string;
 }) {
   const { study, quizzes } = data;
+  const storageKey = `${courseId}-study`;
 
   const flatTopics = useMemo(() => {
     const list: Array<TopicData & { chap: string }> = [];
@@ -129,7 +131,7 @@ export function MidtermStudyClient({
   // Load saved state & hash on mount
   useEffect(() => {
     try {
-      const raw = localStorage.getItem(STORAGE_KEY);
+      const raw = localStorage.getItem(storageKey);
       if (raw) {
         const parsed = JSON.parse(raw);
         setState((prev) => ({ ...prev, ...parsed }));
@@ -155,17 +157,17 @@ export function MidtermStudyClient({
       mq.removeEventListener("change", onMq);
       window.removeEventListener("hashchange", syncFromHash);
     };
-  }, []);
+  }, [storageKey]);
 
   // Persist state
   useEffect(() => {
     if (!hydrated) return;
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      localStorage.setItem(storageKey, JSON.stringify(state));
     } catch {
       // ignore storage errors
     }
-  }, [state, hydrated]);
+  }, [state, hydrated, storageKey]);
 
   // Reset quiz session whenever switching to a quiz view
   useEffect(() => {
@@ -488,11 +490,24 @@ export function MidtermStudyClient({
                 <h1 className="mb-7 font-sans text-2xl font-bold leading-tight tracking-[-0.02em] sm:text-3xl">
                   Midterm study guide
                 </h1>
+                {courseId === "cs201" && (
+                  <Link href="/courses/cs201/revision" className="mb-5 block rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 text-base text-[var(--accent)] hover:underline">
+                    Questions & answers → <span className="mt-1 block text-sm text-[var(--muted)]">5 per topic · 90 questions with answers shown for learning</span>
+                  </Link>
+                )}
                 <p className="mb-1.5 font-sans text-[17px] leading-[1.7] text-[var(--muted)]">
-                  {flatTopics.length} topics in {quizzes.length} parts. A{" "}
-                  {quizzes[0]?.qs.length ?? 15}-question quiz follows every 10
-                  topics.
+                  {flatTopics.length} topics in {quizzes.length} parts, with a practice
+                  quiz after each part. {quizzes.reduce((sum, quiz) => sum + quiz.qs.length, 0)} MCQs in total.
                 </p>
+                {data.examNotes && (
+                  <section className="my-6 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5">
+                    <h2 className="font-semibold">Paper pattern & preparation</h2>
+                    <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[var(--muted)]">
+                      {data.examNotes.map((note) => <li key={note}>{note}</li>)}
+                    </ul>
+                    {data.subjective && <a href="#subjective" className="mt-4 inline-block text-sm underline">Subjective practice & model answers ↓</a>}
+                  </section>
+                )}
 
                 <div className="my-6 grid grid-cols-3 gap-2 sm:gap-3">
                   <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
@@ -531,6 +546,26 @@ export function MidtermStudyClient({
                     {labelOf(nextUnfinished)}
                   </button>
                 </div>
+                {data.subjective && (
+                  <section id="subjective" className="mt-10 scroll-mt-6">
+                    <h2 className="text-xl font-semibold">Subjective practice</h2>
+                    <p className="my-3 text-sm text-[var(--muted)]">Choose at most two questions from each marks group. Write your answer before revealing the model answer. These are original practice questions; self-check your work.</p>
+                    {[3, 5].map((marks) => (
+                      <div key={marks} className="mt-6">
+                        <h3 className="mb-3 font-semibold">{marks}-mark questions · attempt any two</h3>
+                        {data.subjective?.filter((q) => q.marks === marks).map((q, i) => (
+                          <div key={q.question} className="mb-4 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
+                            <p className="whitespace-pre-wrap text-base">{i + 1}. {q.question}</p>
+                            <details className="mt-3 text-sm">
+                              <summary className="cursor-pointer text-[var(--accent)]">Reveal model answer & marking guide</summary>
+                              <pre className="mt-3 whitespace-pre-wrap break-words font-mono leading-relaxed">{q.answer}</pre>
+                            </details>
+                          </div>
+                        ))}
+                      </div>
+                    ))}
+                  </section>
+                )}
               </div>
             )}
 
@@ -610,8 +645,8 @@ export function MidtermStudyClient({
                         <p className="mb-5 font-sans text-[1.12em] leading-[1.6]">
                           {parts[0]}
                           {parts[1] && (
-                            <em className="mt-2.5 block border-l-[3px] border-[var(--border)] pl-3.5 text-[0.92em] not-italic text-[var(--muted)]">
-                              {parts[1]}
+                            <em className="mt-2.5 block whitespace-pre-wrap border-l-[3px] border-[var(--border)] pl-3.5 text-[0.92em] not-italic text-[var(--muted)]">
+                              {parts.slice(1).join("\n")}
                             </em>
                           )}
                         </p>

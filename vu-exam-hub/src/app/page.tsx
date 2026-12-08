@@ -14,7 +14,7 @@ export default function HomePage() {
           BS in Software Engineering
         </h1>
         <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-[#6E6E73] dark:text-[#A1A1A6]">
-          6 courses active this semester — 5 in Midterm and 1 in Final. Select any
+          {BSSE_COURSES.length} courses this semester — {BSSE_COURSES.filter((course) => course.midterm.available).length} midterm guides ready. Select any
           course below to open its Midterm and Final term study guides.
         </p>
       </header>

@@ -88,6 +88,12 @@ const NAV_ITEMS: NavItem[] = [
 
 export function AppleBottomBar() {
   const pathname = usePathname();
+  const courseId = pathname.match(/^\/courses\/([^/]+)/)?.[1] ?? "cs201";
+  const navItems = NAV_ITEMS.map((item) => {
+    if (item.label === "CS101") return { ...item, label: courseId.toUpperCase(), href: `/courses/${courseId}` };
+    if (item.label === "Midterm") return { ...item, href: `/courses/${courseId}/midterm` };
+    return item;
+  });
 
   return (
     <nav
@@ -95,7 +101,7 @@ export function AppleBottomBar() {
       className="fixed bottom-3 left-1/2 -translate-x-1/2 z-40 w-[min(92vw,420px)] pb-[env(safe-area-inset-bottom,0px)]"
     >
       <div className="flex items-center justify-around rounded-[26px] border border-black/10 dark:border-white/12 bg-white/75 dark:bg-[#1C1C1E]/80 backdrop-blur-2xl px-2 py-1.5 shadow-[0_10px_34px_rgba(0,0,0,0.12)]">
-        {NAV_ITEMS.map((item) => {
+        {navItems.map((item) => {
           const active = item.match(pathname);
           return (
             <Link

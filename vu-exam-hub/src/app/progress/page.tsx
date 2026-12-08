@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import cs101Data from "@/data/cs101-midterm.json";
+import cs201Data from "@/data/cs201-midterm.json";
 
 interface StoredState {
   done: Record<number, boolean>;
@@ -10,11 +11,29 @@ interface StoredState {
 }
 
 export default function ProgressPage() {
+  const [courseId, setCourseId] = useState("cs201");
+  return (
+    <>
+      <div className="mx-auto max-w-4xl px-5 pt-8 sm:px-8">
+        <label htmlFor="progress-course" className="mr-3 text-sm">Course</label>
+        <select id="progress-course" value={courseId} onChange={(event) => setCourseId(event.target.value)} className="rounded-lg border border-black/15 bg-white p-2 text-sm text-black dark:bg-[#1C1C1E] dark:text-white">
+          <option value="cs201">CS201 · Introduction to Programming</option>
+          <option value="cs101">CS101 · Introduction to Computing</option>
+        </select>
+      </div>
+      <CourseProgress key={courseId} courseId={courseId} />
+    </>
+  );
+}
+
+function CourseProgress({ courseId }: { courseId: string }) {
+  const courseCode = courseId.toUpperCase();
+  const data = courseId === "cs201" ? cs201Data : cs101Data;
   const [state, setState] = useState<StoredState>({ done: {}, best: {} });
 
   useEffect(() => {
     try {
-      const raw = localStorage.getItem("cs101-study");
+      const raw = localStorage.getItem(`${courseId}-study`);
       if (raw) {
         const parsed = JSON.parse(raw);
         setState({
@@ -25,14 +44,14 @@ export default function ProgressPage() {
     } catch {
       // ignore
     }
-  }, []);
+  }, [courseId]);
 
-  const totalTopics = cs101Data.study.chapters.reduce(
+  const totalTopics = data.study.chapters.reduce(
     (acc, c) => acc + c.topics.length,
     0
   );
   const doneTopics = Object.values(state.done).filter(Boolean).length;
-  const quizzes = cs101Data.quizzes;
+  const quizzes = data.quizzes;
   const takenCount = Object.keys(state.best).length;
   const avgPct = takenCount
     ? Math.round(
@@ -55,7 +74,7 @@ export default function ProgressPage() {
           Your Progress
         </h1>
         <p className="mt-2 text-[15px] text-[#6E6E73] dark:text-[#A1A1A6]">
-          Saved locally in your browser for CS101 Midterm.
+          Saved locally in your browser for {courseCode} Midterm.
         </p>
       </header>
 
@@ -65,7 +84,7 @@ export default function ProgressPage() {
             {doneTopics}/{totalTopics}
           </div>
           <div className="mt-1 text-xs text-[#6E6E73] dark:text-[#98989D]">
-            CS101 Topics Completed
+            {courseCode} Topics Completed
           </div>
         </div>
         <div className="rounded-[22px] border border-black/[0.07] dark:border-white/[0.09] bg-white dark:bg-[#1C1C1E] p-5">
@@ -89,10 +108,10 @@ export default function ProgressPage() {
       <section className="mt-6 rounded-[24px] border border-black/[0.07] dark:border-white/[0.09] bg-white dark:bg-[#1C1C1E] p-6">
         <div className="flex items-center justify-between">
           <h2 className="text-base font-semibold text-[#1D1D1F] dark:text-[#F5F5F7]">
-            CS101 Quiz Breakdown
+            {courseCode} Quiz Breakdown
           </h2>
           <Link
-            href="/courses/cs101/midterm"
+            href={`/courses/${courseId}/midterm`}
             className="text-xs font-medium text-[#3F6B5B] dark:text-[#8FBFA9] hover:underline"
           >
             Open Study Guide →
@@ -105,7 +124,7 @@ export default function ProgressPage() {
             return (
               <Link
                 key={i}
-                href={`/courses/cs101/midterm#q${i + 1}`}
+                href={`/courses/${courseId}/midterm#q${i + 1}`}
                 className="rounded-2xl border border-black/[0.06] dark:border-white/[0.08] bg-[#FAF8F4] dark:bg-[#252726] p-3.5 transition-colors hover:border-[#3F6B5B]/50"
               >
                 <div className="text-xs font-medium text-[#6E6E73] dark:text-[#98989D]">

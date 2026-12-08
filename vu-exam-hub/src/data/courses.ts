@@ -129,17 +129,20 @@ export const BSSE_COURSES: Course[] = [
     title: "Introduction to Programming",
     category: "Programming",
     semester: "Semester 1",
-    phase: "Final",
+    phase: "Midterm",
     description:
       "C/C++ fundamentals, control structures, functions, arrays, pointers, structures, and file handling.",
     accentColor: "#DC2626",
     midterm: {
-      available: false,
-      subtitle: "Lectures 1–22 · Variables, loops, functions & arrays",
+      available: true,
+      subtitle: "Fall 2026 Midterm · Lectures 1–18 · 60 min · 38 marks",
+      topicsCount: 18,
+      quizzesCount: 6,
+      mcqsCount: 60,
     },
     final: {
       available: false,
-      subtitle: "Lectures 23–45 · Pointers, classes, OOP & file I/O",
+      subtitle: "Final term study material · Syllabus to be confirmed",
     },
   },
 ];

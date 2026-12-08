@@ -1,0 +1,1276 @@
+{
+  "study": {
+    "subject": "CS201 · Introduction to Programming",
+    "exam": "Fall 2026 · Lectures 01–18 · 60 minutes · 38 marks",
+    "chapters": [
+      {
+        "id": "cs201-part1",
+        "title": "Programming foundations",
+        "range": "1–3",
+        "topics": [
+          {
+            "id": "cs201-l1",
+            "num": 1,
+            "title": "Lecture 01: Programming and problem solving",
+            "pts": [
+              {
+                "heading": "A precise solution",
+                "text": "A program gives an ordered, unambiguous sequence of instructions for solving a problem. Identify inputs, required outputs, and the processing that connects them before writing code."
+              },
+              {
+                "heading": "Design recipe",
+                "text": "Understand the problem, identify data and constants, break the solution into smaller tasks, write an algorithm, translate it into code, and test it. Dry-run the algorithm with ordinary and boundary inputs."
+              },
+              {
+                "heading": "Habits that matter",
+                "text": "Pay attention to detail, write reusable solutions, provide clear prompts, and comment the purpose of non-obvious code. A program can compile successfully and still produce a wrong answer because its logic is incorrect."
+              },
+              {
+                "heading": "Work through a problem before coding",
+                "text": "For a rule that admits ages 18 and above, the input is age and the output is an eligibility decision. The algorithm compares age with 18. Test 17 (reject), 18 (accept), and 19 (accept). The middle case catches a mistaken > instead of >=. For quiz questions, identify what the program should do before judging its code."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 1, printed pages 3–8 (PDF pages 4–9) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          },
+          {
+            "id": "cs201-l2",
+            "num": 2,
+            "title": "Lecture 02: Software and the development environment",
+            "pts": [
+              {
+                "heading": "Software categories",
+                "text": "System software manages hardware and provides services for other software; an operating system is an example. Application software performs user tasks, such as word processing or payroll calculation."
+              },
+              {
+                "heading": "C and translation",
+                "text": "C evolved through earlier languages including B and was developed by Dennis Ritchie at Bell Labs. Source code must be translated into instructions the computer can execute."
+              },
+              {
+                "heading": "Build pipeline",
+                "text": "Editing creates source code; preprocessing handles directives such as #include; compilation translates code; linking combines object code and required library code; loading places the executable in memory for execution. Distinguish a syntax error from a missing definition at link time and a wrong result at run time."
+              },
+              {
+                "heading": "Follow the code from source to execution",
+                "text": "For a program using #include, preprocessing handles the directive, compilation translates the source, linking joins the required compiled pieces, and loading prepares execution. Match the task in a question to its stage: including a header is preprocessing; combining object files is linking. Neither guarantees a logically correct answer."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 2, printed pages 9–14 (PDF pages 10–15) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          },
+          {
+            "id": "cs201-l3",
+            "num": 3,
+            "title": "Lecture 03: First program, variables and types",
+            "pts": [
+              {
+                "heading": "Program structure",
+                "text": "The handouts use older C++ notation such as iostream.h. Modern examples here use <iostream>, int main(), and std::cout. Statements normally end with semicolons; braces group a function body. #include is a preprocessing directive."
+              },
+              {
+                "heading": "Variables and identifiers",
+                "text": "A declaration gives a variable a type and name. Initialize a local variable before reading it. Names are case-sensitive, cannot be keywords, and cannot begin with a digit. Use int for whole numbers, double for fractional values, and char for a character."
+              },
+              {
+                "heading": "Arithmetic",
+                "text": "Multiplication, division, and remainder have higher precedence than addition and subtraction. Parentheses override precedence. With integer operands, 7 / 2 is 3 and 7 % 2 is 1. Do not assume every platform uses the same byte size for int."
+              },
+              {
+                "heading": "Calculate a remainder and choose a type",
+                "text": "To find 17 % 5, divide into whole groups: three groups use 15 and leave 2. Thus 17 / 5 is 3 with int operands, while 17 % 5 is 2. For a fractional average choose double, and also ensure division has a floating-point operand. A type controls which kinds of values a variable can represent."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 3, printed pages 15–23 (PDF pages 16–24) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cs201-part2",
+        "title": "Expressions, decisions and while loops",
+        "range": "4–6",
+        "topics": [
+          {
+            "id": "cs201-l4",
+            "num": 4,
+            "title": "Lecture 04: Expressions, input and averages",
+            "pts": [
+              {
+                "heading": "Input and output",
+                "text": "std::cin >> age reads into age; std::cout << age writes its value. Give meaningful prompts and choose a type that can hold the required result. The operator = assigns a value; it does not test equality."
+              },
+              {
+                "heading": "Avoid losing fractions",
+                "text": "If total and count are integers, total / count performs integer division before assignment, even when the destination is double. Use total / 10.0 for ten students, or convert an operand to double. For total 173, 173 / 10 is 17 but 173 / 10.0 is 17.3."
+              },
+              {
+                "heading": "Trace expressions",
+                "text": "For 2 + 3 * 4, compute the multiplication first to obtain 14. For (2 + 3) * 4, obtain 20. Keep a trace table of variable values after each assignment; check zero divisors and whether the chosen type can represent the result."
+              },
+              {
+                "heading": "Trace the expression before the assignment",
+                "text": "With int total = 17; double average = total / 5;, first evaluate the right side: integer division gives 3. Only afterward is 3 converted to 3.0 for storage. total / 5.0 instead gives 3.4. In output questions, write the operand types beside each operation rather than assuming the destination type determines the calculation."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 4, printed pages 24–32 (PDF pages 25–33) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          },
+          {
+            "id": "cs201-l5",
+            "num": 5,
+            "title": "Lecture 05: Decisions and logical operators",
+            "pts": [
+              {
+                "heading": "if and else",
+                "text": "An if executes its body when the condition is true. An else handles the false case. Use braces for multiple statements. In nested decisions, an else belongs to the nearest unmatched if unless braces change the grouping."
+              },
+              {
+                "heading": "Conditions",
+                "text": "Use ==, !=, <, <=, >, and >= for comparisons. && requires both conditions to be true, || requires at least one, and ! negates a condition. A range check is age >= 18 && age <= 60, not 18 <= age <= 60."
+              },
+              {
+                "heading": "Flowcharts and boundaries",
+                "text": "Use a decision diamond for a condition, a rectangle for processing, and arrows for control flow. Test exact boundary values in grade or salary decisions. Confusing = with == can change a variable while testing it."
+              },
+              {
+                "heading": "Evaluate each condition separately",
+                "text": "If a = 60 and b = 40, a >= 50 is true and b >= 50 is false. Combining them with && gives false; combining them with || gives true. For a range, both limits must hold. At a boundary such as x = 10, x >= 10 is true but x > 10 is false. Check comparison, combination, then branch."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 5, printed pages 33–44 (PDF pages 34–45) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          },
+          {
+            "id": "cs201-l6",
+            "num": 6,
+            "title": "Lecture 06: while loops and accumulation",
+            "pts": [
+              {
+                "heading": "Entry-controlled repetition",
+                "text": "A while loop checks its condition before each iteration, so it can run zero times. Initialize the control variable, test a meaningful condition, and update the variable so the loop can finish."
+              },
+              {
+                "heading": "Sum and factorial patterns",
+                "text": "For a sum, start the accumulator at 0 and add each term. For a product such as factorial, start at 1. Example: sum = 0; i = 1; while (i <= 5) { sum += i; ++i; } ends with sum 15 and i 6."
+              },
+              {
+                "heading": "Common failures",
+                "text": "A missing update can create an infinite loop. A stray semicolon immediately after while(condition) makes an empty loop body. Large results can exceed a type’s range; do not rely on signed integer overflow to produce a useful value."
+              },
+              {
+                "heading": "Dry-run a loop with a trace table",
+                "text": "For sum = 0, i = 1, and while (i <= 3) { sum += i; ++i; }, the (sum, i) pairs after each body are (1, 2), (3, 3), and (6, 4). The next test fails. If ++i is removed, i stays 1 and the loop never finishes. For multiplication, initialize the accumulator to 1: factorial 3 becomes 1 × 1 × 2 × 3 = 6."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 6, printed pages 45–54 (PDF pages 46–55) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cs201-part3",
+        "title": "Loop control and functions",
+        "range": "7–9",
+        "topics": [
+          {
+            "id": "cs201-l7",
+            "num": 7,
+            "title": "Lecture 07: do-while, for and increment operators",
+            "pts": [
+              {
+                "heading": "Choosing a loop",
+                "text": "Use do { ... } while (condition); when the body must execute at least once. Use for(initialization; condition; update) for convenient counter-controlled iteration. A for condition is tested before the body."
+              },
+              {
+                "heading": "Iteration counts",
+                "text": "for (int i = 0; i < 5; ++i) executes five times, using 0 through 4. Changing < to <= makes six iterations. Nested loop counts multiply when the inner count is fixed for every outer iteration."
+              },
+              {
+                "heading": "Prefix and postfix",
+                "text": "++x increments x and yields its updated value; x++ yields the old value and then increments x. If x is 4, y = x++ leaves y 4 and x 5. Avoid expressions that modify the same variable several times without a clear sequencing rule."
+              },
+              {
+                "heading": "Count executions and separate increment forms",
+                "text": "for (int i = 0; i <= 4; ++i) uses 0, 1, 2, 3, 4: five executions. Replacing <= with < gives four. Separately, starting x at 4, y = x++ gives y = 4 and x = 5; y = ++x gives both 5. For each trace, record the value used by the expression and the final value of the variable."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 7, printed pages 55–65 (PDF pages 56–66) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          },
+          {
+            "id": "cs201-l8",
+            "num": 8,
+            "title": "Lecture 08: switch, break and continue",
+            "pts": [
+              {
+                "heading": "Multiway selection",
+                "text": "A switch selects a matching case from an integral or enumeration expression, including char. Case labels must be distinct constant values. default handles unmatched values; it is optional."
+              },
+              {
+                "heading": "Fall-through",
+                "text": "After a matching case, execution continues through subsequent statements until a break or the end of the switch. Group case labels intentionally when they share work. Missing break can accidentally execute the next case."
+              },
+              {
+                "heading": "Loop control",
+                "text": "break exits the nearest enclosing loop or switch. continue skips the rest of the current loop iteration. In a for loop it proceeds to the update, then the test; in a while loop it proceeds to the test. Ensure updates are not accidentally skipped."
+              },
+              {
+                "heading": "Trace fall-through and early continuation",
+                "text": "In switch (1) { case 1: cout << \"A\"; case 2: cout << \"B\"; break; }, output is AB because control continues after the first matching label. In a for loop, continue skips the remaining body but still reaches the update. With i = 1 through 3 and continue at i == 2, printing i after that check produces 1 and 3."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 8, printed pages 66–76 (PDF pages 67–77) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          },
+          {
+            "id": "cs201-l9",
+            "num": 9,
+            "title": "Lecture 09: Functions and top-down design",
+            "pts": [
+              {
+                "heading": "Divide a problem",
+                "text": "A function packages a task with a name, parameters, and a return type. Top-down design breaks a large problem into smaller operations. Functions reduce duplication and make independent testing easier."
+              },
+              {
+                "heading": "Declaration versus definition",
+                "text": "int square(int); is a prototype describing how to call the function. int square(int n) { return n * n; } is its definition. A prototype visible before the call lets the compiler check argument and result types."
+              },
+              {
+                "heading": "Parameters and returns",
+                "text": "Arguments are supplied at the call; parameters receive them in the function. return sends a result back and ends that invocation. void indicates no returned value. Match the number and types of arguments to the declared interface."
+              },
+              {
+                "heading": "Trace a function call",
+                "text": "For int square(int n) { return n * n; }, the call square(3) copies 3 into n, computes 3 × 3, and returns 9. A prototype ends with a semicolon and announces an interface; a definition supplies the body. Identify arguments at the call, parameters in the definition, and the value returned to the caller."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 9, printed pages 77–87 (PDF pages 78–88) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cs201-part4",
+        "title": "Scope and arrays",
+        "range": "10–12",
+        "topics": [
+          {
+            "id": "cs201-l10",
+            "num": 10,
+            "title": "Lecture 10: Headers, scope and parameter passing",
+            "pts": [
+              {
+                "heading": "Headers and scope",
+                "text": "Headers collect declarations that can be shared. A local variable is visible within its scope; a nested declaration can hide an outer name. Prefer local variables and explicit parameters so a function’s dependencies are clear."
+              },
+              {
+                "heading": "Call by value",
+                "text": "A value parameter receives a copy. In void change(int n) { n = 9; }, changing n does not change the caller’s integer. Different functions may have local variables with the same name without sharing storage."
+              },
+              {
+                "heading": "Reference parameters",
+                "text": "In C++, void change(int &n) { n = 9; } makes n refer to the caller’s object, so change(x) changes x. A swap needs reference parameters or addresses to affect the caller; simply swapping value parameters changes only local copies."
+              },
+              {
+                "heading": "Compare the same call with two parameter types",
+                "text": "Start with x = 2. Calling void change(int n) { n = 9; } changes only a local copy, leaving x = 2. Calling void change(int &n) { n = 9; } makes x = 9 because n aliases it. To answer a parameter-passing question, first mark whether the parameter is a value, a reference, or a pointer."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 10, printed pages 88–98 (PDF pages 89–99) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          },
+          {
+            "id": "cs201-l11",
+            "num": 11,
+            "title": "Lecture 11: Arrays, initialization and linear search",
+            "pts": [
+              {
+                "heading": "Array basics",
+                "text": "An array stores a fixed number of elements of one type in contiguous storage. int a[5] has valid indices 0 through 4. Access outside the bounds is invalid; C++ does not automatically make such access safe."
+              },
+              {
+                "heading": "Initialization and copying",
+                "text": "int a[5] = {2, 4}; initializes the remaining three elements to zero. An uninitialized local array of integers does not have guaranteed zero values. Copy ordinary built-in arrays element by element; a = b is not array content assignment."
+              },
+              {
+                "heading": "Linear search and constants",
+                "text": "Linear search checks successive elements until a match is found or the array ends; an unsuccessful search may inspect all n elements. A named const size makes bounds easier to maintain. Decide how to represent a missing item, such as index -1."
+              },
+              {
+                "heading": "Inspect every array boundary",
+                "text": "For int a[5] = {2, 4}; the contents are [2, 4, 0, 0, 0]. The last valid index is 4; index 5 is outside the array. Searching unsuccessfully through an array of eight elements may require eight checks. Distinguish array size, valid indices, and the number of comparisons in a search."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 11, printed pages 99–111 (PDF pages 100–112) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          },
+          {
+            "id": "cs201-l12",
+            "num": 12,
+            "title": "Lecture 12: Character arrays, sorting and matrices",
+            "pts": [
+              {
+                "heading": "C-style strings",
+                "text": "A C-style string is a character sequence terminated by the null character \\0. char name[] = \"Ali\" reserves four characters including the terminator. The character '0' is different from the null terminator."
+              },
+              {
+                "heading": "Sorting and searching",
+                "text": "Bubble sort compares adjacent elements and swaps out-of-order pairs over repeated passes. Binary search repeatedly halves a sorted search range; an arbitrary unsorted array cannot be searched correctly this way."
+              },
+              {
+                "heading": "Arrays in functions and two dimensions",
+                "text": "An array parameter provides access to the caller’s elements; pass the logical length separately. int a[2][3] is two rows of three integers. Use nested loops with independent bounds and supply the column extent when declaring an ordinary two-dimensional array parameter."
+              },
+              {
+                "heading": "Connect array layout to algorithms",
+                "text": "int a[2][3] holds six integers: row indices 0–1 and column indices 0–2. char s[] = \"Ali\" holds A, l, i, and a null terminator, so it has four elements. A bubble-sort pass on [3, 1, 2] swaps 3 with 1 and then 3 with 2, producing [1, 2, 3]. Binary search instead relies on an already sorted range."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 12, printed pages 112–123 (PDF pages 113–124) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cs201-part5",
+        "title": "Matrices and pointers",
+        "range": "13–15",
+        "topics": [
+          {
+            "id": "cs201-l13",
+            "num": 13,
+            "title": "Lecture 13: Matrix manipulation and program design",
+            "pts": [
+              {
+                "heading": "Reverse row order",
+                "text": "To display rows in reverse without modifying the matrix, loop row from rows - 1 down to 0 while keeping column from 0 to cols - 1. Reversing row order differs from reversing column order and from transposing."
+              },
+              {
+                "heading": "Transpose",
+                "text": "A transpose exchanges row and column positions: result[j][i] = original[i][j]. For an in-place square transpose, swap only one triangle across the diagonal. Swapping every pair twice restores the original matrix."
+              },
+              {
+                "heading": "Design with arrays",
+                "text": "Separate input, calculations, and output into functions. Keep related values aligned by index, such as gross and net salary columns. Validate the number of entries against array capacity and test boundary values in piecewise calculations."
+              },
+              {
+                "heading": "Distinguish reversing rows from transposing",
+                "text": "For rows [1, 2] and [3, 4], reversing row order displays [3, 4] then [1, 2]. Transposing produces rows [1, 3] and [2, 4]. In a three-row matrix, reverse row indices are 2, 1, 0. An in-place square transpose swaps a[i][j] with a[j][i] once per pair; swapping both triangles would undo the change."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 13, printed pages 124–142 (PDF pages 125–143) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          },
+          {
+            "id": "cs201-l14",
+            "num": 14,
+            "title": "Lecture 14: Pointers and changing caller data",
+            "pts": [
+              {
+                "heading": "Address and indirection",
+                "text": "A pointer stores an address. For int x = 10; int *p = &x;, &x is x’s address and *p is the integer at that address. Assigning *p = 20 changes x to 20."
+              },
+              {
+                "heading": "Declarations and valid targets",
+                "text": "In int *p, q;, only p is a pointer; q is an integer. Initialize a pointer to a valid object or nullptr. Do not dereference a null, uninitialized, or dangling pointer."
+              },
+              {
+                "heading": "Pointer parameters and swapping",
+                "text": "void swap(int *a, int *b) { int t = *a; *a = *b; *b = t; } changes the caller’s integers when called with their addresses. The pointer arguments are copied, but dereferencing those copies accesses the original objects."
+              },
+              {
+                "heading": "Draw the pointer relationship",
+                "text": "With int x = 10; int *p = &x;, draw p pointing to x. p contains an address; *p reads the value 10. After *p = 20, x is 20. The operator & obtains an address, while * follows one. In int *p, q;, attach the star only to p: q is an ordinary integer."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 14, printed pages 143–157 (PDF pages 144–158) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          },
+          {
+            "id": "cs201-l15",
+            "num": 15,
+            "title": "Lecture 15: Pointers, arrays and pointer arithmetic",
+            "pts": [
+              {
+                "heading": "Indexing equivalence",
+                "text": "For a pointer p into an array, p[i] means *(p + i). An array expression usually converts to a pointer to its first element, but an array is not itself a reassignable pointer variable."
+              },
+              {
+                "heading": "Scaled movement",
+                "text": "Adding 1 to an int pointer moves to the next int, advancing sizeof(int) bytes. Subtracting two pointers into the same array gives the distance in elements. Pointer addition to another pointer is not defined."
+              },
+              {
+                "heading": "Bounds and strings",
+                "text": "Pointer arithmetic must remain within the same array or one past its end; never dereference the one-past pointer. A character pointer can traverse a string until \\0. Distinguish advancing p from changing the character or value stored at *p."
+              },
+              {
+                "heading": "Count pointer offsets in elements",
+                "text": "For int a[] = {10, 20, 30, 40, 50}; and p = &a[1], *(p + 2) reads a[3], which is 40. If q = &a[4], q - p is 3 elements, not a byte count. a + 5 is a valid one-past position for comparison but cannot be dereferenced. Keep both the starting index and the array boundary in view."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 15, printed pages 158–170 (PDF pages 159–171) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cs201-part6",
+        "title": "Pointers, strings and files",
+        "range": "16–18",
+        "topics": [
+          {
+            "id": "cs201-l16",
+            "num": 16,
+            "title": "Lecture 16: Multiple indirection and command-line arguments",
+            "pts": [
+              {
+                "heading": "Rows and pointers to pointers",
+                "text": "For int matrix[2][3], matrix + 1 advances one complete row of three integers. A two-dimensional array does not become int**. Separately, int **pp can point to an int* variable; **pp accesses the final integer when both pointers are valid."
+              },
+              {
+                "heading": "String storage",
+                "text": "char name[] = \"Ali\" creates a writable array. const char *name = \"Ali\" points to a string literal that must not be modified. An array of pointers can refer to strings of different lengths without reserving the same full row size for every string."
+              },
+              {
+                "heading": "Arguments and simulation",
+                "text": "int main(int argc, char *argv[]) receives an argument count and argument strings. In a normal command-line invocation, argv[0] is the program name; check argc before using argv[1]. The handout’s card simulation uses a 4-by-13 deck and rejects already occupied positions. rand produces pseudorandom values; srand sets its seed."
+              },
+              {
+                "heading": "Follow multiple levels of indirection",
+                "text": "With x = 4, p = &x, and pp = &p, *pp is p and **pp is x. Assigning **pp = 7 changes x to 7. For int a[2][3], a + 1 advances a row of three integers. For the command app 12 display, argc is 3 and argv[1] contains the text \"12\". Count the program name as well as the supplied arguments."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 16, printed pages 171–185 (PDF pages 172–186) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          },
+          {
+            "id": "cs201-l17",
+            "num": 17,
+            "title": "Lecture 17: Character and string library functions",
+            "pts": [
+              {
+                "heading": "Character classification",
+                "text": "Functions such as isdigit, isalpha, isspace, and isupper classify characters; toupper and tolower return converted character values. A true classification result is nonzero, not necessarily exactly 1. With char data, convert to unsigned char before passing potentially negative values to these functions."
+              },
+              {
+                "heading": "String operations",
+                "text": "strlen counts characters before the terminator. strcpy copies a string and strcat appends one; the destination needs enough space including \\0. strcmp returns zero for equal strings, a negative value if the first sorts before the second, and a positive value otherwise; do not assume exactly -1 or 1."
+              },
+              {
+                "heading": "Conversion and search",
+                "text": "atoi converts a numeric prefix to int but does not provide useful error reporting. atof converts to double. strchr searches for a character; strstr searches for a substring. strtok divides a writable string into tokens and modifies it. strncpy may leave the destination unterminated when the limit is reached."
+              },
+              {
+                "heading": "Separate string length, capacity and comparison",
+                "text": "The string \"Hello\" has length 5 but requires capacity for 6 characters including the terminator. strcmp(\"cat\", \"cat\") is zero; a negative result means the first string sorts before the second. It does not simply mean the first is shorter. Before using strcpy or strcat, count every resulting character plus the terminator to check capacity."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 17, printed pages 186–197 (PDF pages 187–198) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          },
+          {
+            "id": "cs201-l18",
+            "num": 18,
+            "title": "Lecture 18: Text file input and output",
+            "pts": [
+              {
+                "heading": "Persistent storage",
+                "text": "Files preserve data after a program ends. Use <fstream> with std::ifstream for input and std::ofstream for output. Open the file, check that opening succeeded, process its contents, and close it when finished."
+              },
+              {
+                "heading": "Reading safely",
+                "text": "Formatted extraction with >> normally skips whitespace and reads a value or word. get reads a character; getline reads a line. Drive a read loop with the read itself, such as while (in >> value), so failed reads are not processed. eof() does not predict whether the next read will succeed."
+              },
+              {
+                "heading": "Output modes",
+                "text": "A default ofstream opening normally truncates existing contents. std::ios::app appends every write at the end. std::ios::ate initially seeks to the end but permits later seeking. Check stream errors; do not assume a file exists or its records are valid."
+              },
+              {
+                "heading": "Trace the read before processing data",
+                "text": "For a file containing 4 7, while (in >> value) adds 4 and then 7; the next failed read prevents entry into the body, so the total is 11. A loop based only on !in.eof() can enter before a failing read. Default ofstream output normally discards existing contents, while ios::app preserves them and adds each write at the end. Match the required behavior to the stream mode."
+              },
+              {
+                "heading": "Handout reference",
+                "text": "Lecture 18, printed pages 198–210 (PDF pages 199–211) in CS201 Highlighted Handouts Vu Talk.pdf. Read the worked examples and practise writing the code by hand."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quizzes": [
+    {
+      "from": 1,
+      "to": 3,
+      "qs": [
+        {
+          "q": "What should come before coding a solution?",
+          "opts": [
+            "Identify inputs and required outputs",
+            "Choose random variable names",
+            "Skip boundary cases",
+            "Write only output statements"
+          ],
+          "a": 0,
+          "exp": "Problem analysis defines what the program must accomplish."
+        },
+        {
+          "q": "A program compiles but computes the wrong average. What kind of defect is this?",
+          "opts": [
+            "Linker error",
+            "Logic error",
+            "Missing source file",
+            "Preprocessor directive"
+          ],
+          "a": 1,
+          "exp": "Compilation does not establish that the algorithm is correct."
+        },
+        {
+          "q": "Which is system software?",
+          "opts": [
+            "Payroll application",
+            "Word processor",
+            "Operating system",
+            "Presentation document"
+          ],
+          "a": 2,
+          "exp": "The operating system manages resources and provides services."
+        },
+        {
+          "q": "Which stage combines object code with required library code?",
+          "opts": [
+            "Editing",
+            "Linking",
+            "Input",
+            "Loading source text"
+          ],
+          "a": 1,
+          "exp": "The linker resolves and combines compiled pieces into an executable."
+        },
+        {
+          "q": "What is 7 / 2 when both operands are int?",
+          "opts": [
+            "3",
+            "3.5",
+            "4",
+            "1"
+          ],
+          "a": 0,
+          "exp": "Integer division discards the fractional part."
+        },
+        {
+          "q": "Which identifier is valid?",
+          "opts": [
+            "2total",
+            "class",
+            "total_marks",
+            "total-marks"
+          ],
+          "a": 2,
+          "exp": "An identifier can contain underscores but cannot start with a digit or be a keyword."
+        },
+        {
+          "q": "Which input best tests the boundary of an age >= 18 rule?",
+          "opts": [
+            "18",
+            "25",
+            "40",
+            "60"
+          ],
+          "a": 0,
+          "exp": "The threshold itself checks whether the equality case was handled correctly."
+        },
+        {
+          "q": "Which stage processes #include directives?",
+          "opts": [
+            "Loading",
+            "Preprocessing",
+            "Linking",
+            "Execution"
+          ],
+          "a": 1,
+          "exp": "Preprocessing handles directives before compilation."
+        },
+        {
+          "q": "Which type is most suitable for an average that may contain a fraction?",
+          "opts": [
+            "int",
+            "char",
+            "double",
+            "An identifier"
+          ],
+          "a": 2,
+          "exp": "double represents floating-point values; int would lose the fractional part."
+        },
+        {
+          "q": "What is the value of 17 % 5?",
+          "opts": [
+            "3.4",
+            "3",
+            "2",
+            "5"
+          ],
+          "a": 2,
+          "exp": "17 = 3 × 5 + 2, so the remainder is 2."
+        }
+      ]
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "qs": [
+        {
+          "q": "For int total = 173, which expression gives 17.3?",
+          "opts": [
+            "total / 10",
+            "total % 10",
+            "total / 10.0",
+            "int(total / 10)"
+          ],
+          "a": 2,
+          "exp": "A floating-point operand makes this floating-point division."
+        },
+        {
+          "q": "What is 2 + 3 * 4?",
+          "opts": [
+            "20",
+            "14",
+            "24",
+            "9"
+          ],
+          "a": 1,
+          "exp": "Multiplication is evaluated before addition."
+        },
+        {
+          "q": "Which correctly checks that x is between 10 and 20 inclusive?",
+          "opts": [
+            "10 <= x <= 20",
+            "x >= 10 || x <= 20",
+            "x > 10 && x < 20",
+            "x >= 10 && x <= 20"
+          ],
+          "a": 3,
+          "exp": "Both inclusive comparisons must be true."
+        },
+        {
+          "q": "Which operator tests equality?",
+          "opts": [
+            "=",
+            "==",
+            "!=",
+            "&&"
+          ],
+          "a": 1,
+          "exp": "= assigns; == compares for equality."
+        },
+        {
+          "q": "How many times does this loop execute?\nint i = 5; while (i < 5) { ++i; }",
+          "opts": [
+            "0",
+            "1",
+            "5",
+            "Forever"
+          ],
+          "a": 0,
+          "exp": "while tests before entering, and 5 < 5 is false."
+        },
+        {
+          "q": "What is sum after this code?\nint sum = 0; int i = 1; while (i <= 4) { sum += i; ++i; }",
+          "opts": [
+            "4",
+            "6",
+            "10",
+            "15"
+          ],
+          "a": 2,
+          "exp": "The accumulator receives 1 + 2 + 3 + 4."
+        },
+        {
+          "q": "What is stored in average?\nint total = 17; double average = total / 5;",
+          "opts": [
+            "3.4",
+            "3.0",
+            "2.0",
+            "5.0"
+          ],
+          "a": 1,
+          "exp": "Both operands are integers, so division gives 3 before conversion to double."
+        },
+        {
+          "q": "Which condition is true when either score is at least 50?",
+          "opts": [
+            "a >= 50 && b >= 50",
+            "a >= 50 || b >= 50",
+            "a < 50 && b < 50",
+            "!(a >= 50 || b >= 50)"
+          ],
+          "a": 1,
+          "exp": "Logical OR requires at least one of its conditions to be true."
+        },
+        {
+          "q": "What initial value should be used for a factorial product accumulator?",
+          "opts": [
+            "0",
+            "-1",
+            "1",
+            "The loop limit plus one"
+          ],
+          "a": 2,
+          "exp": "Starting at 1 preserves the first factor; starting at 0 makes every product zero."
+        },
+        {
+          "q": "Why does this loop not terminate?\nint i = 1; while (i <= 3) { sum += i; }",
+          "opts": [
+            "sum is always zero",
+            "The condition uses <=",
+            "i is never updated",
+            "while must run once"
+          ],
+          "a": 2,
+          "exp": "The control variable remains 1, so the condition remains true. Assume sum was initialized before this code."
+        }
+      ]
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "qs": [
+        {
+          "q": "Which loop guarantees at least one execution of its body?",
+          "opts": [
+            "while",
+            "for",
+            "do-while",
+            "None"
+          ],
+          "a": 2,
+          "exp": "do-while tests the condition after the body."
+        },
+        {
+          "q": "What are x and y afterward?\nint x = 4; int y = x++;",
+          "opts": [
+            "x=5, y=4",
+            "x=5, y=5",
+            "x=4, y=5",
+            "x=4, y=4"
+          ],
+          "a": 0,
+          "exp": "Postfix increment yields the previous value, then increments x."
+        },
+        {
+          "q": "What does break exit?",
+          "opts": [
+            "Every enclosing function",
+            "The nearest loop or switch",
+            "Only an if block",
+            "The whole program"
+          ],
+          "a": 1,
+          "exp": "break ends the nearest enclosing loop or switch."
+        },
+        {
+          "q": "In a for loop, where does continue send control next?",
+          "opts": [
+            "Out of the function",
+            "To the initialization",
+            "To the update expression",
+            "To the previous statement"
+          ],
+          "a": 2,
+          "exp": "The update runs before the next condition test."
+        },
+        {
+          "q": "Which is a function prototype?",
+          "opts": [
+            "int square(int);",
+            "square = int;",
+            "return square;",
+            "int square { return; }"
+          ],
+          "a": 0,
+          "exp": "A prototype declares the return type, name, and parameter types."
+        },
+        {
+          "q": "What does a void return type mean?",
+          "opts": [
+            "The function cannot take arguments",
+            "The function returns an int",
+            "The function returns no value",
+            "The function cannot be called"
+          ],
+          "a": 2,
+          "exp": "void means no value is returned to the caller."
+        },
+        {
+          "q": "How many iterations occur?\nfor (int i = 0; i <= 4; ++i) { /* work */ }",
+          "opts": [
+            "4",
+            "5",
+            "6",
+            "0"
+          ],
+          "a": 1,
+          "exp": "The values are 0, 1, 2, 3, and 4: five iterations."
+        },
+        {
+          "q": "What is printed?\nint x = 1; switch (x) { case 1: cout << \"A\"; case 2: cout << \"B\"; break; default: cout << \"C\"; }",
+          "opts": [
+            "A",
+            "B",
+            "AB",
+            "ABC"
+          ],
+          "a": 2,
+          "exp": "Case 1 has no break, so execution falls through to case 2 and stops at its break."
+        },
+        {
+          "q": "What does square(3) return?\nint square(int n) { return n * n; }",
+          "opts": [
+            "3",
+            "6",
+            "9",
+            "Nothing"
+          ],
+          "a": 2,
+          "exp": "The parameter n receives 3; n * n is 9."
+        },
+        {
+          "q": "What are x and y afterward?\nint x = 4; int y = ++x;",
+          "opts": [
+            "x=4, y=4",
+            "x=5, y=4",
+            "x=4, y=5",
+            "x=5, y=5"
+          ],
+          "a": 3,
+          "exp": "Prefix increment changes x first and yields its new value."
+        }
+      ]
+    },
+    {
+      "from": 10,
+      "to": 12,
+      "qs": [
+        {
+          "q": "What is x after the call?\nvoid f(int n) { n = 9; } // then: int x = 2; f(x);",
+          "opts": [
+            "9",
+            "2",
+            "0",
+            "Undefined because functions cannot take int"
+          ],
+          "a": 1,
+          "exp": "The function changes its copy of x."
+        },
+        {
+          "q": "Which parameter can directly alias a caller’s integer in C++?",
+          "opts": [
+            "int n",
+            "const int n",
+            "int &n",
+            "double n"
+          ],
+          "a": 2,
+          "exp": "A reference parameter refers to the original object."
+        },
+        {
+          "q": "What is the final valid index of int a[5]?",
+          "opts": [
+            "5",
+            "6",
+            "4",
+            "1"
+          ],
+          "a": 2,
+          "exp": "The five indices are 0, 1, 2, 3, and 4."
+        },
+        {
+          "q": "What is a[3]?\nint a[5] = {2, 4};",
+          "opts": [
+            "Unspecified",
+            "4",
+            "2",
+            "0"
+          ],
+          "a": 3,
+          "exp": "The remaining elements of a partially initialized array are zero-initialized."
+        },
+        {
+          "q": "How many elements are allocated by char s[] = \"Ali\"?",
+          "opts": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "a": 2,
+          "exp": "Three letters plus the null terminator require four elements."
+        },
+        {
+          "q": "What must be true before applying ordinary binary search?",
+          "opts": [
+            "The array must be sorted",
+            "All elements must be equal",
+            "The array must contain characters",
+            "The size must be even"
+          ],
+          "a": 0,
+          "exp": "Halving the search interval relies on sorted order."
+        },
+        {
+          "q": "What is x afterward?\nvoid change(int &n) { n = 9; } // then: int x = 2; change(x);",
+          "opts": [
+            "2",
+            "9",
+            "0",
+            "A copy of an address"
+          ],
+          "a": 1,
+          "exp": "The reference parameter aliases x, so assignment changes the caller’s object."
+        },
+        {
+          "q": "In an unsuccessful linear search of 8 elements, how many elements may be checked?",
+          "opts": [
+            "1",
+            "3",
+            "4",
+            "8"
+          ],
+          "a": 3,
+          "exp": "Linear search may inspect every element before reporting that the value is absent."
+        },
+        {
+          "q": "How many integers does int a[2][3] contain?",
+          "opts": [
+            "2",
+            "3",
+            "5",
+            "6"
+          ],
+          "a": 3,
+          "exp": "Multiply two rows by three columns to obtain six elements."
+        },
+        {
+          "q": "Which operation is central to bubble sort?",
+          "opts": [
+            "Swapping adjacent out-of-order elements",
+            "Halving an unsorted search interval",
+            "Removing all duplicate values",
+            "Reversing only the first row"
+          ],
+          "a": 0,
+          "exp": "Repeated adjacent comparisons and swaps move values toward their sorted positions."
+        }
+      ]
+    },
+    {
+      "from": 13,
+      "to": 15,
+      "qs": [
+        {
+          "q": "Which location receives a[i][j] in a transpose?",
+          "opts": [
+            "b[i][j]",
+            "b[j][i]",
+            "b[i+1][j]",
+            "b[i][j+1]"
+          ],
+          "a": 1,
+          "exp": "Transposition exchanges row and column indices."
+        },
+        {
+          "q": "Why swap only one triangle in an in-place square transpose?",
+          "opts": [
+            "To remove the diagonal",
+            "To sort each row",
+            "To avoid swapping each pair twice",
+            "To reverse the columns only"
+          ],
+          "a": 2,
+          "exp": "A second swap of the same pair would undo the first."
+        },
+        {
+          "q": "What is x afterward?\nint x = 10; int *p = &x; *p = 20;",
+          "opts": [
+            "10",
+            "20",
+            "An address",
+            "0"
+          ],
+          "a": 1,
+          "exp": "Dereferencing p accesses x itself."
+        },
+        {
+          "q": "In int *p, q; what are the declared types?",
+          "opts": [
+            "Both are pointers",
+            "Both are integers",
+            "p is a pointer; q is an integer",
+            "p is an integer; q is a pointer"
+          ],
+          "a": 2,
+          "exp": "The * belongs to the declarator p, not automatically to q."
+        },
+        {
+          "q": "Which is equivalent to p[2] for a valid array pointer?",
+          "opts": [
+            "*p + 2",
+            "*(p + 2)",
+            "&p + 2",
+            "p * 2"
+          ],
+          "a": 1,
+          "exp": "Indexing offsets the pointer and then dereferences it."
+        },
+        {
+          "q": "How far does p + 1 advance for int *p within an array?",
+          "opts": [
+            "One bit",
+            "Always one byte",
+            "sizeof(int) bytes",
+            "The entire array"
+          ],
+          "a": 2,
+          "exp": "Pointer arithmetic is scaled by the pointed-to type."
+        },
+        {
+          "q": "Which row indices display a three-row matrix in reverse row order?",
+          "opts": [
+            "0, 1, 2",
+            "2, 1, 0",
+            "3, 2, 1",
+            "1, 2, 3"
+          ],
+          "a": 1,
+          "exp": "Start at rows - 1, which is 2, and decrement through 0."
+        },
+        {
+          "q": "Which expression obtains the address of an integer x?",
+          "opts": [
+            "*x",
+            "&x",
+            "x + 1",
+            "sizeof(x)"
+          ],
+          "a": 1,
+          "exp": "Unary & is the address-of operator; dereference * accesses the object at an address."
+        },
+        {
+          "q": "If p = &a[1] and q = &a[4] in the same int array, what is q - p?",
+          "opts": [
+            "3",
+            "3 * sizeof(int)",
+            "5",
+            "An invalid sum of pointers"
+          ],
+          "a": 0,
+          "exp": "Subtracting pointers into the same array gives their distance in elements."
+        },
+        {
+          "q": "Which pointer can be formed but must not be dereferenced for int a[3]?",
+          "opts": [
+            "&a[0]",
+            "a + 1",
+            "a + 2",
+            "a + 3"
+          ],
+          "a": 3,
+          "exp": "a + 3 is one past the end. It is useful as a stopping position but does not designate an element."
+        }
+      ]
+    },
+    {
+      "from": 16,
+      "to": 18,
+      "qs": [
+        {
+          "q": "For int a[2][3], a + 1 advances by what?",
+          "opts": [
+            "One integer",
+            "One row of three integers",
+            "Two rows",
+            "One byte"
+          ],
+          "a": 1,
+          "exp": "a converts to a pointer to a row of three integers."
+        },
+        {
+          "q": "For a normal invocation: app 12 display, what is argc?",
+          "opts": [
+            "1",
+            "2",
+            "3",
+            "12"
+          ],
+          "a": 2,
+          "exp": "It counts the program name and the two argument strings."
+        },
+        {
+          "q": "What does strcmp(\"cat\", \"cat\") return?",
+          "opts": [
+            "0",
+            "1",
+            "-1",
+            "3"
+          ],
+          "a": 0,
+          "exp": "Equal strings compare as zero."
+        },
+        {
+          "q": "What does strlen(\"VU\") return?",
+          "opts": [
+            "1",
+            "2",
+            "3",
+            "Depends on pointer size"
+          ],
+          "a": 1,
+          "exp": "strlen excludes the terminating null character."
+        },
+        {
+          "q": "Which loop processes integers only after a successful read?",
+          "opts": [
+            "while (!in.eof()) { in >> x; process(x); }",
+            "while (in >> x) { process(x); }",
+            "while (true) { process(x); }",
+            "if (in.eof()) { process(x); }"
+          ],
+          "a": 1,
+          "exp": "The extraction succeeds before the body processes x."
+        },
+        {
+          "q": "Which mode places every write at the end of a file?",
+          "opts": [
+            "std::ios::trunc",
+            "std::ios::in",
+            "std::ios::app",
+            "std::ios::ate"
+          ],
+          "a": 2,
+          "exp": "app forces appending for each write; ate only initially seeks to the end."
+        },
+        {
+          "q": "What is x afterward?\nint x = 4; int *p = &x; int **pp = &p; **pp = 7;",
+          "opts": [
+            "4",
+            "7",
+            "An address",
+            "0"
+          ],
+          "a": 1,
+          "exp": "The first dereference accesses p; the second accesses x."
+        },
+        {
+          "q": "How much capacity is needed to store the C-style string \"Hello\" including its terminator?",
+          "opts": [
+            "4 characters",
+            "5 characters",
+            "6 characters",
+            "Only one pointer byte"
+          ],
+          "a": 2,
+          "exp": "Five letters plus the null terminator require six char elements."
+        },
+        {
+          "q": "What does a negative strcmp(first, second) result mean?",
+          "opts": [
+            "The strings are equal",
+            "first sorts before second",
+            "first is necessarily shorter",
+            "second is empty"
+          ],
+          "a": 1,
+          "exp": "The sign indicates lexicographic ordering, not simply string length."
+        },
+        {
+          "q": "What normally happens when an existing file is opened with a default std::ofstream?",
+          "opts": [
+            "Every write is appended",
+            "It is opened for reading only",
+            "Its existing contents are truncated",
+            "Opening must fail"
+          ],
+          "a": 2,
+          "exp": "Default output opening normally truncates existing contents; use app when existing contents must be preserved."
+        }
+      ]
+    }
+  ],
+  "examNotes": [
+    "Syllabus: lectures 01–18 only. Total paper: 38 marks in 60 minutes, according to the supplied CS201 Team notice.",
+    "Section A: 27 MCQs offered; the best 22 MCQs count toward 22 marks.",
+    "Section B: three 3-mark and three 5-mark questions offered. Attempt at most two of each type: (2 × 3) + (2 × 5) = 16 marks.",
+    "Course assessment: semester work 40% (activities 10–20%, midterm 20–30%); end-semester exam 60%. The notice gives ranges, not a fixed midterm weight.",
+    "These 60 MCQs and six subjective questions are original practice based on the supplied handout, not official past papers or a timed mock. Quiz percentages measure practice accuracy, not the best-22 exam grading rule.",
+    "Suggested 60-minute plan: 25 minutes for MCQs, 30 minutes for four subjective answers, and 5 minutes to review. This is study advice, not an official section time limit.",
+    "The handout uses legacy C++ syntax. Examples here use current standard headers and correct unsafe shortcuts such as checking eof() before a read. Practise output tracing, loop bounds, arrays, pointer dereferencing, strings, and file reads.",
+    "Learn before testing: each three-lecture part teaches the concepts and includes worked examples for its 10-question quiz. Read the explanations, dry-run the examples yourself, then take the quiz and review the explanation for every missed answer."
+  ],
+  "subjective": [
+    {
+      "marks": 3,
+      "question": "Explain call by value and call by reference. State the value of x after f(x) when x is initially 4, for each version: void f(int n) { n = 9; } and void f(int &n) { n = 9; }.",
+      "answer": "1 mark: A value parameter receives a copy; changing it does not change the caller.\n1 mark: A reference parameter aliases the original object.\n1 mark: The value version leaves x = 4; the reference version makes x = 9."
+    },
+    {
+      "marks": 3,
+      "question": "Trace the code and give the final sum and i. Explain which value is skipped.\nint sum = 0; int i;\nfor (i = 1; i <= 5; ++i) {\n    if (i == 3) continue;\n    sum += i;\n}",
+      "answer": "1 mark: i = 3 is skipped because continue bypasses sum += i.\n1 mark: sum = 1 + 2 + 4 + 5 = 12.\n1 mark: i = 6 after the update following i = 5, so the next condition fails."
+    },
+    {
+      "marks": 3,
+      "question": "For int a[] = {10, 20, 30}; int *p = a;, explain a[1], *(p + 1), and p + 1.",
+      "answer": "1 mark: a[1] is the second element, 20.\n1 mark: *(p + 1) also reads the second element and equals 20.\n1 mark: p + 1 is its address, not its value; movement is sizeof(int) bytes from p."
+    },
+    {
+      "marks": 5,
+      "question": "Write a function that returns the largest value in an integer array of length n. Assume n > 0. Show a call for {4, -2, 9, 3}.",
+      "answer": "int largest(const int a[], int n) {\n    int best = a[0];\n    for (int i = 1; i < n; ++i) {\n        if (a[i] > best) best = a[i];\n    }\n    return best;\n}\n// Inside main:\nint a[] = {4, -2, 9, 3};\nint result = largest(a, 4); // 9\n\nSuggested marks: interface 1; initialize from a[0] (handles all-negative arrays) 1; correct bounds 1; comparison/update 1; return and call 1."
+    },
+    {
+      "marks": 5,
+      "question": "Write a function to transpose a 3-by-3 integer matrix in place. Explain why the inner loop starts at i + 1.",
+      "answer": "void transpose(int a[][3]) {\n    for (int i = 0; i < 3; ++i) {\n        for (int j = i + 1; j < 3; ++j) {\n            int temp = a[i][j];\n            a[i][j] = a[j][i];\n            a[j][i] = temp;\n        }\n    }\n}\n\nSuggested marks: correct array parameter 1; outer bounds 1; inner bounds 1; swap using temporary storage 1; explanation 1: starting above the diagonal swaps each off-diagonal pair once and leaves the diagonal unchanged."
+    },
+    {
+      "marks": 5,
+      "question": "Write a C++ program that reads integers from numbers.txt and displays their sum. Handle failure to open the file, and do not process a failed read.",
+      "answer": "#include <iostream>\n#include <fstream>\n\nint main() {\n    std::ifstream in(\"numbers.txt\");\n    if (!in) {\n        std::cerr << \"Cannot open file\\n\";\n        return 1;\n    }\n    int value;\n    long long sum = 0;\n    while (in >> value) {\n        sum += value;\n    }\n    std::cout << sum << \"\\n\";\n    in.close();\n    return 0;\n}\n\nSuggested marks: headers and stream opening 1; open failure handling 1; initialized accumulator 1; read-controlled loop and addition 1; output and closure 1. Assumes valid integers whose total fits the accumulator. A malformed token stops extraction; eof() alone is not a successful-read test."
+    }
+  ]
+}
