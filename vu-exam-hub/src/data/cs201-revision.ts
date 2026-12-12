@@ -1,5 +1,7 @@
-/** Five original learning questions per lecture, in lecture order (01–18). */
-export const cs201Revision: { question: string; answer: string }[][] = [
+import { cs201QuizPrep, type ExamAnswer } from "./cs201-quiz-prep";
+
+/** Original learning questions plus worked paper practice, in lecture order (01–18). */
+export const cs201Revision: ExamAnswer[][] = [
   [
     ["What is a computer program?", "A program is an ordered, precise set of instructions that solves a problem. Each step must be unambiguous because the computer follows the instructions supplied to it."],
     ["What should you identify before writing code?", "Identify the inputs, required outputs, and processing steps. For an average, the inputs are the values and their count; processing adds the values and divides by the count; the output is the average."],
@@ -126,4 +128,7 @@ export const cs201Revision: { question: string; answer: string }[][] = [
     ["How do >>, get, and getline differ?", "Formatted extraction with >> normally skips leading whitespace and reads a value or word. get reads a character, including whitespace. getline reads a line up to a delimiter, which is normally a newline."],
     ["What is the difference between default output, app, and ate modes?", "A default ofstream opening normally truncates existing contents. ios::app appends every write at the end. ios::ate initially positions at the end but permits later seeking elsewhere."],
   ],
-].map((topic) => topic.map(([question, answer]) => ({ question, answer })));
+].map((topic, index) => [
+  ...topic.map(([question, answer]) => ({ question, answer })),
+  ...cs201QuizPrep[index].questions,
+]);

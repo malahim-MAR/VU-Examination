@@ -21,7 +21,11 @@ export default async function RevisionPage({ params }: { params: Promise<{ cours
       <header className="my-8">
         <p className="text-xs font-semibold uppercase tracking-wide text-[#6E6E73] dark:text-[#A1A1A6]">CS201 · Lectures 01–18</p>
         <h1 className="mt-3 font-serif text-3xl font-semibold sm:text-4xl">Questions & answers</h1>
-        <p className="mt-3 leading-relaxed text-[#6E6E73] dark:text-[#A1A1A6]">Five questions per topic · {questionCount} questions total. Read each question and its answer together to learn and revise. These original learning exercises follow the lecture guide.</p>
+        <p className="mt-3 leading-relaxed text-[#6E6E73] dark:text-[#A1A1A6]">Seven questions per topic · {questionCount} questions total, including 36 extra worked questions. Read the short answer, then practise writing the syntax without looking. These are original practice questions, not predictions of the actual paper.</p>
+        <p className="mt-3 text-sm leading-relaxed text-[#6E6E73] dark:text-[#A1A1A6]">Code uses standard C++. For fragments, include &lt;iostream&gt; and place statements inside int main(); function definitions belong outside main. Extra required headers are noted in each answer. Full programs include their headers. Lecture 1 includes explicitly labelled pseudocode.</p>
+        <div className="mt-5 flex flex-wrap gap-2">
+          {cs201Data.quizzes.map((quiz, index) => <Link key={quiz.from} href={`/courses/cs201/midterm#r${index + 1}`} className="rounded-lg border border-[#3F6B5B]/30 px-3 py-2 text-sm text-[#3F6B5B] dark:text-[#8FBFA9]">Quiz {index + 1} summary · {quiz.from}–{quiz.to}</Link>)}
+        </div>
       </header>
 
       <nav aria-label="Jump to a revision topic" className="mb-10 rounded-2xl border border-black/10 bg-white p-5 dark:border-white/10 dark:bg-[#1C1C1E]">
@@ -45,6 +49,8 @@ export default async function RevisionPage({ params }: { params: Promise<{ cours
                 <article key={item.question} className="overflow-hidden rounded-2xl border border-black/10 bg-white dark:border-white/10 dark:bg-[#1C1C1E]">
                   <h3 className="whitespace-pre-wrap break-words px-5 py-4 text-base font-semibold leading-relaxed">Q{index + 1}. {item.question}</h3>
                   <p className="border-t border-black/5 bg-[#EEF3F0]/50 px-5 py-4 text-base leading-7 dark:border-white/5 dark:bg-[#2A3330]/40"><span className="font-semibold text-[#3F6B5B] dark:text-[#8FBFA9]">Answer: </span>{item.answer}</p>
+                  {item.code && <pre className="mx-5 mb-4 overflow-x-auto rounded-lg bg-[#F5F5F7] p-4 text-sm leading-6 dark:bg-[#141416]"><code>{item.code}</code></pre>}
+                  {item.output && <p className="whitespace-pre-wrap px-5 pb-4 text-sm leading-relaxed"><strong>Expected result: </strong>{item.output}</p>}
                 </article>
               ))}
             </div>

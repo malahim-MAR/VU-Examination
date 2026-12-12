@@ -4,6 +4,8 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { Cs201CrashBanner } from "./Cs201CrashBanner";
 import { StudyPoints, type StudyPoint } from "./StudyPoints";
+import { cs201QuizPrep } from "@/data/cs201-quiz-prep";
+import { cs201Revision } from "@/data/cs201-revision";
 
 export interface TopicData {
   id: string;
@@ -56,7 +58,7 @@ interface StoredState {
   theme: ThemeMode | null;
 }
 
-type SeqItem = { k: "t"; id: number } | { k: "q"; id: number };
+type SeqItem = { k: "t" | "q" | "r"; id: number };
 
 const THEMES: ThemeMode[] = ["light", "sepia", "dark"];
 
@@ -95,18 +97,19 @@ export function MidtermStudyClient({
       flatTopics
         .filter((t) => t.num >= q.from && t.num <= q.to)
         .forEach((t) => items.push({ k: "t", id: t.num }));
+      if (courseId === "cs201") items.push({ k: "r", id: i });
       items.push({ k: "q", id: i });
     });
     return items;
-  }, [flatTopics, quizzes]);
+  }, [flatTopics, quizzes, courseId]);
 
   const hashOf = (it: SeqItem) =>
-    (it.k === "t" ? "t" : "q") + (it.k === "t" ? it.id : it.id + 1);
+    it.k + (it.k === "t" ? it.id : it.id + 1);
 
   const labelOf = (it: SeqItem) =>
     it.k === "t"
       ? flatTopics.find((t) => t.num === it.id)?.title ?? `Topic ${it.id}`
-      : `Quiz ${it.id + 1}`;
+      : it.k === "r" ? `Quick revision for Quiz ${it.id + 1}` : `Quiz ${it.id + 1}`;
 
   const [state, setState] = useState<StoredState>({
     done: {},
@@ -246,6 +249,9 @@ export function MidtermStudyClient({
 
   const topicMatch = view.match(/^t(\d+)$/);
   const quizMatch = view.match(/^q(\d+)$/);
+  const prepMatch = courseId === "cs201" ? view.match(/^r(\d+)$/) : null;
+  const currentPrepIndex = prepMatch ? Number(prepMatch[1]) - 1 : -1;
+  const currentPrep = quizzes[currentPrepIndex];
 
   const currentTopic = topicMatch
     ? flatTopics.find((t) => t.num === Number(topicMatch[1]))
@@ -410,6 +416,16 @@ export function MidtermStudyClient({
                 );
               })}
 
+              {courseId === "cs201" && (
+                <button
+                  type="button"
+                  onClick={() => navigate(`r${i + 1}`)}
+                  aria-current={view === `r${i + 1}` ? "page" : undefined}
+                  className={`mt-1 w-full rounded-lg px-2.5 py-2 text-left text-sm font-medium text-[var(--accent)] ${view === `r${i + 1}` ? "bg-[var(--soft)]" : "hover:bg-[var(--soft)]"}`}
+                >
+                  Quick revision · Quiz {i + 1}
+                </button>
+              )}
               <button
                 type="button"
                 onClick={() => navigate(quizKey)}
@@ -485,7 +501,7 @@ export function MidtermStudyClient({
         >
           <div className="mx-auto max-w-[680px]">
             {/* OVERVIEW */}
-            {!currentTopic && !currentQuiz && (
+            {!currentTopic && !currentQuiz && !currentPrep && (
               <div>
                 <div className="mb-2.5 text-[12.5px] tracking-[0.04em] text-[var(--muted)]">
                   {study.subject}
@@ -506,13 +522,16 @@ export function MidtermStudyClient({
                 {courseId === "cs201" && <Cs201CrashBanner />}
                 {courseId === "cs201" && (
                   <Link href="/courses/cs201/revision" className="mb-5 block rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 text-base text-[var(--accent)] hover:underline">
-                    Questions & answers → <span className="mt-1 block text-sm text-[var(--muted)]">5 per topic · 90 questions with answers shown for learning</span>
+                    Questions & answers → <span className="mt-1 block text-sm text-[var(--muted)]">{cs201Revision.reduce((sum, items) => sum + items.length, 0)} answered questions · worked syntax and outputs</span>
                   </Link>
                 )}
                 <p className="mb-1.5 font-sans text-[17px] leading-[1.7] text-[var(--muted)]">
                   {flatTopics.length} topics in {quizzes.length} parts, with a practice
                   quiz after each part. {quizzes.reduce((sum, quiz) => sum + quiz.qs.length, 0)} MCQs in total.
                 </p>
+                {courseId === "cs201" && (
+                  <p className="mt-3 text-sm leading-relaxed text-[var(--muted)]">Short on time? Open Quick revision before each quiz for a focused summary of its three topics, key syntax and common mistakes.</p>
+                )}
                 {data.examNotes && (
                   <section className="my-6 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5">
                     <h2 className="font-semibold">Paper pattern & preparation</h2>
@@ -630,9 +649,44 @@ export function MidtermStudyClient({
               </div>
             )}
 
+            {currentPrep && (
+              <section>
+                <p className="text-sm text-[var(--muted)]">Topics {currentPrep.from}–{currentPrep.to} · 5–8 minute revision</p>
+                <h1 className="mt-2 text-3xl font-bold">Before Quiz {currentPrepIndex + 1}</h1>
+                <p className="mt-4 leading-relaxed text-[var(--muted)]">Read the key facts, check the traps, then trace the syntax once before starting. These notes target the concepts in this practice quiz.</p>
+                <button type="button" onClick={() => navigate(`q${currentPrepIndex + 1}`)} className="mt-5 rounded-lg bg-[var(--accent)] px-4 py-3 font-medium text-[var(--bg)]">Start Quiz {currentPrepIndex + 1} →</button>
+                <p className="mt-5 text-sm text-[var(--muted)]">C++ fragments belong inside main unless a function definition is shown. Use &lt;iostream&gt; for std::cout. Complete programs include their headers; Lecture 1 uses pseudocode.</p>
+                <div className="mt-6 space-y-6">
+                  {flatTopics.filter((topic) => topic.num >= currentPrep.from && topic.num <= currentPrep.to).map((topic) => {
+                    const prep = cs201QuizPrep[topic.num - 1];
+                    const example = prep.questions[0];
+                    return (
+                      <article key={topic.id} className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5">
+                        <h2 className="text-xl font-semibold">{topic.title}</h2>
+                        <ul className="mt-4 list-disc space-y-2 pl-5 leading-relaxed">{prep.remember.map((point) => <li key={point}>{point}</li>)}</ul>
+                        <p className="mt-4 rounded-lg bg-[var(--soft)] p-3 leading-relaxed"><strong>Quiz trap: </strong>{prep.trap}</p>
+                        <h3 className="mt-5 font-semibold">Syntax to practise: {example.question}</h3>
+                        <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">{example.answer}</p>
+                        <pre className="mt-3 overflow-x-auto rounded-lg bg-[var(--soft)] p-4 text-sm leading-6"><code>{example.code}</code></pre>
+                        {example.output && <p className="mt-3 whitespace-pre-wrap text-sm"><strong>Check: </strong>{example.output}</p>}
+                        <div className="mt-4 flex flex-wrap gap-4 text-sm text-[var(--accent)]">
+                          <button type="button" className="underline" onClick={() => navigate(`t${topic.num}`)}>Read full topic</button>
+                          <Link className="underline" href={`/courses/cs201/revision#topic-${topic.num}`}>More answered questions →</Link>
+                        </div>
+                      </article>
+                    );
+                  })}
+                </div>
+                {renderNavFoot(seq.findIndex((it) => it.k === "r" && it.id === currentPrepIndex))}
+              </section>
+            )}
+
             {/* QUIZ VIEW */}
             {currentQuiz && (
               <div>
+                {courseId === "cs201" && (
+                  <button type="button" onClick={() => navigate(`r${currentQuizIndex + 1}`)} className="mb-5 text-sm text-[var(--accent)] underline">← Review the three-topic summary (leaving resets this attempt)</button>
+                )}
                 {quizIdx < quizOrder.length ? (
                   (() => {
                     const q = currentQuiz.qs[quizOrder[quizIdx]];

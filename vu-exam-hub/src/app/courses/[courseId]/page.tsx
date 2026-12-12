@@ -56,7 +56,7 @@ export default async function CourseDetailPage({
       {course.id === "cs201" && (
         <Link href="/courses/cs201/revision" className="mb-6 block rounded-2xl border border-[#3F6B5B]/20 bg-[#EEF3F0] p-5 text-[#3F6B5B] dark:bg-[#2A3330] dark:text-[#8FBFA9] hover:underline">
           <h2 className="font-semibold">Questions & answers →</h2>
-          <p className="mt-1 text-sm">5 questions per topic · 18 topics · 90 answers for learning and revision</p>
+          <p className="mt-1 text-sm">7 questions per topic · 18 topics · 126 answers with worked syntax and outputs</p>
         </Link>
       )}
 
