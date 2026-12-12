@@ -2,6 +2,7 @@
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
+import { Cs201CrashBanner } from "./Cs201CrashBanner";
 import { StudyPoints, type StudyPoint } from "./StudyPoints";
 
 export interface TopicData {
@@ -9,6 +10,8 @@ export interface TopicData {
   num: number;
   title: string;
   pts: StudyPoint[];
+  sourcePage?: number;
+  sourceLabel?: string;
 }
 
 export interface ChapterData {
@@ -490,6 +493,17 @@ export function MidtermStudyClient({
                 <h1 className="mb-7 font-sans text-2xl font-bold leading-tight tracking-[-0.02em] sm:text-3xl">
                   Midterm study guide
                 </h1>
+                {courseId === "eng101" && (
+                  <section className="mb-6 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5">
+                    <h2 className="text-lg font-semibold">Understand → practise → test yourself</h2>
+                    <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">20 lesson guides with worked examples, four practice quizzes and a timed exam. Your lesson progress and best practice scores are saved in this browser.</p>
+                    <div className="mt-4 flex flex-wrap gap-3 text-sm">
+                      <Link href="/courses/eng101/midterm/mock" className="rounded-lg bg-[var(--accent)] px-4 py-3 font-medium text-[var(--bg)]">Take a 60-minute mock exam →</Link>
+                      <a href="/handouts/eng101.pdf" target="_blank" rel="noreferrer" className="rounded-lg border border-[var(--border)] px-4 py-3">Open full handout ↗</a>
+                    </div>
+                  </section>
+                )}
+                {courseId === "cs201" && <Cs201CrashBanner />}
                 {courseId === "cs201" && (
                   <Link href="/courses/cs201/revision" className="mb-5 block rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 text-base text-[var(--accent)] hover:underline">
                     Questions & answers → <span className="mt-1 block text-sm text-[var(--muted)]">5 per topic · 90 questions with answers shown for learning</span>
@@ -588,6 +602,11 @@ export function MidtermStudyClient({
                   topicId={currentTopic.id}
                   points={currentTopic.pts}
                 />
+                {courseId === "eng101" && currentTopic.sourcePage && (
+                  <a href={`/handouts/eng101.pdf#page=${currentTopic.sourcePage}`} target="_blank" rel="noreferrer" className="mt-5 block text-sm text-[var(--accent)] underline">
+                    Read the original: {currentTopic.sourceLabel} ↗
+                  </a>
+                )}
 
                 <div className="mt-8 flex flex-wrap gap-2.5">
                   <button

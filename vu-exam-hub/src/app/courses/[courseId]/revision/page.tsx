@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Cs201CrashBanner } from "@/components/Cs201CrashBanner";
 import { notFound } from "next/navigation";
 import cs201Data from "@/data/cs201-midterm.json";
 import { cs201Revision } from "@/data/cs201-revision";
@@ -16,6 +17,7 @@ export default async function RevisionPage({ params }: { params: Promise<{ cours
   return (
     <main id="top" className="mx-auto max-w-4xl px-5 pt-8 pb-32 text-[#1D1D1F] dark:text-[#F5F5F7] sm:px-8">
       <Link href="/courses/cs201/midterm" className="text-sm font-medium text-[#3F6B5B] dark:text-[#8FBFA9] hover:underline">← CS201 Midterm Study Guide</Link>
+      <Cs201CrashBanner />
       <header className="my-8">
         <p className="text-xs font-semibold uppercase tracking-wide text-[#6E6E73] dark:text-[#A1A1A6]">CS201 · Lectures 01–18</p>
         <h1 className="mt-3 font-serif text-3xl font-semibold sm:text-4xl">Questions & answers</h1>

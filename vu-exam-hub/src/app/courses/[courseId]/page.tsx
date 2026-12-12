@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Cs201CrashBanner } from "@/components/Cs201CrashBanner";
 import { notFound } from "next/navigation";
 import { BSSE_COURSES, getCourseById } from "@/data/courses";
 
@@ -51,6 +52,7 @@ export default async function CourseDetailPage({
         </p>
       </header>
 
+      {course.id === "cs201" && <Cs201CrashBanner />}
       {course.id === "cs201" && (
         <Link href="/courses/cs201/revision" className="mb-6 block rounded-2xl border border-[#3F6B5B]/20 bg-[#EEF3F0] p-5 text-[#3F6B5B] dark:bg-[#2A3330] dark:text-[#8FBFA9] hover:underline">
           <h2 className="font-semibold">Questions & answers →</h2>

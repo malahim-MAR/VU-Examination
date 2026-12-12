@@ -1,0 +1,1210 @@
+{
+  "study": {
+    "subject": "ENG101 · English Comprehension",
+    "exam": "Lessons 1–20 · 50 MCQs · 60 minutes · best 40 graded",
+    "chapters": [
+      {
+        "id": "eng-part-1",
+        "title": "Reading foundations",
+        "range": "Lessons 1–5",
+        "topics": [
+          {
+            "id": "eng101-l1",
+            "num": 1,
+            "title": "Lesson 1: Reading and Dictionary",
+            "sourcePage": 5,
+            "sourceLabel": "Handout pp. 4–11 (PDF pp. 5–12)",
+            "pts": [
+              {
+                "heading": "Use the whole dictionary entry",
+                "text": "A dictionary gives spelling, pronunciation, part of speech, meaning, origin and usage. Read the pronunciation key and labels rather than looking only at the first definition."
+              },
+              {
+                "heading": "Choose meaning from context",
+                "text": "In “play a match”, play is a verb about a game; in “watch a play”, it is a noun meaning a dramatic work. Read the surrounding sentence, identify the part of speech, then choose the matching dictionary sense."
+              },
+              {
+                "heading": "Labels and related words",
+                "text": "Br/Am distinguish British and American usage; formal, informal, slang and obsolete restrict where a word fits. Synonyms have similar meanings; antonyms have opposite meanings. Revise the handout exercises on dictionary order, labels and word senses."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l2",
+            "num": 2,
+            "title": "Lesson 2: Pronunciation",
+            "sourcePage": 13,
+            "sourceLabel": "Handout pp. 12–15 (PDF pp. 13–16)",
+            "pts": [
+              {
+                "heading": "Read sounds, not just letters",
+                "text": "English spelling does not map consistently to sounds: ch sounds different in chorus and church. Dictionary phonemic symbols inside / / identify sounds. Use the handout sound chart and video lecture to practise aloud."
+              },
+              {
+                "heading": "Vowels and consonants",
+                "text": "The pronunciation model taught in this handout has 7 short vowels, 5 long vowels and 8 diphthongs: 20 vowel phonemes, alongside 24 consonant phonemes. A diphthong glides between two vowel sounds. These counts describe the course model, not every English accent."
+              },
+              {
+                "heading": "Word stress changes meaning",
+                "text": "Stress gives extra prominence to a syllable. PREsent is a noun or adjective; preSENT is a verb. Learn stress together with spelling and meaning. Do not assume identical spellings always have identical pronunciation."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l3",
+            "num": 3,
+            "title": "Lesson 3: Reading for Main Idea",
+            "sourcePage": 17,
+            "sourceLabel": "Handout pp. 16–19 (PDF pp. 17–20)",
+            "pts": [
+              {
+                "heading": "Topic versus main idea",
+                "text": "The topic is the subject, often a short phrase. The main idea is the writer’s central statement about that subject. “Libraries” is a topic; “Libraries support independent learning” is a main idea."
+              },
+              {
+                "heading": "Find supporting details",
+                "text": "Examples, reasons and facts explain the main idea. Ask what all sentences have in common. An option naming one example is usually too narrow; an option making a much larger claim is too broad."
+              },
+              {
+                "heading": "Try it",
+                "text": "“The library lends books, provides computers and offers quiet rooms. These services help students study.” Topic: library services. Main idea: the library helps students study through several services. Computers are one supporting detail."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l4",
+            "num": 4,
+            "title": "Lesson 4: Reading: Topic, Main Idea",
+            "sourcePage": 21,
+            "sourceLabel": "Handout pp. 20–24 (PDF pp. 21–25)",
+            "pts": [
+              {
+                "heading": "Read twice with a purpose",
+                "text": "Read the whole passage for its general message first. Then pause after each paragraph and identify its topic, central point and supporting details. Avoid stopping at every unfamiliar word on the first pass."
+              },
+              {
+                "heading": "Match the scope of the answer",
+                "text": "The computer passage illustrates how paragraphs develop different aspects of one subject. A main-idea answer must cover the passage, not merely repeat an interesting sentence from one paragraph."
+              },
+              {
+                "heading": "Example and common trap",
+                "text": "“A computer accepts input, processes instructions and produces output.” The overall idea is information processing. “It accepts input” is true but incomplete. A true option is not necessarily the best main-idea answer."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l5",
+            "num": 5,
+            "title": "Lesson 5: References and Connectives",
+            "sourcePage": 26,
+            "sourceLabel": "Handout pp. 25–29 (PDF pp. 26–30)",
+            "pts": [
+              {
+                "heading": "Track reference words",
+                "text": "Pronouns and substitutes such as it, they, this, one and the same avoid repetition. Find the word or idea they refer to and substitute it back into the sentence. Check both grammar and meaning."
+              },
+              {
+                "heading": "Recognize the relationship",
+                "text": "However and but mark contrast; therefore and consequently mark result; because gives a reason; similarly shows comparison; moreover adds information; for instance introduces an example."
+              },
+              {
+                "heading": "Former and latter",
+                "text": "In “Hardware and software work together; the former is physical”, former means the first item, hardware. Latter means the second item, software. A nearby noun is not automatically the correct reference."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "eng-part-2",
+        "title": "Vocabulary and text skills",
+        "range": "Lessons 6–10",
+        "topics": [
+          {
+            "id": "eng101-l6",
+            "num": 6,
+            "title": "Lesson 6: Reading Skills",
+            "sourcePage": 31,
+            "sourceLabel": "Handout pp. 30–35 (PDF pp. 31–36)",
+            "pts": [
+              {
+                "heading": "Use context before checking",
+                "text": "The history-of-computers passage practises main ideas, details, vocabulary and references together. Infer an unfamiliar word from nearby explanation, then confirm it in a dictionary after reading."
+              },
+              {
+                "heading": "Follow chronological order",
+                "text": "Dates, before, later and then help arrange developments. For historical passages, build a short event sequence and answer from the passage rather than replacing its content with outside knowledge."
+              },
+              {
+                "heading": "Separate evidence from assumption",
+                "text": "For a stated/not-stated question, locate evidence. A plausible claim can still be not stated. For true/false questions, look for agreement or contradiction in the actual wording."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l7",
+            "num": 7,
+            "title": "Lesson 7: Reading and Vocabulary: Word Formation",
+            "sourcePage": 37,
+            "sourceLabel": "Handout pp. 36–42 (PDF pp. 37–43)",
+            "pts": [
+              {
+                "heading": "Break words into parts",
+                "text": "A stem carries the basic meaning. A prefix comes before it; a suffix comes after it. Prefixes and suffixes are both affixes. In reusable, re- comes before use and -able comes after it."
+              },
+              {
+                "heading": "Meaning and grammatical role",
+                "text": "A prefix often changes meaning: re- can mean again. A suffix often changes word class: -able forms adjectives, while -tion commonly forms nouns. Confirm the full word in context because these are patterns, not absolute rules."
+              },
+              {
+                "heading": "Build word families",
+                "text": "Practise calculate/calculation/calculable, depend/dependence/dependable and technology/technological. In “a reliable machine”, the slot before machine needs an adjective; in “works reliably”, the adverb describes works."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l8",
+            "num": 8,
+            "title": "Lesson 8: Word Formation: Prefixes",
+            "sourcePage": 44,
+            "sourceLabel": "Handout pp. 43–50 (PDF pp. 44–51)",
+            "pts": [
+              {
+                "heading": "Decode familiar prefixes",
+                "text": "un-, non-, dis-, in-, im- and il- can express negation. re- often means again, pre- before and post- after. Identify the stem before guessing the meaning of an unfamiliar word."
+              },
+              {
+                "heading": "Check the whole meaning",
+                "text": "Unhappy means not happy; rewrite means write again. Do not assume every opening letter sequence is a prefix. Context is still the final check."
+              },
+              {
+                "heading": "Learn vocabulary in pairs",
+                "text": "Synonyms have similar meanings and antonyms have opposite meanings in the relevant context. The lesson’s vocabulary includes lucid (clear), irate (angry), intrepid (fearless) and impoverished (poor). Put each word into your own sentence."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l9",
+            "num": 9,
+            "title": "Lesson 9: Description and Locating Information",
+            "sourcePage": 52,
+            "sourceLabel": "Handout pp. 51–58 (PDF pp. 52–59)",
+            "pts": [
+              {
+                "heading": "Scan, locate, verify",
+                "text": "Read the question, identify distinctive words or their synonyms, locate the relevant paragraph, then read around the match. Finding one shared word is not enough to prove an answer."
+              },
+              {
+                "heading": "Understand descriptive passages",
+                "text": "Descriptions explain what something is, its parts and its functions. The handout uses input, processing and output to describe computers; identify the role each part plays in the passage."
+              },
+              {
+                "heading": "Make a paragraph map",
+                "text": "Write a two- or three-word label for each paragraph, such as common characteristics or storage devices. Use this map to find information quickly. Recheck pronouns and qualifiers in the target sentence."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l10",
+            "num": 10,
+            "title": "Lesson 10: Reading: Word Forms",
+            "sourcePage": 60,
+            "sourceLabel": "Handout pp. 59–65 (PDF pp. 60–66)",
+            "pts": [
+              {
+                "heading": "Use grammar to choose a word",
+                "text": "A word family can contain nouns, verbs, adjectives and adverbs. Identify the missing word’s job before choosing: “the operation” needs a noun, “they operate” a verb and “operational equipment” an adjective."
+              },
+              {
+                "heading": "Read comparisons accurately",
+                "text": "The mainframe passage compares types and functions. Contrast signals such as whereas organize differences. Avoid treating one comparison as the entire main idea."
+              },
+              {
+                "heading": "Try a word family",
+                "text": "“The system processes data.” Process is a verb. “Data processing is useful.” Processing names an activity. “The processor is fast.” Processor names a device. Suffixes help, but the sentence determines the role."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "eng-part-3",
+        "title": "Interpretation and evidence",
+        "range": "Lessons 11–15",
+        "topics": [
+          {
+            "id": "eng101-l11",
+            "num": 11,
+            "title": "Lesson 11: Understanding Reading",
+            "sourcePage": 67,
+            "sourceLabel": "Handout pp. 66–72 (PDF pp. 67–73)",
+            "pts": [
+              {
+                "heading": "Ask why, what and how",
+                "text": "Why identifies the writer’s purpose. What identifies the message and major points. How identifies the organization and techniques used to communicate them."
+              },
+              {
+                "heading": "Purpose and tone differ",
+                "text": "Common purposes are to inform, persuade and entertain. Tone is the writer’s attitude, such as serious, amused or critical. A persuasive passage can use facts; facts alone do not make its main purpose informative."
+              },
+              {
+                "heading": "Read in meaningful groups",
+                "text": "The handout encourages silent, purposeful reading rather than forming every word with the lips. Adjust speed to difficulty and pause to check comprehension; speed without understanding is not the goal."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l12",
+            "num": 12,
+            "title": "Lesson 12: Making Inferences",
+            "sourcePage": 74,
+            "sourceLabel": "Handout pp. 73–79 (PDF pp. 74–80)",
+            "pts": [
+              {
+                "heading": "Read between the lines",
+                "text": "The writer implies; the reader infers. An inference is a reasoned conclusion drawn from clues, even when it is not directly stated. It must fit the evidence."
+              },
+              {
+                "heading": "Prefer the smallest supported conclusion",
+                "text": "“Sara took an umbrella after hearing thunder” suggests she expected rain. It does not prove a storm lasted all day. Avoid adding details that the text cannot support."
+              },
+              {
+                "heading": "Inference is not certainty",
+                "text": "More evidence strengthens an inference, but another explanation may still exist. Eliminate options that contradict the passage or require several unsupported assumptions."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l13",
+            "num": 13,
+            "title": "Lesson 13: Assessing the Text",
+            "sourcePage": 81,
+            "sourceLabel": "Handout pp. 80–85 (PDF pp. 81–86)",
+            "pts": [
+              {
+                "heading": "Fact versus opinion",
+                "text": "A factual claim can be checked using objective evidence. An opinion expresses a judgment, belief or preference. “The hall has 200 seats” is testable; “It is the loveliest hall” depends on judgment."
+              },
+              {
+                "heading": "Look for value judgments",
+                "text": "Words such as best, beautiful and should may signal opinion. Do not classify solely by one word: ask whether the actual claim can be objectively verified. A confident tone does not turn opinion into fact."
+              },
+              {
+                "heading": "Recognize time sequences",
+                "text": "Before, during, after, subsequently and finally explain order. Identify what comes first and what follows. Sequence alone does not prove that one event caused another."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l14",
+            "num": 14,
+            "title": "Lesson 14: Assessing Texts: Character and Examples",
+            "sourcePage": 87,
+            "sourceLabel": "Handout pp. 86–90 (PDF pp. 87–91)",
+            "pts": [
+              {
+                "heading": "How writers reveal character",
+                "text": "Writers use actions, dialogue, direct description, comparisons and memorable details. “She returned the lost wallet without taking a reward” suggests honesty through action rather than a direct label."
+              },
+              {
+                "heading": "Link interpretation to words",
+                "text": "When asked about a character, identify the action or description supporting your choice. One trait does not justify a whole invented biography."
+              },
+              {
+                "heading": "Spot exemplification",
+                "text": "For example, for instance, such as and namely introduce illustrations or specifics. An example supports a broader statement; sometimes examples appear without an explicit marker."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l15",
+            "num": 15,
+            "title": "Lesson 15: Interpreting Visual Data",
+            "sourcePage": 92,
+            "sourceLabel": "Handout pp. 91–101 (PDF pp. 92–102)",
+            "pts": [
+              {
+                "heading": "Read the labels first",
+                "text": "Check a table or chart’s title, units, row and column headings, axis scales, legend and footnotes. A bar’s height is meaningful only in relation to the scale. Make comparisons using the same units."
+              },
+              {
+                "heading": "Extract and compare",
+                "text": "Suppose a table shows books borrowed: Monday 20, Tuesday 35, Wednesday 25. Tuesday is highest, the total is 80 and Tuesday exceeds Monday by 15. A rise from 20 to 35 is 75%, not 15%."
+              },
+              {
+                "heading": "Comparison language",
+                "text": "As…as expresses equality; more/less…than expresses inequality; highest or most expresses a superlative within a group. Revise the handout’s original tables and charts as well as these examples."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "eng-part-4",
+        "title": "Critical reading and application",
+        "range": "Lessons 16–20",
+        "topics": [
+          {
+            "id": "eng101-l16",
+            "num": 16,
+            "title": "Lesson 16: Evaluating Texts: Tone and Arguments",
+            "sourcePage": 103,
+            "sourceLabel": "Handout pp. 102–108 (PDF pp. 103–109)",
+            "pts": [
+              {
+                "heading": "Identify tone from evidence",
+                "text": "Sentimental language expresses affection connected to memory; optimistic language expects a positive outcome; bitter language expresses resentment. Irony may contrast literal wording with intended meaning or expectation with outcome."
+              },
+              {
+                "heading": "Separate point and support",
+                "text": "An argument makes a claim and supports it with reasons or evidence. Ask whether the support is relevant and sufficient. An emphatic statement is not itself proof."
+              },
+              {
+                "heading": "Watch for faulty reasoning",
+                "text": "A hasty generalization uses too little evidence. False cause assumes causation without adequate grounds. A false comparison treats importantly different cases as equivalent. An either-or fallacy presents only two choices when more exist."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l17",
+            "num": 17,
+            "title": "Lesson 17: Cloze for Comprehension",
+            "sourcePage": 110,
+            "sourceLabel": "Handout pp. 109–114 (PDF pp. 110–115)",
+            "pts": [
+              {
+                "heading": "What a cloze task tests",
+                "text": "A cloze passage removes words and asks you to restore meaning. Both grammatical words and vocabulary may be missing. The handout’s exercises usually require one word per blank."
+              },
+              {
+                "heading": "Use the whole passage",
+                "text": "Read once for the overall meaning. Then inspect grammar, nearby collocations, references and logical connections. Read beyond the immediate sentence before choosing an answer."
+              },
+              {
+                "heading": "Check your completed text",
+                "text": "“Although the task was difficult, she completed it.” Although introduces contrast. “She succeeded because she practised.” Because introduces a reason. A word must fit both grammar and meaning; a grammatical word can still be wrong in context."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l18",
+            "num": 18,
+            "title": "Lesson 18: Skimming and Scanning",
+            "sourcePage": 116,
+            "sourceLabel": "Handout pp. 115–121 (PDF pp. 116–122)",
+            "pts": [
+              {
+                "heading": "Choose the right reading speed",
+                "text": "Skimming gets the overall meaning quickly by using headings and key sentences. Scanning searches for a specific item such as a number, name or definition. Read closely after finding the relevant section."
+              },
+              {
+                "heading": "Apply the techniques",
+                "text": "For the primary/secondary memory passage, skim for the two broad categories; scan for a particular storage example. Treat technical details as reading evidence from the historical passage."
+              },
+              {
+                "heading": "Watch stated versus unstated claims",
+                "text": "Do not turn “costlier” into “more important”. The handout contrasts sequential and random access: identify the exact comparison rather than bringing assumptions to the question."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l19",
+            "num": 19,
+            "title": "Lesson 19: Scanning and Language Functions",
+            "sourcePage": 123,
+            "sourceLabel": "Handout pp. 122–128 (PDF pp. 123–129)",
+            "pts": [
+              {
+                "heading": "Recognize what language does",
+                "text": "A sentence may define, describe, exemplify, compare or classify. “Memory is storage for information” defines; “Memory includes several types” classifies. Meaning and structure reveal the function."
+              },
+              {
+                "heading": "Use scanning with references",
+                "text": "The handout’s memory passage compares core, semiconductor and bubble memory. Locate each category, then connect pronouns and result markers to the correct idea."
+              },
+              {
+                "heading": "Match function to markers",
+                "text": "Is called often introduces a definition; consists of describes composition; such as gives examples; as a result signals a consequence. Read the complete sentence because a phrase’s role depends on context."
+              }
+            ]
+          },
+          {
+            "id": "eng101-l20",
+            "num": 20,
+            "title": "Lesson 20: Classifying; Cause and Effect",
+            "sourcePage": 130,
+            "sourceLabel": "Handout pp. 129–136 (PDF pp. 130–137)",
+            "pts": [
+              {
+                "heading": "Classification groups by a basis",
+                "text": "Classifying places items into categories using shared characteristics. Phrases include can be divided into, types of and falls into. Keep categories based on the same criterion."
+              },
+              {
+                "heading": "Separate cause from effect",
+                "text": "The cause answers why; the effect answers what happened. “Because the cable failed, the connection stopped”: cable failure is the cause and the lost connection the effect. Result in points toward an effect; result from points toward a cause."
+              },
+              {
+                "heading": "Follow a procedure",
+                "text": "The problem-solving passage starts with defining the problem, then constructing an algorithm, translating it into a program, entering and testing it, and finally running it with data. Focus on sequence, references and reasoning; its equipment examples reflect the historical handout."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quizzes": [
+    {
+      "from": 1,
+      "to": 5,
+      "qs": [
+        {
+          "q": "Which dictionary meaning should you choose for a word in a passage?",
+          "opts": [
+            "The first meaning every time",
+            "The meaning that fits its context",
+            "The longest definition",
+            "The oldest meaning"
+          ],
+          "a": 1,
+          "exp": "The surrounding sentence and grammatical role determine the appropriate sense. Review Lesson 1, handout pp. 4–11.",
+          "lesson": 1
+        },
+        {
+          "q": "In “We watched a play”, what is the part of speech of “play”?",
+          "opts": [
+            "Verb",
+            "Adverb",
+            "Noun",
+            "Preposition"
+          ],
+          "a": 2,
+          "exp": "It names a dramatic work and follows the article “a”. Review Lesson 1, handout pp. 4–11.",
+          "lesson": 1
+        },
+        {
+          "q": "A dictionary labels a word “obsolete”. What does this indicate?",
+          "opts": [
+            "It is always American",
+            "It is a plural",
+            "It is informal but common",
+            "It is no longer in current use"
+          ],
+          "a": 3,
+          "exp": "Usage labels tell you when and where a word is appropriate. Review Lesson 1, handout pp. 4–11.",
+          "lesson": 1
+        },
+        {
+          "q": "A diphthong involves:",
+          "opts": [
+            "A glide between two vowel sounds",
+            "Two silent consonants",
+            "A written abbreviation",
+            "An unstressed sentence"
+          ],
+          "a": 0,
+          "exp": "A diphthong changes vowel quality within a syllable. Review Lesson 2, handout pp. 12–15.",
+          "lesson": 2
+        },
+        {
+          "q": "How many vowel phonemes are taught in the handout’s model?",
+          "opts": [
+            "24",
+            "12",
+            "20",
+            "26"
+          ],
+          "a": 2,
+          "exp": "7 short + 5 long + 8 diphthongs = 20 vowel phonemes. Review Lesson 2, handout pp. 12–15.",
+          "lesson": 2
+        },
+        {
+          "q": "Which word normally has stress on the second syllable?",
+          "opts": [
+            "PREsent, meaning a gift",
+            "preSENT, meaning to introduce",
+            "TAble",
+            "MOther"
+          ],
+          "a": 1,
+          "exp": "The verb present is stressed on its second syllable. Review Lesson 2, handout pp. 12–15.",
+          "lesson": 2
+        },
+        {
+          "q": "A paragraph describes buses, trains and taxis in a city. Its topic is most likely:",
+          "opts": [
+            "Train ticket prices only",
+            "All world travel",
+            "City transport",
+            "The history of aviation"
+          ],
+          "a": 2,
+          "exp": "City transport includes all three examples without extending beyond the paragraph. Review Lesson 3, handout pp. 16–19.",
+          "lesson": 3
+        },
+        {
+          "q": "Which is a main idea rather than just a topic?",
+          "opts": [
+            "Libraries",
+            "Library buildings",
+            "Books",
+            "Libraries provide several useful study services"
+          ],
+          "a": 3,
+          "exp": "A main idea makes a complete claim about the topic. Review Lesson 3, handout pp. 16–19.",
+          "lesson": 3
+        },
+        {
+          "q": "What is the role of supporting details?",
+          "opts": [
+            "To explain or demonstrate the main idea",
+            "To replace the topic with an unrelated subject",
+            "To supply only the title",
+            "To contradict every claim"
+          ],
+          "a": 0,
+          "exp": "Reasons, facts and examples develop the central idea. Review Lesson 3, handout pp. 16–19.",
+          "lesson": 3
+        },
+        {
+          "q": "On a first reading of a passage, a useful goal is to:",
+          "opts": [
+            "Memorize each punctuation mark",
+            "Understand its general message",
+            "Translate every word before continuing",
+            "Choose an answer without reading"
+          ],
+          "a": 1,
+          "exp": "An overview helps you interpret details on the second reading. Review Lesson 4, handout pp. 20–24.",
+          "lesson": 4
+        },
+        {
+          "q": "A passage covers input, processing and output. Which is the best overall idea?",
+          "opts": [
+            "Computers only store letters",
+            "Input devices are expensive",
+            "Computers process information in stages",
+            "Output is never needed"
+          ],
+          "a": 2,
+          "exp": "This includes all three stages mentioned. Review Lesson 4, handout pp. 20–24.",
+          "lesson": 4
+        },
+        {
+          "q": "An answer mentions only one example in a passage. As its main idea, it is likely:",
+          "opts": [
+            "Too narrow",
+            "Always correct",
+            "A definition of tone",
+            "Too broad to contain anything specific"
+          ],
+          "a": 0,
+          "exp": "A single example does not capture the passage’s overall point. Review Lesson 4, handout pp. 20–24.",
+          "lesson": 4
+        },
+        {
+          "q": "“Ayesha bought a dictionary. It has a pronunciation guide.” What does “it” refer to?",
+          "opts": [
+            "Ayesha",
+            "Pronunciation",
+            "A guide",
+            "The dictionary"
+          ],
+          "a": 3,
+          "exp": "The singular pronoun replaces the dictionary. Review Lesson 5, handout pp. 25–29.",
+          "lesson": 5
+        },
+        {
+          "q": "Which connective signals contrast?",
+          "opts": [
+            "Moreover",
+            "However",
+            "Therefore",
+            "For example"
+          ],
+          "a": 1,
+          "exp": "However introduces a contrast with the preceding idea. Review Lesson 5, handout pp. 25–29.",
+          "lesson": 5
+        },
+        {
+          "q": "“Books and journals are useful; the latter appear periodically.” The latter means:",
+          "opts": [
+            "Books",
+            "Both equally",
+            "Journals",
+            "Readers"
+          ],
+          "a": 2,
+          "exp": "Latter refers to the second of two mentioned items. Review Lesson 5, handout pp. 25–29.",
+          "lesson": 5
+        }
+      ]
+    },
+    {
+      "from": 6,
+      "to": 10,
+      "qs": [
+        {
+          "q": "“The device was portable: it could easily be carried.” Portable means:",
+          "opts": [
+            "Easily carried",
+            "Very expensive",
+            "Fixed permanently",
+            "Unable to operate"
+          ],
+          "a": 0,
+          "exp": "The words after the colon explain portable. Review Lesson 6, handout pp. 30–35.",
+          "lesson": 6
+        },
+        {
+          "q": "What most directly helps you reconstruct a historical sequence?",
+          "opts": [
+            "Font size",
+            "Number of adjectives",
+            "Dates and time markers",
+            "Length of the title"
+          ],
+          "a": 2,
+          "exp": "Dates and markers such as later establish chronology. Review Lesson 6, handout pp. 30–35.",
+          "lesson": 6
+        },
+        {
+          "q": "A claim sounds likely but has no evidence in the passage. In a stated/not-stated task choose:",
+          "opts": [
+            "Stated",
+            "Not stated",
+            "Always false",
+            "Main idea"
+          ],
+          "a": 1,
+          "exp": "Likelihood is not textual evidence; not stated does not necessarily mean false. Review Lesson 6, handout pp. 30–35.",
+          "lesson": 6
+        },
+        {
+          "q": "A suffix is attached:",
+          "opts": [
+            "Before a sentence",
+            "At the end of a stem",
+            "Only between two paragraphs",
+            "Before a stem"
+          ],
+          "a": 1,
+          "exp": "A suffix follows the stem; a prefix precedes it. Review Lesson 7, handout pp. 36–42.",
+          "lesson": 7
+        },
+        {
+          "q": "Which word is an adjective?",
+          "opts": [
+            "Calculation",
+            "Calculate",
+            "Calculating, used as a verb",
+            "Calculable"
+          ],
+          "a": 3,
+          "exp": "-able makes calculable an adjective meaning capable of being calculated. Review Lesson 7, handout pp. 36–42.",
+          "lesson": 7
+        },
+        {
+          "q": "Choose the correct form: “The machine operates ___.”",
+          "opts": [
+            "Reliable",
+            "Reliability",
+            "Reliably",
+            "Reliance"
+          ],
+          "a": 2,
+          "exp": "The verb operates is modified by the adverb reliably. Review Lesson 7, handout pp. 36–42.",
+          "lesson": 7
+        },
+        {
+          "q": "The prefix in “rewrite” most directly means:",
+          "opts": [
+            "Before",
+            "Against",
+            "Without",
+            "Again"
+          ],
+          "a": 3,
+          "exp": "Re- means again in rewrite. Review Lesson 8, handout pp. 43–50.",
+          "lesson": 8
+        },
+        {
+          "q": "Which word is closest in meaning to “lucid” in “a lucid explanation”?",
+          "opts": [
+            "Clear",
+            "Angry",
+            "Expensive",
+            "Incomplete"
+          ],
+          "a": 0,
+          "exp": "Lucid describes something clearly expressed or easy to understand. Review Lesson 8, handout pp. 43–50.",
+          "lesson": 8
+        },
+        {
+          "q": "“Impoverished” is closest in meaning to:",
+          "opts": [
+            "Wealthy",
+            "Poor",
+            "Fearless",
+            "Cheerful"
+          ],
+          "a": 1,
+          "exp": "Impoverished means made poor or lacking resources. Review Lesson 8, handout pp. 43–50.",
+          "lesson": 8
+        },
+        {
+          "q": "To find a specific detail in a long passage, first:",
+          "opts": [
+            "Memorize the final sentence",
+            "Ignore the question",
+            "Identify keywords in the question",
+            "Choose the longest option"
+          ],
+          "a": 2,
+          "exp": "Keywords and synonyms guide scanning, followed by careful verification. Review Lesson 9, handout pp. 51–58.",
+          "lesson": 9
+        },
+        {
+          "q": "A passage defines output as the result produced after processing. Which is output?",
+          "opts": [
+            "Unentered instructions",
+            "A printed result",
+            "A raw question",
+            "A blank input form"
+          ],
+          "a": 1,
+          "exp": "The printed result is produced after processing. Review Lesson 9, handout pp. 51–58.",
+          "lesson": 9
+        },
+        {
+          "q": "After locating a matching keyword, you should:",
+          "opts": [
+            "Read the surrounding sentence to verify the meaning",
+            "Stop immediately",
+            "Assume all nearby claims are true",
+            "Ignore qualifying words"
+          ],
+          "a": 0,
+          "exp": "Context may qualify or even contradict the apparent match. Review Lesson 9, handout pp. 51–58.",
+          "lesson": 9
+        },
+        {
+          "q": "Choose the correct form: “These machines ___ large amounts of data.”",
+          "opts": [
+            "Processing",
+            "Processor",
+            "Process",
+            "Processed, as a noun"
+          ],
+          "a": 2,
+          "exp": "The plural subject machines requires the present-tense verb process here. Review Lesson 10, handout pp. 59–65.",
+          "lesson": 10
+        },
+        {
+          "q": "Choose the correct form: “The ___ of the results took an hour.”",
+          "opts": [
+            "Analyze",
+            "Analytical",
+            "Analytically",
+            "Analysis"
+          ],
+          "a": 3,
+          "exp": "After the and before of, the sentence needs the noun analysis. Review Lesson 10, handout pp. 59–65.",
+          "lesson": 10
+        },
+        {
+          "q": "“Whereas” most often introduces:",
+          "opts": [
+            "A contrast",
+            "A repeated name",
+            "A pronunciation symbol",
+            "A definition of a suffix"
+          ],
+          "a": 0,
+          "exp": "Whereas contrasts two situations or characteristics. Review Lesson 10, handout pp. 59–65.",
+          "lesson": 10
+        }
+      ]
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "qs": [
+        {
+          "q": "An advertisement asks readers to buy a service. Its main purpose is to:",
+          "opts": [
+            "Entertain only",
+            "Persuade",
+            "Record a neutral timetable",
+            "Define pronunciation"
+          ],
+          "a": 1,
+          "exp": "Its goal is to influence the reader’s choice. Review Lesson 11, handout pp. 66–72.",
+          "lesson": 11
+        },
+        {
+          "q": "The writer’s attitude toward a subject is called:",
+          "opts": [
+            "Topic",
+            "Stem",
+            "Tone",
+            "Chronology"
+          ],
+          "a": 2,
+          "exp": "Tone communicates feelings or attitude; purpose explains why the writer writes. Review Lesson 11, handout pp. 66–72.",
+          "lesson": 11
+        },
+        {
+          "q": "Which question focuses on organization and writing techniques?",
+          "opts": [
+            "Who printed the book?",
+            "How is the message presented?",
+            "How many pages exist?",
+            "Where was the book bought?"
+          ],
+          "a": 1,
+          "exp": "How examines the way the author arranges and communicates ideas. Review Lesson 11, handout pp. 66–72.",
+          "lesson": 11
+        },
+        {
+          "q": "“Ali put on a coat before stepping into the snow.” What is most reasonably inferred?",
+          "opts": [
+            "He expected cold weather",
+            "He dislikes all travel",
+            "He has never seen snow",
+            "It will snow for a week"
+          ],
+          "a": 0,
+          "exp": "The coat and snow support a modest inference about cold conditions. Review Lesson 12, handout pp. 73–79.",
+          "lesson": 12
+        },
+        {
+          "q": "Which statement correctly distinguishes imply and infer?",
+          "opts": [
+            "Both mean dictionary order",
+            "Readers imply and writers infer",
+            "They are unrelated to meaning",
+            "Writers imply and readers infer"
+          ],
+          "a": 3,
+          "exp": "The author suggests an idea; the reader draws the conclusion. Review Lesson 12, handout pp. 73–79.",
+          "lesson": 12
+        },
+        {
+          "q": "A strong inference should be:",
+          "opts": [
+            "Unrelated to context",
+            "Based on textual clues",
+            "More dramatic than all alternatives",
+            "A quotation only"
+          ],
+          "a": 1,
+          "exp": "It goes beyond explicit wording while remaining supported by it. Review Lesson 12, handout pp. 73–79.",
+          "lesson": 12
+        },
+        {
+          "q": "Which statement is an opinion?",
+          "opts": [
+            "The class begins at 9 a.m.",
+            "The book has 120 pages",
+            "This is the most enjoyable book ever",
+            "The room has two doors"
+          ],
+          "a": 2,
+          "exp": "Most enjoyable is a subjective judgment. Review Lesson 13, handout pp. 80–85.",
+          "lesson": 13
+        },
+        {
+          "q": "A factual claim is distinguished by its:",
+          "opts": [
+            "Ability to be checked against objective evidence",
+            "Emotional wording",
+            "Popularity",
+            "Length"
+          ],
+          "a": 0,
+          "exp": "A factual claim is testable, even if checking could reveal it is false. Review Lesson 13, handout pp. 80–85.",
+          "lesson": 13
+        },
+        {
+          "q": "Which word indicates a later event?",
+          "opts": [
+            "Similarly",
+            "Subsequently",
+            "Although",
+            "Namely"
+          ],
+          "a": 1,
+          "exp": "Subsequently means afterward and signals sequence. Review Lesson 13, handout pp. 80–85.",
+          "lesson": 13
+        },
+        {
+          "q": "A character quietly shares her lunch with a hungry classmate. This action most directly suggests:",
+          "opts": [
+            "Carelessness",
+            "Greed",
+            "Hostility",
+            "Generosity"
+          ],
+          "a": 3,
+          "exp": "Sharing food supports generosity; the inference comes from action. Review Lesson 14, handout pp. 86–90.",
+          "lesson": 14
+        },
+        {
+          "q": "Which expression commonly introduces an example?",
+          "opts": [
+            "For instance",
+            "Nevertheless",
+            "As a result",
+            "Beforehand"
+          ],
+          "a": 0,
+          "exp": "For instance signals an illustration of the general point. Review Lesson 14, handout pp. 86–90.",
+          "lesson": 14
+        },
+        {
+          "q": "A writer reveals personality through a character’s spoken words. This is:",
+          "opts": [
+            "A table",
+            "Dialogue",
+            "A phoneme",
+            "A suffix"
+          ],
+          "a": 1,
+          "exp": "Dialogue lets readers infer character from speech. Review Lesson 14, handout pp. 86–90.",
+          "lesson": 14
+        },
+        {
+          "q": "A chart’s values are labelled “thousands”. A value of 12 represents:",
+          "opts": [
+            "12",
+            "120",
+            "1,200",
+            "12,000"
+          ],
+          "a": 3,
+          "exp": "The scale multiplies each displayed value by 1,000. Review Lesson 15, handout pp. 91–101.",
+          "lesson": 15
+        },
+        {
+          "q": "Books borrowed: Monday 20, Tuesday 35, Wednesday 25. What is the total?",
+          "opts": [
+            "60",
+            "70",
+            "80",
+            "90"
+          ],
+          "a": 2,
+          "exp": "20 + 35 + 25 = 80. Review Lesson 15, handout pp. 91–101.",
+          "lesson": 15
+        },
+        {
+          "q": "Which phrase expresses equality?",
+          "opts": [
+            "As fast as",
+            "Faster than",
+            "The fastest",
+            "Less fast than"
+          ],
+          "a": 0,
+          "exp": "As + adjective/adverb + as expresses equivalence. Review Lesson 15, handout pp. 91–101.",
+          "lesson": 15
+        }
+      ]
+    },
+    {
+      "from": 16,
+      "to": 20,
+      "qs": [
+        {
+          "q": "“Two students arrived late, so all students are irresponsible.” This is:",
+          "opts": [
+            "A sound census",
+            "A hasty generalization",
+            "A neutral definition",
+            "An equality comparison"
+          ],
+          "a": 1,
+          "exp": "The conclusion about all students is based on insufficient evidence. Review Lesson 16, handout pp. 102–108.",
+          "lesson": 16
+        },
+        {
+          "q": "“Either buy this brand or you cannot succeed,” ignores other possibilities. This is:",
+          "opts": [
+            "A cloze procedure",
+            "A dictionary entry",
+            "A time sequence",
+            "An either-or fallacy"
+          ],
+          "a": 3,
+          "exp": "It falsely reduces a situation to only two alternatives. Review Lesson 16, handout pp. 102–108.",
+          "lesson": 16
+        },
+        {
+          "q": "“Tomorrow will be better; we can solve this problem.” The tone is:",
+          "opts": [
+            "Bitter",
+            "Sentimental",
+            "Optimistic",
+            "Hostile"
+          ],
+          "a": 2,
+          "exp": "The speaker expects a positive outcome. Review Lesson 16, handout pp. 102–108.",
+          "lesson": 16
+        },
+        {
+          "q": "“___ it was raining, they continued the match.” Choose the word expressing contrast.",
+          "opts": [
+            "Because",
+            "Therefore",
+            "Although",
+            "Moreover"
+          ],
+          "a": 2,
+          "exp": "Although marks an unexpected contrast between rain and continuing play. Review Lesson 17, handout pp. 109–114.",
+          "lesson": 17
+        },
+        {
+          "q": "“She succeeded ___ she practised regularly.” Choose the reason marker.",
+          "opts": [
+            "Because",
+            "But",
+            "Unless",
+            "Despite"
+          ],
+          "a": 0,
+          "exp": "Because introduces the reason for success and is followed by a clause. Review Lesson 17, handout pp. 109–114.",
+          "lesson": 17
+        },
+        {
+          "q": "In a cloze exercise, a suitable answer must fit:",
+          "opts": [
+            "Only the word length",
+            "Grammar and the passage’s meaning",
+            "Only the first sentence",
+            "Any dictionary definition"
+          ],
+          "a": 1,
+          "exp": "Successful completion requires both structural and contextual clues. Review Lesson 17, handout pp. 109–114.",
+          "lesson": 17
+        },
+        {
+          "q": "Reading headings and key sentences to get the gist is:",
+          "opts": [
+            "Scanning",
+            "Proofreading",
+            "Translating",
+            "Skimming"
+          ],
+          "a": 3,
+          "exp": "Skimming is for an overview. Review Lesson 18, handout pp. 115–121.",
+          "lesson": 18
+        },
+        {
+          "q": "Searching a timetable for a departure time is:",
+          "opts": [
+            "Scanning",
+            "Characterization",
+            "Persuasion",
+            "Word formation"
+          ],
+          "a": 0,
+          "exp": "Scanning locates a specific piece of information. Review Lesson 18, handout pp. 115–121.",
+          "lesson": 18
+        },
+        {
+          "q": "A passage says device A costs more than B. What is directly supported?",
+          "opts": [
+            "A is more important",
+            "A is always faster",
+            "A is more expensive",
+            "B is useless"
+          ],
+          "a": 2,
+          "exp": "Cost does not establish importance, speed or usefulness. Review Lesson 18, handout pp. 115–121.",
+          "lesson": 18
+        },
+        {
+          "q": "“A scanner is a device that reads printed information.” Its main function is:",
+          "opts": [
+            "Narrating a holiday",
+            "Defining",
+            "Expressing a preference",
+            "Giving a time sequence"
+          ],
+          "a": 1,
+          "exp": "It identifies a term, its class and its distinguishing function. Review Lesson 19, handout pp. 122–128.",
+          "lesson": 19
+        },
+        {
+          "q": "“The unit consists of three sections.” This mainly describes:",
+          "opts": [
+            "A cause",
+            "A pronunciation",
+            "Composition",
+            "An opinion"
+          ],
+          "a": 2,
+          "exp": "Consists of identifies the parts of a whole. Review Lesson 19, handout pp. 122–128.",
+          "lesson": 19
+        },
+        {
+          "q": "Which phrase signals a consequence?",
+          "opts": [
+            "Such as",
+            "In contrast",
+            "For instance",
+            "As a result"
+          ],
+          "a": 3,
+          "exp": "As a result introduces an outcome. Review Lesson 19, handout pp. 122–128.",
+          "lesson": 19
+        },
+        {
+          "q": "“Vehicles are divided into land, sea and air transport.” This is:",
+          "opts": [
+            "Classification",
+            "Irony",
+            "Vocalization",
+            "A word family"
+          ],
+          "a": 0,
+          "exp": "Items are grouped by where they operate. Review Lesson 20, handout pp. 129–136.",
+          "lesson": 20
+        },
+        {
+          "q": "“The road flooded because the drain was blocked.” What is the cause?",
+          "opts": [
+            "The road",
+            "The flooding",
+            "The blocked drain",
+            "The word because"
+          ],
+          "a": 2,
+          "exp": "The because-clause gives the cause; flooding is the effect. Review Lesson 20, handout pp. 129–136.",
+          "lesson": 20
+        },
+        {
+          "q": "In “The delay resulted from heavy traffic”, heavy traffic is:",
+          "opts": [
+            "The effect",
+            "The cause",
+            "A comparison",
+            "A superlative"
+          ],
+          "a": 1,
+          "exp": "Resulted from introduces the cause of the delay. Review Lesson 20, handout pp. 129–136.",
+          "lesson": 20
+        }
+      ]
+    }
+  ],
+  "examNotes": [
+    "Official scope from your announcement: Lessons 1–20 only. The paper is entirely objective; there are no subjective questions.",
+    "50 MCQs, one mark each; the best 40 count toward a maximum of 40 marks. Duration: 60 minutes.",
+    "Study routine: watch each video lecture, read the corresponding handout pages, explain the examples in your own words, then attempt the practice quiz.",
+    "These are original practice questions based on the supplied handout, not official exam questions or predictions. The summaries support, rather than replace, the full handout and video lectures.",
+    "After each five-lesson block, review every incorrect answer. Finish with the timed mock: approximately 72 seconds per question on average. Aim to attempt all 50.",
+    "Handout references use its printed page numbers; the PDF viewer is one page ahead because of an extra cover. Computer passages are historical reading exercises."
+  ]
+}

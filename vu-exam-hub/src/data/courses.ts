@@ -58,12 +58,15 @@ export const BSSE_COURSES: Course[] = [
       "Reading comprehension, vocabulary building, sentence structure, paragraph unity, and academic writing.",
     accentColor: "#2563EB",
     midterm: {
-      available: false,
-      subtitle: "Lessons 1–22 · Reading skills, grammar & comprehension",
+      available: true,
+      subtitle: "Lessons 1–20 · 60 min · 50 MCQs · best 40 graded",
+      topicsCount: 20,
+      quizzesCount: 4,
+      mcqsCount: 60,
     },
     final: {
       available: false,
-      subtitle: "Lessons 23–45 · Essay writing, coherence & critical reading",
+      subtitle: "Final term study material · Syllabus to be confirmed",
     },
   },
   {
