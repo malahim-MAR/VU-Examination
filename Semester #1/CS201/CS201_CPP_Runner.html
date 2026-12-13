@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CS201 Mini C++ Runner</title>
+<style>
+  :root{--bg:#1e1e1e;--panel:#252526;--text:#d4d4d4;--accent:#4ec9b0;--btn:#0e639c;--btnh:#1177bb;--border:#3c3c3c;--err:#f14c4c;}
+  @media (prefers-color-scheme: light){
+    :root:not([data-theme="dark"]){--bg:#f5f5f5;--panel:#fff;--text:#1e1e1e;--border:#ddd;}
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--text);padding:16px;}
+  h1{font-size:18px;margin:0 0 4px;}
+  .sub{font-size:12px;opacity:.7;margin-bottom:12px;}
+  .tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;}
+  .tabs button{background:var(--panel);color:var(--text);border:1px solid var(--border);padding:6px 10px;border-radius:5px;font-size:12px;cursor:pointer;}
+  .tabs button:hover{border-color:var(--accent);}
+  .tabs button.active{background:var(--accent);color:#102a25;border-color:var(--accent);font-weight:bold;}
+  textarea{width:100%;height:280px;background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:10px;font-family:'Cascadia Code','Consolas',monospace;font-size:13px;resize:vertical;}
+  .row{display:flex;gap:8px;margin:10px 0;align-items:center;}
+  .run{background:var(--btn);color:#fff;border:none;padding:9px 18px;border-radius:5px;font-size:14px;cursor:pointer;font-weight:bold;}
+  .run:hover{background:var(--btnh);}
+  .clear{background:transparent;color:var(--text);border:1px solid var(--border);padding:9px 14px;border-radius:5px;cursor:pointer;font-size:13px;}
+  .status{font-size:12px;opacity:.7;}
+  pre.out{background:#0c0c0c;color:#4ec94e;border-radius:6px;padding:12px;min-height:100px;max-height:260px;overflow:auto;font-family:'Cascadia Code','Consolas',monospace;font-size:13px;white-space:pre-wrap;word-break:break-word;}
+  pre.out.err{color:var(--err);}
+</style>
+</head>
+<body>
+<h1>⚙️ CS201 Mini C++ Runner</h1>
+<div class="sub">Supports: int vars/arrays, if/else, while/for/do-while, functions (value + reference &amp;), cout, break. Not real g++ — a teaching-subset interpreter.</div>
+
+<div class="tabs" id="tabs"></div>
+<textarea id="code" spellcheck="false"></textarea>
+<div class="row">
+  <button class="run" id="runBtn">▶ Run</button>
+  <button class="clear" id="clearBtn">Clear Output</button>
+  <span class="status" id="status"></span>
+</div>
+<pre class="out" id="output">Output will appear here…</pre>
+
+<script>
+// ---- Mini C++ subset interpreter ----
+function tokenize(src){
+  src = src.replace(/#include[^\n]*/g,'').replace(/\/\/[^\n]*/g,'');
+  const re = /\s*("(?:[^"\\]|\\.)*"|\d+\.?\d*|[A-Za-z_]\w*|<<|>>|<=|>=|==|!=|&&|\|\||\+\+|--|\+=|-=|\*=|\/=|%=|[-+*/%=<>!&(){}\[\];,.])/g;
+  let toks=[], m, last=0;
+  while((m=re.exec(src))){
+    if(m.index!==last) { /* skip whitespace already handled by leading \s* */ }
+    last = re.lastIndex;
+    const v=m[1];
+    if(v===undefined) continue;
+    if(/^".*"$/.test(v)) toks.push({t:'str',v:v.slice(1,-1)});
+    else if(/^\d/.test(v)) toks.push({t:'num',v:parseFloat(v)});
+    else if(/^[A-Za-z_]/.test(v)) toks.push({t:'id',v:v});
+    else toks.push({t:'punc',v:v});
+  }
+  return toks;
+}
+
+function Parser(toks){
+  let i=0;
+  const peek=()=>toks[i];
+  const next=()=>toks[i++];
+  const at=(v)=>toks[i] && toks[i].v===v;
+  const expect=(v)=>{ if(!at(v)) throw new Error('Expected "'+v+'" but got "'+(toks[i]?toks[i].v:'EOF')+'" near token '+i); return next(); };
+  const TYPES=new Set(['int','void','char','float','double','bool']);
+
+  function parseProgram(){
+    const funcs=[];
+    while(i<toks.length){
+      funcs.push(parseFunction());
+    }
+    return {funcs};
+  }
+
+  function parseFunction(){
+    expect_type();
+    const name = expect_id();
+    expect('(');
+    const params=[];
+    while(!at(')')){
+      let isRef=false, isArr=false;
+      expect_type();
+      if(at('&')){ next(); isRef=true; }
+      const pname = expect_id();
+      if(at('[')){ next(); if(!at(']')) next(); expect(']'); isArr=true; }
+      params.push({name:pname,isRef,isArr});
+      if(at(',')) next();
+    }
+    expect(')');
+    const body = parseBlock();
+    return {name,params,body};
+  }
+
+  function expect_type(){
+    if(toks[i] && toks[i].t==='id' && TYPES.has(toks[i].v)) { next(); return; }
+    throw new Error('Expected type near token '+i+' got '+(toks[i]&&toks[i].v));
+  }
+  function expect_id(){
+    if(toks[i] && toks[i].t==='id') return next().v;
+    throw new Error('Expected identifier near token '+i);
+  }
+
+  function parseBlock(){
+    expect('{');
+    const stmts=[];
+    while(!at('}')) stmts.push(parseStatement());
+    expect('}');
+    return {k:'Block',stmts};
+  }
+
+  function parseStatement(){
+    if(at('{')) return parseBlock();
+    if(at('if')){
+      next(); expect('(');
+      const cond=parseExpr();
+      expect(')');
+      const thenS=parseStatement();
+      let elseS=null;
+      if(at('else')){ next(); elseS=parseStatement(); }
+      return {k:'If',cond,thenS,elseS};
+    }
+    if(at('while')){
+      next(); expect('(');
+      const cond=parseExpr();
+      expect(')');
+      const body=parseStatement();
+      return {k:'While',cond,body};
+    }
+    if(at('do')){
+      next();
+      const body=parseStatement();
+      expect('while'); expect('(');
+      const cond=parseExpr();
+      expect(')'); expect(';');
+      return {k:'DoWhile',cond,body};
+    }
+    if(at('for')){
+      next(); expect('(');
+      let init=null;
+      if(!at(';')) init=parseSimpleDeclOrExpr();
+      expect(';');
+      let cond=null;
+      if(!at(';')) cond=parseExpr();
+      expect(';');
+      let update=null;
+      if(!at(')')) update=parseExpr();
+      expect(')');
+      const body=parseStatement();
+      return {k:'For',init,cond,update,body};
+    }
+    if(at('break')){ next(); expect(';'); return {k:'Break'}; }
+    if(at('continue')){ next(); expect(';'); return {k:'Continue'}; }
+    if(at('return')){
+      next();
+      let e=null;
+      if(!at(';')) e=parseExpr();
+      expect(';');
+      return {k:'Return',e};
+    }
+    if(toks[i] && toks[i].v==='cout') return parseCout();
+    if(toks[i] && toks[i].t==='id' && TYPES.has(toks[i].v)) return parseSimpleDeclOrExpr(true);
+    // expr statement
+    const e=parseExpr();
+    expect(';');
+    return {k:'ExprStmt',e};
+  }
+
+  function parseSimpleDeclOrExpr(consumeSemi){
+    if(toks[i] && toks[i].t==='id' && TYPES.has(toks[i].v)){
+      next(); // type
+      const decls=[];
+      while(true){
+        const name=expect_id();
+        let isArr=false, size=null, init=null;
+        if(at('[')){ next(); size=parseExpr(); expect(']'); isArr=true; }
+        if(at('=')){
+          next();
+          if(at('{')){
+            next();
+            const vals=[];
+            if(!at('}')){
+              vals.push(parseExpr());
+              while(at(',')){ next(); vals.push(parseExpr()); }
+            }
+            expect('}');
+            init={k:'ArrInit',vals};
+          } else {
+            init=parseExpr();
+          }
+        }
+        decls.push({name,isArr,size,init});
+        if(at(',')) next(); else break;
+      }
+      if(consumeSemi) expect(';');
+      return {k:'VarDecl',decls};
+    }
+    const e=parseExpr();
+    return {k:'ExprStmt',e};
+  }
+
+  function parseCout(){
+    next(); // cout
+    const parts=[];
+    while(at('<<')){
+      next();
+      if(toks[i] && toks[i].v==='endl'){ next(); parts.push({endl:true}); }
+      else parts.push({expr:parseExpr()});
+    }
+    expect(';');
+    return {k:'Cout',parts};
+  }
+
+  // Expression parsing (precedence climbing)
+  function parseExpr(){ return parseAssign(); }
+  function parseAssign(){
+    const left=parseLogicalOr();
+    if(at('=')||at('+=')||at('-=')||at('*=')||at('/=')||at('%=')){
+      const op=next().v;
+      const right=parseAssign();
+      return {k:'Assign',op,target:left,value:right};
+    }
+    return left;
+  }
+  function parseLogicalOr(){
+    let left=parseLogicalAnd();
+    while(at('||')){ next(); left={k:'Bin',op:'||',l:left,r:parseLogicalAnd()}; }
+    return left;
+  }
+  function parseLogicalAnd(){
+    let left=parseEquality();
+    while(at('&&')){ next(); left={k:'Bin',op:'&&',l:left,r:parseEquality()}; }
+    return left;
+  }
+  function parseEquality(){
+    let left=parseRelational();
+    while(at('==')||at('!=')){ const op=next().v; left={k:'Bin',op,l:left,r:parseRelational()}; }
+    return left;
+  }
+  function parseRelational(){
+    let left=parseAdditive();
+    while(at('<')||at('>')||at('<=')||at('>=')){ const op=next().v; left={k:'Bin',op,l:left,r:parseAdditive()}; }
+    return left;
+  }
+  function parseAdditive(){
+    let left=parseMultiplicative();
+    while(at('+')||at('-')){ const op=next().v; left={k:'Bin',op,l:left,r:parseMultiplicative()}; }
+    return left;
+  }
+  function parseMultiplicative(){
+    let left=parseUnary();
+    while(at('*')||at('/')||at('%')){ const op=next().v; left={k:'Bin',op,l:left,r:parseUnary()}; }
+    return left;
+  }
+  function parseUnary(){
+    if(at('!')||at('-')){ const op=next().v; return {k:'Unary',op,e:parseUnary(),prefix:true}; }
+    if(at('++')||at('--')){ const op=next().v; return {k:'IncDec',op,e:parseUnary(),prefix:true}; }
+    return parsePostfix();
+  }
+  function parsePostfix(){
+    let e=parsePrimary();
+    while(true){
+      if(at('[')){ next(); const idx=parseExpr(); expect(']'); e={k:'Index',arr:e,idx}; }
+      else if(at('++')||at('--')){ const op=next().v; e={k:'IncDec',op,e,prefix:false}; }
+      else if(at('(') && e.k==='Id'){
+        next();
+        const args=[];
+        if(!at(')')){ args.push(parseExpr()); while(at(',')){ next(); args.push(parseExpr()); } }
+        expect(')');
+        e={k:'Call',name:e.name,args};
+      } else break;
+    }
+    return e;
+  }
+  function parsePrimary(){
+    const tk=toks[i];
+    if(!tk) throw new Error('Unexpected end of input');
+    if(tk.t==='num'){ next(); return {k:'Num',v:tk.v}; }
+    if(tk.t==='str'){ next(); return {k:'Str',v:tk.v}; }
+    if(at('(')){ next(); const e=parseExpr(); expect(')'); return e; }
+    if(tk.t==='id'){ next(); return {k:'Id',name:tk.v}; }
+    throw new Error('Unexpected token "'+tk.v+'" near '+i);
+  }
+
+  return {parseProgram};
+}
+
+// ---- Evaluator ----
+function Frame(parent){ this.vars=new Map(); this.parent=parent; }
+Frame.prototype.lookup=function(name){
+  let f=this;
+  while(f){ if(f.vars.has(name)) return f.vars.get(name); f=f.parent; }
+  throw new Error('Undeclared variable: '+name);
+};
+Frame.prototype.declare=function(name,cell){ this.vars.set(name,cell); };
+
+function run(src, opts){
+  opts = opts||{};
+  const maxSteps = opts.maxSteps || 20000;
+  const toks = tokenize(src);
+  const prog = Parser(toks).parseProgram();
+  const funcs = {};
+  prog.funcs.forEach(f=>funcs[f.name]=f);
+  let output = '';
+  let steps = 0;
+  let truncated = false;
+
+  function evalExpr(e, frame){
+    switch(e.k){
+      case 'Num': return e.v;
+      case 'Str': return e.v;
+      case 'Id': return frame.lookup(e.name).v;
+      case 'Bin': {
+        if(e.op==='&&') return (evalExpr(e.l,frame) && evalExpr(e.r,frame)) ? 1:0;
+        if(e.op==='||') return (evalExpr(e.l,frame) || evalExpr(e.r,frame)) ? 1:0;
+        const l=evalExpr(e.l,frame), r=evalExpr(e.r,frame);
+        switch(e.op){
+          case '+': return l+r; case '-': return l-r; case '*': return l*r;
+          case '/': return (Number.isInteger(l)&&Number.isInteger(r)) ? Math.trunc(l/r) : l/r;
+          case '%': return l%r;
+          case '==': return l===r?1:0; case '!=': return l!==r?1:0;
+          case '<': return l<r?1:0; case '>': return l>r?1:0;
+          case '<=': return l<=r?1:0; case '>=': return l>=r?1:0;
+        }
+        break;
+      }
+      case 'Unary': {
+        const v=evalExpr(e.e,frame);
+        if(e.op==='-') return -v;
+        if(e.op==='!') return v?0:1;
+        break;
+      }
+      case 'IncDec': {
+        const cell = getLvalueCell(e.e, frame);
+        const old = cell.v;
+        cell.v = e.op==='++' ? old+1 : old-1;
+        return e.prefix ? cell.v : old;
+      }
+      case 'Assign': {
+        const cell = getLvalueCell(e.target, frame);
+        const rv = evalExpr(e.value, frame);
+        if(e.op==='=') cell.v = rv;
+        else if(e.op==='+=') cell.v += rv;
+        else if(e.op==='-=') cell.v -= rv;
+        else if(e.op==='*=') cell.v *= rv;
+        else if(e.op==='/=') cell.v = Math.trunc(cell.v/rv);
+        else if(e.op==='%=') cell.v %= rv;
+        return cell.v;
+      }
+      case 'Index': {
+        const arr = evalExpr(e.arr, frame);
+        const idx = evalExpr(e.idx, frame);
+        if(idx<0||idx>=arr.length) throw new Error('Array index out of bounds: '+idx);
+        return arr[idx];
+      }
+      case 'Call': return callFunction(e.name, e.args, frame);
+    }
+    throw new Error('Cannot eval node '+e.k);
+  }
+
+  function getLvalueCell(e, frame){
+    if(e.k==='Id') return frame.lookup(e.name);
+    if(e.k==='Index'){
+      const arr = evalExpr(e.arr, frame);
+      const idx = evalExpr(e.idx, frame);
+      return { get v(){ return arr[idx]; }, set v(val){ arr[idx]=val; } };
+    }
+    throw new Error('Invalid assignment target');
+  }
+
+  function callFunction(name, argNodes, callerFrame){
+    if(name==='cout' ) throw new Error('cout used as function');
+    const fn = funcs[name];
+    if(!fn) throw new Error('Unknown function: '+name);
+    const frame = new Frame(null);
+    fn.params.forEach((p,idx)=>{
+      const argNode = argNodes[idx];
+      if(p.isRef){
+        const cell = getLvalueCell(argNode, callerFrame);
+        frame.declare(p.name, cell);
+      } else if(p.isArr){
+        const val = evalExpr(argNode, callerFrame); // the array itself (shared, like C)
+        frame.declare(p.name, {v: val});
+      } else {
+        const val = evalExpr(argNode, callerFrame);
+        frame.declare(p.name, {v: val});
+      }
+    });
+    const sig = execBlock(fn.body, frame);
+    if(sig && sig.k==='return') return sig.v;
+    return undefined;
+  }
+
+  function execBlock(block, parentFrame){
+    const frame = new Frame(parentFrame);
+    for(const st of block.stmts){
+      const sig = execStmt(st, frame);
+      if(sig) return sig;
+    }
+    return null;
+  }
+
+  function execStmt(st, frame){
+    steps++;
+    if(steps>maxSteps){ truncated=true; return {k:'return',v:undefined}; }
+    switch(st.k){
+      case 'Block': return execBlock(st, frame);
+      case 'VarDecl': {
+        for(const d of st.decls){
+          if(d.isArr){
+            let arr;
+            if(d.init && d.init.k==='ArrInit') arr = d.init.vals.map(v=>evalExpr(v,frame));
+            else arr = [];
+            const size = d.size ? evalExpr(d.size,frame) : arr.length;
+            while(arr.length<size) arr.push(0);
+            frame.declare(d.name, {v:arr});
+          } else {
+            const val = d.init ? evalExpr(d.init,frame) : 0;
+            frame.declare(d.name, {v:val});
+          }
+        }
+        return null;
+      }
+      case 'ExprStmt': evalExpr(st.e, frame); return null;
+      case 'If': {
+        if(evalExpr(st.cond,frame)) return execStmt(st.thenS, frame);
+        else if(st.elseS) return execStmt(st.elseS, frame);
+        return null;
+      }
+      case 'While': {
+        while(evalExpr(st.cond,frame)){
+          steps++;
+          if(steps>maxSteps){ truncated=true; return {k:'return',v:undefined}; }
+          const sig = execStmt(st.body, frame);
+          if(sig){ if(sig.k==='break') break; if(sig.k==='continue') continue; return sig; }
+        }
+        return null;
+      }
+      case 'DoWhile': {
+        do{
+          steps++;
+          if(steps>maxSteps){ truncated=true; return {k:'return',v:undefined}; }
+          const sig = execStmt(st.body, frame);
+          if(sig){ if(sig.k==='break') break; if(sig.k==='continue'){ } else return sig; }
+        } while(evalExpr(st.cond,frame));
+        return null;
+      }
+      case 'For': {
+        const forFrame = new Frame(frame);
+        if(st.init) execStmt(st.init, forFrame);
+        while(st.cond ? evalExpr(st.cond,forFrame) : true){
+          steps++;
+          if(steps>maxSteps){ truncated=true; return {k:'return',v:undefined}; }
+          const sig = execStmt(st.body, forFrame);
+          if(sig){ if(sig.k==='break') break; if(sig.k!=='continue') return sig; }
+          if(st.update) evalExpr(st.update, forFrame);
+        }
+        return null;
+      }
+      case 'Break': return {k:'break'};
+      case 'Continue': return {k:'continue'};
+      case 'Return': return {k:'return', v: st.e ? evalExpr(st.e,frame) : undefined};
+      case 'Cout': {
+        for(const p of st.parts){
+          if(p.endl) output += '\n';
+          else {
+            const v = evalExpr(p.expr, frame);
+            output += (typeof v==='string') ? v : String(v);
+          }
+        }
+        return null;
+      }
+    }
+    throw new Error('Cannot exec stmt '+st.k);
+  }
+
+  callFunction('main', [], new Frame(null));
+  if(truncated) output += '\n\n[stopped: too many steps - possible infinite loop]';
+  return output;
+}
+
+
+const presets = {
+  "While Loop (10 evens)": `void main()
+{
+   int n = 2, count = 0;
+   while(count < 10)
+   {
+      cout << n << " ";
+      n = n + 2;
+      count++;
+   }
+}`,
+  "Call by Reference (swap)": `void swap(int &a, int &b)
+{
+   int temp = a;
+   a = b;
+   b = temp;
+}
+void main()
+{
+   int x = 5, y = 10;
+   swap(x, y);
+   cout << "x=" << x << " y=" << y;
+}`,
+  "For Loop + Linear Search": `void main()
+{
+   int arr[5] = {10,25,30,45,50};
+   int target = 30;
+   int found = -1;
+   for(int i=0; i<5; i++)
+   {
+      if(arr[i] == target)
+      {
+         found = i;
+         break;
+      }
+   }
+   if(found != -1)
+      cout << "Found at index: " << found;
+   else
+      cout << "Not found";
+}`,
+  "Function + Array (min/max)": `void findMinMax(int arr[], int n, int &minV, int &maxV)
+{
+   minV = arr[0];
+   maxV = arr[0];
+   for(int i=1; i<n; i++)
+   {
+      if(arr[i] < minV) minV = arr[i];
+      if(arr[i] > maxV) maxV = arr[i];
+   }
+}
+void main()
+{
+   int arr[6] = {12,45,3,67,21,9};
+   int smallest, largest;
+   findMinMax(arr, 6, smallest, largest);
+   cout << "Smallest = " << smallest << endl;
+   cout << "Largest = " << largest;
+}`,
+  "Trace: Sum (2 outputs)": `void main()
+{
+   int sum = 0, i = 1;
+   while(i <= 5)
+   {
+      sum = sum + i;
+      i++;
+   }
+   cout << "Sum = " << sum << endl;
+   cout << "Value of i = " << i << endl;
+}`,
+  "Infinite Loop Demo": `void main()
+{
+   int i = 1;
+   while(i > 0)
+   {
+      cout << i << " ";
+      i++;
+   }
+}`,
+  "Blank": `void main()
+{
+
+}`
+};
+
+const tabsEl = document.getElementById('tabs');
+const codeEl = document.getElementById('code');
+const outEl = document.getElementById('output');
+const statusEl = document.getElementById('status');
+let names = Object.keys(presets);
+
+function selectPreset(name){
+  [...tabsEl.children].forEach(b=>b.classList.toggle('active', b.textContent===name));
+  codeEl.value = presets[name];
+}
+names.forEach(name=>{
+  const b=document.createElement('button');
+  b.textContent=name;
+  b.onclick=()=>selectPreset(name);
+  tabsEl.appendChild(b);
+});
+selectPreset(names[0]);
+
+function doRun(){
+  outEl.classList.remove('err');
+  statusEl.textContent='running…';
+  try{
+    const result = run(codeEl.value, {maxSteps: 20000});
+    outEl.textContent = result.length ? result : '(no output — did you forget a cout?)';
+    statusEl.textContent='✓ ran successfully';
+  }catch(err){
+    outEl.classList.add('err');
+    outEl.textContent = '❌ ' + err.message;
+    statusEl.textContent='error';
+  }
+}
+document.getElementById('runBtn').onclick=doRun;
+document.getElementById('clearBtn').onclick=()=>{ outEl.textContent=''; outEl.classList.remove('err'); statusEl.textContent=''; };
+</script>
+</body>
+</html>

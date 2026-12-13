@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CS201 Midterm Prep — Topics 1-18</title>
+<style>
+  body{font-family:Georgia,'Times New Roman',serif;max-width:800px;margin:0 auto;padding:20px;line-height:1.5;color:#1a1a1a;background:#fff;}
+  h1{font-size:22px;border-bottom:3px solid #222;padding-bottom:8px;}
+  h2{font-size:18px;margin-top:32px;background:#222;color:#fff;padding:6px 10px;border-radius:4px;}
+  .tip{background:#fff6d8;border-left:4px solid #e0b400;padding:8px 12px;margin:10px 0;font-size:14px;}
+  .q{margin:14px 0;padding:10px 12px;border:1px solid #ddd;border-radius:6px;}
+  .q .prompt{font-weight:bold;}
+  .opts{margin:6px 0 4px 18px;}
+  .opts div{margin:2px 0;}
+  .correct{color:#1a7a1a;font-weight:bold;}
+  .ans{margin-top:6px;font-size:14px;color:#333;}
+  pre{background:#f4f4f4;padding:10px;border-radius:6px;overflow-x:auto;font-size:13px;}
+  .marks{color:#a00;font-weight:bold;}
+  .output{color:#1a7a1a;font-weight:bold;}
+  table{border-collapse:collapse;width:100%;margin:8px 0;}
+  table td,table th{border:1px solid #ccc;padding:4px 8px;font-size:14px;}
+  @media print{ .q{break-inside:avoid;} }
+</style>
+</head>
+<body>
+
+<h1>CS201 — Midterm Prep (Topics 1–18)</h1>
+<div class="tip">Pattern: 28 MCQs, 2×3-marks, 2×5-marks. Friend's tip: most MCQs from <b>arrays & functions</b>; subjective had a <b>while-loop program with two outputs</b> to find.</div>
+
+<h2>Part A — 50 MCQs (with answers)</h2>
+
+<div class="q"><div class="prompt">1. A program is best defined as:</div>
+<div class="opts"><div class="correct">✔ A precise sequence of steps to solve a problem</div><div>A random set of instructions</div><div>A compiler's output</div><div>A hardware component</div></div></div>
+
+<div class="q"><div class="prompt">2. Which preprocessor directive includes the I/O library in early C programs?</div>
+<div class="opts"><div class="correct">✔ #include &lt;iostream.h&gt;</div><div>#import &lt;io.h&gt;</div><div>#use &lt;stream&gt;</div><div>#library &lt;io&gt;</div></div></div>
+
+<div class="q"><div class="prompt">3. Which function always executes first in a C/C++ program?</div>
+<div class="opts"><div>start()</div><div class="correct">✔ main()</div><div>init()</div><div>run()</div></div></div>
+
+<div class="q"><div class="prompt">4. Which is a sub-category of System Software?</div>
+<div class="opts"><div>Payroll program</div><div class="correct">✔ Operating System</div><div>Accounting software</div><div>Inventory control system</div></div></div>
+
+<div class="q"><div class="prompt">5. The C language was developed by:</div>
+<div class="opts"><div class="correct">✔ Dennis Ritchie</div><div>Ken Thompson</div><div>Martin Richards</div><div>Bjarne Stroustrup</div></div></div>
+
+<div class="q"><div class="prompt">6. In 2 + 3 * 4, which operation happens first?</div>
+<div class="opts"><div>Addition</div><div class="correct">✔ Multiplication</div><div>Both at once</div><div>Left to right regardless</div></div></div>
+
+<div class="q"><div class="prompt">7. Result of 7 % 2?</div>
+<div class="opts"><div>3</div><div class="correct">✔ 1</div><div>0</div><div>3.5</div></div></div>
+
+<div class="q"><div class="prompt">8. ++a (used before a) is called:</div>
+<div class="opts"><div>Post-increment</div><div class="correct">✔ Pre-increment</div><div>Post-decrement</div><div>Pre-decrement</div></div></div>
+
+<div class="q"><div class="prompt">9. Which structure is used for decision making?</div>
+<div class="opts"><div>Loop</div><div class="correct">✔ if/else</div><div>Function</div><div>Array</div></div></div>
+
+<div class="q"><div class="prompt">10. Logical AND operator in C++?</div>
+<div class="opts"><div>&amp;</div><div>|</div><div class="correct">✔ &amp;&amp;</div><div>==</div></div></div>
+
+<div class="q"><div class="prompt">11. Flowchart symbol for a decision?</div>
+<div class="opts"><div>Rectangle</div><div>Oval</div><div class="correct">✔ Diamond</div><div>Parallelogram</div></div></div>
+
+<div class="q"><div class="prompt">12. if (5 &gt; 3 &amp;&amp; 2 &lt; 1) evaluates to:</div>
+<div class="opts"><div>true</div><div class="correct">✔ false</div><div>error</div><div>1</div></div></div>
+
+<div class="q"><div class="prompt">13. Which loop checks condition before executing body?</div>
+<div class="opts"><div>do-while</div><div class="correct">✔ while</div><div>Both check after</div><div>None</div></div></div>
+
+<div class="q"><div class="prompt">14. An infinite loop occurs when:</div>
+<div class="opts"><div>Condition always evaluates to false</div><div class="correct">✔ Condition never becomes false</div><div>Loop has no body</div><div>Compiler stops it automatically</div></div></div>
+
+<div class="q"><div class="prompt">15. An 'overflow condition' in a loop counter happens when:</div>
+<div class="opts"><div class="correct">✔ Variable exceeds its data type's max value</div><div>Loop body is empty</div><div>Condition is always true</div><div>Array index is 0</div></div></div>
+
+<div class="q"><div class="prompt">16. If initial while condition is false, body executes:</div>
+<div class="opts"><div>1 time</div><div class="correct">✔ 0 times</div><div>Infinite</div><div>2 times</div></div></div>
+
+<div class="q"><div class="prompt">17. Which loop guarantees at least one execution?</div>
+<div class="opts"><div>while</div><div>for</div><div class="correct">✔ do-while</div><div>None</div></div></div>
+
+<div class="q"><div class="prompt">18. for(int i=0;i&lt;5;i++) executes body:</div>
+<div class="opts"><div>4 times</div><div class="correct">✔ 5 times</div><div>6 times</div><div>Infinite</div></div></div>
+
+<div class="q"><div class="prompt">19. Correct syntax of for loop:</div>
+<div class="opts"><div>for(condition; init; increment)</div><div class="correct">✔ for(init; condition; increment)</div><div>for(increment; condition; init)</div><div>for(init, condition, increment)</div></div></div>
+
+<div class="q"><div class="prompt">20. i++ and ++i differ in:</div>
+<div class="opts"><div>Final value of i after statement</div><div class="correct">✔ When increment applies relative to expression use</div><div>They're identical always</div><div>Data type of i</div></div></div>
+
+<div class="q"><div class="prompt">21. Which statement exits a case in switch?</div>
+<div class="opts"><div>continue</div><div class="correct">✔ break</div><div>return</div><div>exit</div></div></div>
+
+<div class="q"><div class="prompt">22. The continue statement:</div>
+<div class="opts"><div>Stops the loop completely</div><div class="correct">✔ Skips rest of current iteration, moves to next</div><div>Exits the program</div><div>Restarts the program</div></div></div>
+
+<div class="q"><div class="prompt">23. switch works best with:</div>
+<div class="opts"><div>float values</div><div class="correct">✔ int/char values</div><div>arrays only</div><div>pointers only</div></div></div>
+
+<div class="q"><div class="prompt">24. default case executes when:</div>
+<div class="opts"><div>Every case matches</div><div class="correct">✔ No case matches</div><div>First case matches</div><div>It never executes</div></div></div>
+
+<div class="q"><div class="prompt">25. A function prototype is also known as:</div>
+<div class="opts"><div>Function call</div><div class="correct">✔ Function declaration</div><div>Function body</div><div>Function pointer</div></div></div>
+
+<div class="q"><div class="prompt">26. In call by value, changes to the parameter:</div>
+<div class="opts"><div>Affect the original argument</div><div class="correct">✔ Do NOT affect the original argument</div><div>Cause a compile error</div><div>Delete the original variable</div></div></div>
+
+<div class="q"><div class="prompt">27. In call by reference, parameter is passed as:</div>
+<div class="opts"><div>A copy of the value</div><div class="correct">✔ The address/reference of the variable</div><div>A string</div><div>A constant</div></div></div>
+
+<div class="q"><div class="prompt">28. A variable declared inside a function has:</div>
+<div class="opts"><div>Global scope</div><div class="correct">✔ Local scope</div><div>File scope</div><div>No scope</div></div></div>
+
+<div class="q"><div class="prompt">29. A function returning no value has return type:</div>
+<div class="opts"><div>int</div><div class="correct">✔ void</div><div>null</div><div>empty</div></div></div>
+
+<div class="q"><div class="prompt">30. The function definition contains:</div>
+<div class="opts"><div>Only the function name</div><div class="correct">✔ The actual body/code of the function</div><div>Only the return type</div><div>Only parameter names</div></div></div>
+
+<div class="q"><div class="prompt">31. A major benefit of using functions:</div>
+<div class="opts"><div>Increased code duplication</div><div class="correct">✔ Reusability and modularity</div><div>Slower compilation always</div><div>Removes need for variables</div></div></div>
+
+<div class="q"><div class="prompt">32. Header files generally contain:</div>
+<div class="opts"><div class="correct">✔ Function prototypes/declarations</div><div>Compiled machine code only</div><div>User input data</div><div>Only comments</div></div></div>
+
+<div class="q"><div class="prompt">33. An array is a collection of elements that are:</div>
+<div class="opts"><div class="correct">✔ Of the same data type</div><div>Always different data types</div><div>Always characters</div><div>Always pointers</div></div></div>
+
+<div class="q"><div class="prompt">34. In C++, first array index is:</div>
+<div class="opts"><div>1</div><div class="correct">✔ 0</div><div>-1</div><div>Depends on compiler</div></div></div>
+
+<div class="q"><div class="prompt">35. For int arr[5]; max valid index is:</div>
+<div class="opts"><div>5</div><div class="correct">✔ 4</div><div>6</div><div>0</div></div></div>
+
+<div class="q"><div class="prompt">36. int arr[5]={1,2,3}; remaining elements become:</div>
+<div class="opts"><div>Garbage values</div><div class="correct">✔ 0</div><div>-1</div><div>Compile error</div></div></div>
+
+<div class="q"><div class="prompt">37. const with an array parameter is meant to:</div>
+<div class="opts"><div>Allow modification of array</div><div class="correct">✔ Prevent function from modifying the array</div><div>Make array global</div><div>Delete array after use</div></div></div>
+
+<div class="q"><div class="prompt">38. Time complexity of linear search:</div>
+<div class="opts"><div>O(1)</div><div class="correct">✔ O(n)</div><div>O(log n)</div><div>O(n²)</div></div></div>
+
+<div class="q"><div class="prompt">39. When an array is passed to a function, what's passed?</div>
+<div class="opts"><div>A full copy of the array</div><div class="correct">✔ The address of the first element</div><div>Only the last element</div><div>Nothing, can't be passed</div></div></div>
+
+<div class="q"><div class="prompt">40. A character array is primarily used to store:</div>
+<div class="opts"><div class="correct">✔ Strings</div><div>Floating point numbers</div><div>Pointers only</div><div>Boolean values</div></div></div>
+
+<div class="q"><div class="prompt">41. int arr[3][4]; total elements:</div>
+<div class="opts"><div>7</div><div class="correct">✔ 12</div><div>34</div><div>9</div></div></div>
+
+<div class="q"><div class="prompt">42. Bubble sort works by:</div>
+<div class="opts"><div class="correct">✔ Comparing and swapping adjacent elements</div><div>Dividing array in half repeatedly</div><div>Using recursion only</div><div>Hashing elements</div></div></div>
+
+<div class="q"><div class="prompt">43. Comparing two arrays element by element typically requires:</div>
+<div class="opts"><div>A single if statement</div><div class="correct">✔ A loop</div><div>A switch statement</div><div>A pointer only, no loop</div></div></div>
+
+<div class="q"><div class="prompt">44. In 2D array arr, arr[2][3] refers to:</div>
+<div class="opts"><div>Row 3, column 2</div><div class="correct">✔ Row 2, column 3</div><div>Element number 23</div><div>An invalid reference</div></div></div>
+
+<div class="q"><div class="prompt">45. A pointer variable stores:</div>
+<div class="opts"><div class="correct">✔ A memory address</div><div>A string value</div><div>A boolean flag</div><div>An array size</div></div></div>
+
+<div class="q"><div class="prompt">46. The * operator before a pointer variable is for:</div>
+<div class="opts"><div>Multiplication only</div><div class="correct">✔ Dereferencing (accessing value at the address)</div><div>Declaring an array</div><div>Incrementing the address</div></div></div>
+
+<div class="q"><div class="prompt">47. A pointer to a pointer stores the address of:</div>
+<div class="opts"><div>A normal integer variable</div><div class="correct">✔ Another pointer</div><div>A function</div><div>A file</div></div></div>
+
+<div class="q"><div class="prompt">48. The name of an array, in an expression, behaves like:</div>
+<div class="opts"><div class="correct">✔ A constant pointer to its first element</div><div>A regular integer</div><div>A string literal always</div><div>Nothing, invalid</div></div></div>
+
+<div class="q"><div class="prompt">49. What does strlen() return?</div>
+<div class="opts"><div class="correct">✔ The length of a string</div><div>ASCII code of first char</div><div>A copy of the string</div><div>A pointer to the string</div></div></div>
+
+<div class="q"><div class="prompt">50. Which stream is used to write output into a file?</div>
+<div class="opts"><div>ifstream</div><div class="correct">✔ ofstream</div><div>cin</div><div>cerr only</div></div></div>
+
+<h2>Part B — 3 Marks (with answers)</h2>
+
+<div class="q"><div class="prompt">1. Differentiate between call by value and call by reference.</div>
+<div class="ans">
+<b>Call by value:</b> a copy of the argument is passed; changes inside the function do NOT affect the original variable.<br>
+<b>Call by reference:</b> the address of the argument is passed; changes inside the function DO affect the original variable.
+<pre>void swap(int &a, int &b){ int t=a; a=b; b=t; } // call by reference
+void test(int x){ x = x+1; }                     // call by value</pre>
+</div></div>
+
+<div class="q"><div class="prompt">2. What is an infinite loop? Give an example.</div>
+<div class="ans">A loop whose terminating condition never becomes false, so it runs forever.
+<pre>int i=1;
+while(i>0)      // i is never decreased to 0 or below
+{
+   cout<<i;
+   i++;         // keeps increasing, condition stays true forever
+}</pre>
+</div></div>
+
+<div class="q"><div class="prompt">3. Explain the purpose of the const keyword with an array parameter.</div>
+<div class="ans">When an array is passed to a function, it decays to a pointer, so the function can normally modify the caller's data. Marking the parameter <code>const</code> (e.g. <code>void show(const int arr[], int n)</code>) tells the compiler to block any write to the array inside that function — protects data from accidental modification.</div></div>
+
+<div class="q"><div class="prompt">4. Differentiate between while and do-while loop.</div>
+<div class="ans">
+<b>while:</b> condition checked <i>before</i> the body runs — body may execute 0 times.<br>
+<b>do-while:</b> condition checked <i>after</i> the body runs — body always executes at least once.
+<pre>while(cond){ ... }      // may never run
+do{ ... } while(cond);  // runs at least once</pre>
+</div></div>
+
+<div class="q"><div class="prompt">5. Explain linear search with a short example.</div>
+<div class="ans">Linear search checks each array element one by one from start to end until the target is found or the array ends. Time complexity: O(n).
+<pre>int arr[5]={4,8,15,16,23};
+int target=15, found=-1;
+for(int i=0;i<5;i++)
+   if(arr[i]==target){ found=i; break; }
+// found = 2 (index of 15)</pre>
+</div></div>
+
+<h2>Part C — 5 Marks (with answers)</h2>
+
+<div class="q"><div class="prompt">1. Write a C++ program using a while loop to print the first 10 even numbers.</div>
+<div class="ans"><pre>#include&lt;iostream.h&gt;
+void main()
+{
+   int n=2, count=0;
+   while(count&lt;10)
+   {
+      cout&lt;&lt;n&lt;&lt;" ";
+      n=n+2;
+      count++;
+   }
+}
+// Output: 2 4 6 8 10 12 14 16 18 20</pre></div></div>
+
+<div class="q"><div class="prompt">2. Write a program using a function (call by reference) to swap two numbers.</div>
+<div class="ans"><pre>#include&lt;iostream.h&gt;
+void swap(int &a, int &b)
+{
+   int temp=a;
+   a=b;
+   b=temp;
+}
+void main()
+{
+   int x=5, y=10;
+   swap(x,y);
+   cout&lt;&lt;"x="&lt;&lt;x&lt;&lt;" y="&lt;&lt;y;
+}
+// Output: x=10 y=5</pre></div></div>
+
+<div class="q"><div class="prompt">3. Write a program using a for loop to perform a linear search in an array.</div>
+<div class="ans"><pre>#include&lt;iostream.h&gt;
+void main()
+{
+   int arr[5]={10,25,30,45,50};
+   int target=30, found=-1;
+   for(int i=0;i&lt;5;i++)
+   {
+      if(arr[i]==target)
+      {
+         found=i;
+         break;
+      }
+   }
+   if(found!=-1)
+      cout&lt;&lt;"Found at index: "&lt;&lt;found;
+   else
+      cout&lt;&lt;"Not found";
+}
+// Output: Found at index: 2</pre></div></div>
+
+<div class="q"><div class="prompt">4. Trace the output of the following while-loop program (your friend's exact style — one program, two outputs):</div>
+<div class="ans">
+<pre>#include&lt;iostream.h&gt;
+void main()
+{
+   int sum=0, i=1;
+   while(i&lt;=5)
+   {
+      sum = sum + i;
+      i++;
+   }
+   cout&lt;&lt;"Sum = "&lt;&lt;sum&lt;&lt;endl;
+   cout&lt;&lt;"Value of i = "&lt;&lt;i&lt;&lt;endl;
+}</pre>
+<table>
+<tr><th>i</th><th>condition i&lt;=5</th><th>sum</th></tr>
+<tr><td>1</td><td>true</td><td>1</td></tr>
+<tr><td>2</td><td>true</td><td>3</td></tr>
+<tr><td>3</td><td>true</td><td>6</td></tr>
+<tr><td>4</td><td>true</td><td>10</td></tr>
+<tr><td>5</td><td>true</td><td>15</td></tr>
+<tr><td>6</td><td>false — loop ends</td><td>15</td></tr>
+</table>
+<b>Output 1:</b> <span class="output">Sum = 15</span><br>
+<b>Output 2:</b> <span class="output">Value of i = 6</span>
+</div></div>
+
+<div class="q"><div class="prompt">5. Write a program to find the largest and smallest element in an array using a function.</div>
+<div class="ans"><pre>#include&lt;iostream.h&gt;
+void findMinMax(int arr[], int n, int &minVal, int &maxVal)
+{
+   minVal = arr[0];
+   maxVal = arr[0];
+   for(int i=1;i&lt;n;i++)
+   {
+      if(arr[i]&lt;minVal) minVal=arr[i];
+      if(arr[i]&gt;maxVal) maxVal=arr[i];
+   }
+}
+void main()
+{
+   int arr[6]={12,45,3,67,21,9};
+   int smallest, largest;
+   findMinMax(arr,6,smallest,largest);
+   cout&lt;&lt;"Smallest = "&lt;&lt;smallest&lt;&lt;endl;
+   cout&lt;&lt;"Largest = "&lt;&lt;largest;
+}
+// Output: Smallest = 3
+//         Largest = 67</pre></div></div>
+
+</body>
+</html>
