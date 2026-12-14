@@ -12,7 +12,7 @@ export interface TopicData {
   num: number;
   title: string;
   pts: StudyPoint[];
-  sourcePage?: number;
+  sourceUrl?: string;
   sourceLabel?: string;
 }
 
@@ -514,6 +514,7 @@ export function MidtermStudyClient({
                     <h2 className="text-lg font-semibold">Understand → practise → test yourself</h2>
                     <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">20 lesson guides with worked examples, four practice quizzes and a timed exam. Your lesson progress and best practice scores are saved in this browser.</p>
                     <div className="mt-4 flex flex-wrap gap-3 text-sm">
+                      <Link href="/courses/eng101/midterm/practice" className="rounded-lg border border-[var(--border)] px-4 py-3 font-medium">Practise 200 MCQs →</Link>
                       <Link href="/courses/eng101/midterm/mock" className="rounded-lg bg-[var(--accent)] px-4 py-3 font-medium text-[var(--bg)]">Take a 60-minute mock exam →</Link>
                       <a href="/handouts/eng101.pdf" target="_blank" rel="noreferrer" className="rounded-lg border border-[var(--border)] px-4 py-3">Open full handout ↗</a>
                     </div>
@@ -621,8 +622,8 @@ export function MidtermStudyClient({
                   topicId={currentTopic.id}
                   points={currentTopic.pts}
                 />
-                {courseId === "eng101" && currentTopic.sourcePage && (
-                  <a href={`/handouts/eng101.pdf#page=${currentTopic.sourcePage}`} target="_blank" rel="noreferrer" className="mt-5 block text-sm text-[var(--accent)] underline">
+                {courseId === "eng101" && currentTopic.sourceUrl && (
+                  <a href={currentTopic.sourceUrl} target="_blank" rel="noreferrer" className="mt-5 block text-sm text-[var(--accent)] underline">
                     Read the original: {currentTopic.sourceLabel} ↗
                   </a>
                 )}

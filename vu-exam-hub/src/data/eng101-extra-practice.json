@@ -1,0 +1,1542 @@
+[
+  {
+    "lesson": 1,
+    "q": "In “The dye is fast and survives washing”, which sense of “fast” fits?",
+    "opts": [
+      "Resistant to fading",
+      "Moving quickly",
+      "Firmly attached",
+      "Abstaining from food"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 1,
+    "q": "Which entry would appear first alphabetically?",
+    "opts": [
+      "category",
+      "cater",
+      "cathedral",
+      "catalogue"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 1,
+    "q": "Which pair illustrates regional spelling variants?",
+    "opts": [
+      "quiet and quite",
+      "affect and effect",
+      "theatre and theater",
+      "loose and lose"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 1,
+    "q": "Which feature of an entry would help trace a word back to Latin?",
+    "opts": [
+      "Pronunciation key",
+      "Plural ending",
+      "Etymology",
+      "Usage example"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 1,
+    "q": "In “Please set the glass down”, which sense of “set” fits?",
+    "opts": [
+      "Collection",
+      "Place",
+      "Solidify",
+      "Fixed"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 1,
+    "q": "Which entry detail helps a student choose between “children” and “childs”?",
+    "opts": [
+      "Irregular plural",
+      "Origin",
+      "Regional label",
+      "Stress mark"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 1,
+    "q": "Which pair could appear as antonyms in a dictionary?",
+    "opts": [
+      "expand and contract",
+      "rapid and swift",
+      "reply and respond",
+      "begin and start"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 2,
+    "q": "Which word begins with the same sound as “chorus”?",
+    "opts": [
+      "chair",
+      "shoe",
+      "kit",
+      "city"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 2,
+    "q": "Which word has the same initial sound as “church”?",
+    "opts": [
+      "chef",
+      "chip",
+      "chemistry",
+      "choral"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 2,
+    "q": "Which word contains the /ʃ/ sound heard in “machine”?",
+    "opts": [
+      "sip",
+      "ship",
+      "chip",
+      "zip"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 2,
+    "q": "Why might a reader consult the phonemic transcription of an unfamiliar word?",
+    "opts": [
+      "One spelling can represent different sounds",
+      "Each letter always represents a syllable",
+      "Stress always falls on the last letter",
+      "Long words have only short vowels"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 2,
+    "q": "Which pair differs only in its initial consonant sound?",
+    "opts": [
+      "pin and pan",
+      "pin and spin",
+      "pin and pane",
+      "pin and bin"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 2,
+    "q": "Which word contains the vowel glide /aɪ/?",
+    "opts": [
+      "team",
+      "tame",
+      "tomb",
+      "time"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 2,
+    "q": "In “They record lectures”, which syllable of “record” receives the main stress?",
+    "opts": [
+      "First",
+      "Both equally",
+      "Second",
+      "Neither"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 3,
+    "q": "“Botanists name plants so that researchers can identify the same species.” Which title fits best?",
+    "opts": [
+      "Why plant names matter",
+      "How to water seedlings",
+      "The price of flowers",
+      "Where plants get energy"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 3,
+    "q": "A paragraph lists growers, foresters and florists who use plant names. What do these examples support?",
+    "opts": [
+      "Several professions need reliable plant identification",
+      "Most plants grow in forests",
+      "Florists discover every new plant",
+      "Plant names change each week"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 3,
+    "q": "Which statement is broad enough to cover both naming and grouping species?",
+    "opts": [
+      "A rose has thorns",
+      "All scientists study flowers",
+      "Foresters measure tree height",
+      "Taxonomists organize knowledge about plants"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 3,
+    "q": "“The garden catalogues new species each spring.” Which question asks for a supporting detail?",
+    "opts": [
+      "What message unites the passage?",
+      "What is the central claim?",
+      "When does the garden catalogue species?",
+      "Which title covers the whole text?"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 3,
+    "q": "Which sentence belongs in a paragraph about difficulties in plant identification?",
+    "opts": [
+      "Leaves release water vapour",
+      "Seeds need moisture to sprout",
+      "One local name may refer to several species",
+      "Some roots store starch"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 3,
+    "q": "Two paragraphs describe naming plants and arranging them in groups. What topic links them?",
+    "opts": [
+      "Plant nutrition",
+      "Plant taxonomy",
+      "Climate change",
+      "Flower sales"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 3,
+    "q": "A writer gives three examples before stating what they have in common. Where is the main idea stated?",
+    "opts": [
+      "After the examples",
+      "In the first example only",
+      "In the second example only",
+      "In the title by necessity"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 4,
+    "q": "“A machine receives data, acts on instructions and returns results.” Which title best covers the sequence?",
+    "opts": [
+      "How printers use paper",
+      "How to install a keyboard",
+      "How to store one digit",
+      "How a computer processes input"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 4,
+    "q": "In the computer passage, “intricate” most nearly means what?",
+    "opts": [
+      "Visible",
+      "Ancient",
+      "Complex",
+      "Portable"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 4,
+    "q": "A passage says electronic switches can be on or off. Which detail restates this?",
+    "opts": [
+      "Each switch stores a whole program",
+      "Each switch has two possible states",
+      "All switches change together",
+      "Switches operate only once"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 4,
+    "q": "Which sentence gives an example of computer output?",
+    "opts": [
+      "A clerk types a price",
+      "A screen displays the total",
+      "A shopper scans a code",
+      "A sensor reads a weight"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 4,
+    "q": "Which phrase names a topic without making a claim about it?",
+    "opts": [
+      "Computer instructions",
+      "Computers follow instructions",
+      "Instructions guide processing",
+      "A command directs an action"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 4,
+    "q": "“Data enter the machine. Instructions act on them.” What does “them” refer to?",
+    "opts": [
+      "Instructions",
+      "Machines",
+      "Actions",
+      "Data"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 4,
+    "q": "A paragraph describes storing, comparing and adding numbers. Which conclusion fits?",
+    "opts": [
+      "Computers only add",
+      "Every operation prints a page",
+      "Storage requires comparison",
+      "Computers can perform several operations on data"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 5,
+    "q": "“The file was damaged. Consequently, it failed to open.” What follows “consequently”?",
+    "opts": [
+      "The example",
+      "The result",
+      "The earlier event that caused the damage",
+      "A contrasting view"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 5,
+    "q": "“The first machine was bulky. ___, its successor fitted on a desk.”",
+    "opts": [
+      "By contrast",
+      "For instance",
+      "Therefore",
+      "In addition"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 5,
+    "q": "“Both programs sort names. Similarly, both can sort dates.” What does “similarly” signal?",
+    "opts": [
+      "A shared capability",
+      "An exception",
+      "A time limit",
+      "A condition"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 5,
+    "q": "“Some inputs, such as speech and images, require conversion.” What does “such as” introduce?",
+    "opts": [
+      "A definition of conversion",
+      "A result of conversion",
+      "Opposing arguments",
+      "Examples of inputs"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 5,
+    "q": "“Rina stored the notes before she printed them.” What does “them” replace?",
+    "opts": [
+      "The printers",
+      "The storage devices",
+      "The notes",
+      "The students"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 5,
+    "q": "“The network failed because the cable broke.” Which words state the reason?",
+    "opts": [
+      "The network failed",
+      "The network",
+      "The cable broke",
+      "Failed because"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 5,
+    "q": "“Although the room was warm, the server ran normally.” What relationship does “although” establish?",
+    "opts": [
+      "Addition",
+      "Concession",
+      "Definition",
+      "Sequence"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 6,
+    "q": "A text moves from counting on fingers to electronic machines. Which organizing principle fits?",
+    "opts": [
+      "Alphabetical order",
+      "Ranking by weight",
+      "Grouping by price",
+      "Development over time"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 6,
+    "q": "“The abacus remained in use after newer devices appeared.” Which claim contradicts this?",
+    "opts": [
+      "Some older devices survived",
+      "Newer devices appeared",
+      "The abacus had been used before",
+      "New devices immediately displaced every abacus"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 6,
+    "q": "What should you do first when checking a true-or-false claim about a passage?",
+    "opts": [
+      "Count the words in the claim",
+      "Choose the more familiar answer",
+      "Locate the sentences relevant to the claim",
+      "Ignore qualifiers"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 6,
+    "q": "“The device was cumbersome, requiring two people to carry it.” Which clue explains “cumbersome”?",
+    "opts": [
+      "It was referred to as a device",
+      "Two people were needed to carry it",
+      "It existed in the past",
+      "It had a name"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 6,
+    "q": "Which word places a development after an earlier one?",
+    "opts": [
+      "Previously",
+      "Subsequently",
+      "Initially",
+      "Beforehand"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 6,
+    "q": "“The first model occupied a room. Its successor used a desk.” What does “successor” mean here?",
+    "opts": [
+      "The model that followed",
+      "The person who built the room",
+      "A part inside the first model",
+      "A model used before it"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 6,
+    "q": "A passage says “some devices remained popular”. Which paraphrase preserves the scope?",
+    "opts": [
+      "All devices remained popular",
+      "No devices survived",
+      "Every device became more popular",
+      "Certain devices continued to be popular"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 7,
+    "q": "Which suffix turns “active” into an adverb?",
+    "opts": [
+      "-ness",
+      "-ity",
+      "-ly",
+      "-tion"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 7,
+    "q": "What is the common stem in “react”, “enact” and “interact”?",
+    "opts": [
+      "react",
+      "act",
+      "inter",
+      "en"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 7,
+    "q": "Which word names a person who performs an action?",
+    "opts": [
+      "actor",
+      "active",
+      "actively",
+      "activate"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 7,
+    "q": "Choose the noun in “The activation took a minute.”",
+    "opts": [
+      "activation",
+      "took",
+      "a",
+      "the"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 7,
+    "q": "Which word contains both a prefix and a suffix attached to “act”?",
+    "opts": [
+      "action",
+      "react",
+      "active",
+      "reactivation"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 7,
+    "q": "“The device is washable.” What does “-able” contribute?",
+    "opts": [
+      "A person who washes",
+      "The act of washing",
+      "Capable of being washed",
+      "Without washing"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 7,
+    "q": "Which word completes “The circuits operate ___”?",
+    "opts": [
+      "independence",
+      "independent",
+      "independently",
+      "dependence"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 8,
+    "q": "In “misread”, what does “mis-” add?",
+    "opts": [
+      "Incorrectly",
+      "Previously",
+      "Twice",
+      "Together"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 8,
+    "q": "Which word means “write again”?",
+    "opts": [
+      "prewrite",
+      "underwrite",
+      "outwrite",
+      "rewrite"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 8,
+    "q": "What does the prefix in “bilingual” indicate?",
+    "opts": [
+      "Many",
+      "One",
+      "Half",
+      "Two"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 8,
+    "q": "Which word is closest in meaning to “limitless”?",
+    "opts": [
+      "Restricted",
+      "Measured",
+      "Unbounded",
+      "Brief"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 8,
+    "q": "In “disconnect”, which change does the prefix express?",
+    "opts": [
+      "Create a second connection",
+      "Undo a connection",
+      "Connect before an event",
+      "Connect between groups"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 8,
+    "q": "Which prefix in “preview” indicates time?",
+    "opts": [
+      "view-",
+      "pre-",
+      "re-",
+      "per-"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 8,
+    "q": "Which pair has opposite meanings?",
+    "opts": [
+      "legal and illegal",
+      "possible and feasible",
+      "rapid and quick",
+      "untrue and false"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 9,
+    "q": "A description calls a computer’s input “specially prepared information”. Which term names that input?",
+    "opts": [
+      "Circuits",
+      "Signals of completion",
+      "Data",
+      "Printed results"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 9,
+    "q": "Which action illustrates processing rather than entering data?",
+    "opts": [
+      "Typing a name",
+      "Scanning a ticket",
+      "Comparing two stored scores",
+      "Reading a barcode into a form"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 9,
+    "q": "“Regardless of design, computers share several features.” What does “regardless of” mean?",
+    "opts": [
+      "As a result of",
+      "Despite differences in",
+      "In proportion to",
+      "For the purpose of"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 9,
+    "q": "Which heading should you scan for to find how results leave a computer?",
+    "opts": [
+      "Output devices",
+      "Instruction formats",
+      "Storage capacity",
+      "Input codes"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 9,
+    "q": "“Data pass through circuits with different functions.” Which question does that sentence answer?",
+    "opts": [
+      "What do data pass through?",
+      "Who designed the circuits?",
+      "When are results printed?",
+      "How much does a circuit cost?"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 9,
+    "q": "A passage compares the computer to a clerk who follows written steps. What is being illustrated?",
+    "opts": [
+      "Choosing personal goals",
+      "Hiring staff",
+      "Understanding emotion",
+      "Following instructions"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 9,
+    "q": "Which sentence describes the composition of a computer?",
+    "opts": [
+      "It can add two numbers",
+      "It sorts the list quickly",
+      "It contains electronic circuits",
+      "It displays the result"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 10,
+    "q": "“The system can ___ instructions rapidly.”",
+    "opts": [
+      "execution",
+      "execute",
+      "executable as",
+      "executing"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 10,
+    "q": "“Rapid ___ to memory reduces waiting time.”",
+    "opts": [
+      "access",
+      "accessible",
+      "accessibly",
+      "accessing to"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 10,
+    "q": "In the mainframe passage, “immense amounts of data” means what?",
+    "opts": [
+      "Highly inaccurate records",
+      "Very small quantities",
+      "Secret instructions",
+      "Very large quantities"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 10,
+    "q": "Which sentence uses “process” as a noun?",
+    "opts": [
+      "They process records",
+      "We process data daily",
+      "Computers process instructions",
+      "The process takes a minute"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 10,
+    "q": "“Complex instructions can be executed quickly.” Which word modifies “executed”?",
+    "opts": [
+      "complex",
+      "instructions",
+      "quickly",
+      "can"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 10,
+    "q": "“The machine performs a calculation.” Which revision uses a related verb with the same meaning?",
+    "opts": [
+      "The machine is calculable",
+      "The machine calculates",
+      "The machine is a calculation",
+      "The machine estimates its worth"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 10,
+    "q": "A larger machine completes in one step what another takes several steps to do. What is contrasted?",
+    "opts": [
+      "The spelling of the commands",
+      "The number of steps per task",
+      "The ownership of the machines",
+      "The accuracy of all results"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 11,
+    "q": "Which habit does Lesson 11 call vocalization?",
+    "opts": [
+      "Looking ahead at a heading",
+      "Grouping words into phrases",
+      "Predicting a topic",
+      "Forming the sounds of words while reading"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 11,
+    "q": "A reader understands a sentence only after linking its phrases. Which skill is at work?",
+    "opts": [
+      "Reciting letter names",
+      "Counting punctuation",
+      "Recognizing units of meaning",
+      "Memorizing page numbers"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 11,
+    "q": "Which grouping preserves the meaning of “The young engineer tested the circuit”?",
+    "opts": [
+      "The young / engineer tested the / circuit",
+      "The / young engineer tested the / circuit",
+      "The young engineer / tested the circuit",
+      "The young engineer tested the / circuit"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 11,
+    "q": "How could a student check whether faster reading still gives adequate comprehension?",
+    "opts": [
+      "Count pages without recalling them",
+      "Summarize the passage and check the summary against it",
+      "Read every word aloud twice",
+      "Measure time alone"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 11,
+    "q": "Which activity most directly tests understanding of a paragraph?",
+    "opts": [
+      "Explaining its central point in your own words",
+      "Copying its first line",
+      "Counting its verbs",
+      "Measuring its length"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 11,
+    "q": "A reader repeatedly returns to a line already understood out of habit. What slows this reader?",
+    "opts": [
+      "Unnecessary rereading",
+      "Recognizing phrases",
+      "Previewing headings",
+      "Understanding vocabulary"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 11,
+    "q": "Which approach suits a dense paragraph whose reasoning is difficult to follow?",
+    "opts": [
+      "Skip each unfamiliar claim",
+      "Increase speed regardless of meaning",
+      "Read only the last word of each line",
+      "Slow down and trace how the claims connect"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 12,
+    "q": "A dog backs away when a stranger reaches toward it. Which inference needs the fewest assumptions?",
+    "opts": [
+      "The stranger owns the dog",
+      "The dog seems wary of the gesture",
+      "The dog has never met a person",
+      "The dog is hungry"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 12,
+    "q": "Police are patrolling a school hallway. Which statement is an observation?",
+    "opts": [
+      "A crime must have occurred",
+      "Officers are walking in the hallway",
+      "The school is permanently unsafe",
+      "Someone has confessed"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 12,
+    "q": "A reader sees wet umbrellas beside the entrance. Which conclusion is best supported?",
+    "opts": [
+      "It may have rained outside",
+      "A pipe burst indoors",
+      "Everyone arrived by bus",
+      "Rain will last all week"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 12,
+    "q": "“The gate was locked and Ali checked his watch twice.” Which added detail best supports the inference that he is worried about arriving late?",
+    "opts": [
+      "His watch has a blue strap",
+      "The gate is made of iron",
+      "His coat has two pockets",
+      "His appointment begins in two minutes"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 12,
+    "q": "Which question helps test an inference?",
+    "opts": [
+      "Can I imagine a dramatic ending?",
+      "Is the conclusion longer than the text?",
+      "Does it use the author's exact words?",
+      "Which details support this conclusion?"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 12,
+    "q": "A character whispers and points at a sleeping baby. What is implied?",
+    "opts": [
+      "The baby is ill",
+      "The room is empty",
+      "The character wants quiet",
+      "The character dislikes visitors"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 12,
+    "q": "What should a reader do when later evidence conflicts with an earlier inference?",
+    "opts": [
+      "Ignore the new detail",
+      "Revise the inference to fit the evidence",
+      "Treat the inference as a quotation",
+      "Assume the author made a mistake"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 13,
+    "q": "Which statement could be verified by consulting a timetable?",
+    "opts": [
+      "The train is scheduled for nine",
+      "Nine is the most pleasant departure time",
+      "The route is dull",
+      "The station is charming"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 13,
+    "q": "Which adjective most clearly expresses a value judgment in a review?",
+    "opts": [
+      "Rectangular",
+      "Wooden",
+      "Three-storey",
+      "Superb"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 13,
+    "q": "Which statement combines a checkable detail with an opinion?",
+    "opts": [
+      "The hall has two doors",
+      "The hall opened on Monday",
+      "The hall has 80 seats and a delightful design",
+      "The seats are numbered"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 13,
+    "q": "“Before switching on the unit, check the cable.” What happens first?",
+    "opts": [
+      "Switching on the unit",
+      "Running the unit",
+      "Checking the cable",
+      "Switching off the unit"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 13,
+    "q": "Which expression signals two actions happening at the same time?",
+    "opts": [
+      "Afterwards",
+      "Meanwhile",
+      "Previously",
+      "Eventually"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 13,
+    "q": "Which source would best verify “The library lent 600 books in March”?",
+    "opts": [
+      "The March lending records",
+      "A reader's favourite title",
+      "A librarian's decorating preferences",
+      "An opinion about libraries"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 13,
+    "q": "Why is “the finest building on campus” an opinion?",
+    "opts": [
+      "“Finest” depends on the speaker's criteria",
+      "Buildings cannot be measured",
+      "The phrase mentions a campus",
+      "It contains an adjective of size"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 14,
+    "q": "A narrator describes a sister trimming every edge of the buttered loaf. What does the repeated care suggest?",
+    "opts": [
+      "She has forgotten the routine",
+      "She wants others to cut the bread",
+      "She is particular about her routine",
+      "She is baking a fresh loaf"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 14,
+    "q": "Which sentence reveals character through an action?",
+    "opts": [
+      "Mina was careful",
+      "Mina counted the tickets twice before opening the gate",
+      "Mina was diligent",
+      "Mina was conscientious"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 14,
+    "q": "A character shares his last slice with a stranger. Which trait does the example support?",
+    "opts": [
+      "Impatience",
+      "Generosity",
+      "Vanity",
+      "Indifference"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 14,
+    "q": "Which detail best illustrates a claim that someone is impatient?",
+    "opts": [
+      "She tapped the counter and interrupted the clerk",
+      "She wore a green coat",
+      "She travelled by bus",
+      "She knew the clerk's name"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 14,
+    "q": "“The knife flashed like a mirror.” What two things does the comparison connect?",
+    "opts": [
+      "A cook and a knife",
+      "A mirror and a loaf",
+      "Light and the cook",
+      "The knife and a mirror"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 14,
+    "q": "Which phrase introduces a concrete illustration of a general claim?",
+    "opts": [
+      "On the contrary",
+      "As a result",
+      "Even so",
+      "For instance"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 14,
+    "q": "A narrator calls a person stern. Which additional detail most strongly supports that judgment?",
+    "opts": [
+      "He lived on the same street",
+      "He owned a small table",
+      "He enforced every rule without exception",
+      "He bought bread each morning"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 15,
+    "q": "A table gives deaths per 100,000 people. What does a cell containing 12 represent?",
+    "opts": [
+      "12 deaths per 100,000 people",
+      "12 percent of all deaths",
+      "12 deaths in the whole country",
+      "12 people in the age group"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 15,
+    "q": "A rate falls from 80 to 40 per 100,000. What is the relative decrease?",
+    "opts": [
+      "50 percent",
+      "40 percent",
+      "80 percent",
+      "100 percent"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 15,
+    "q": "In a table with years across the top and causes down the side, where do you find the 1970 rate for pneumonia?",
+    "opts": [
+      "The total row for every year",
+      "The column heading alone",
+      "The pneumonia label alone",
+      "The pneumonia row and 1970 column"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 15,
+    "q": "A rate rises from 4 to 10 per 100,000. The later rate is how many times the earlier one?",
+    "opts": [
+      "0.4",
+      "6",
+      "2.5",
+      "14"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 15,
+    "q": "A report displays 0.0 after rounding a rate to one decimal place. What can you conclude?",
+    "opts": [
+      "The cause has disappeared forever",
+      "The population was empty",
+      "The rate rounds to zero at that precision",
+      "The underlying count had to be zero"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 15,
+    "q": "Two towns report 20 deaths each but have different populations. What should be compared to assess frequency fairly?",
+    "opts": [
+      "Town names",
+      "Rates using the same population unit",
+      "Only the number 20",
+      "The lengths of the reports"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 15,
+    "q": "A series lists 8, 12 and 9 in three successive years. Which description is accurate?",
+    "opts": [
+      "It rose and then fell",
+      "It fell each year",
+      "It stayed constant",
+      "It doubled each year"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 16,
+    "q": "“This old house still brings back our happiest evenings.” What tone does this convey?",
+    "opts": [
+      "Hostile",
+      "Clinical",
+      "Indifferent",
+      "Sentimental"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 16,
+    "q": "“The roof leaks, but a few repairs will make this a lovely home.” What is the tone?",
+    "opts": [
+      "Bitter",
+      "Dismissive",
+      "Optimistic",
+      "Fearful"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 16,
+    "q": "“After ten years of promises, they still leave us under a leaking roof.” Which attitude is most apparent?",
+    "opts": [
+      "Gratitude",
+      "Resentment",
+      "Amusement",
+      "Admiration"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 16,
+    "q": "Which statement supplies evidence for the claim that a later bus is needed?",
+    "opts": [
+      "The bus should simply run later",
+      "A survey found 75 evening students finish after the last bus",
+      "Later buses are obviously best",
+      "Everyone ought to agree"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 16,
+    "q": "“Extend library hours because evening classes end at eight.” What is the conclusion?",
+    "opts": [
+      "Library hours should be extended",
+      "Evening classes end at eight",
+      "The library is open all night",
+      "Classes should end earlier"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 16,
+    "q": "Which wording makes a report about a small house sound affectionate?",
+    "opts": [
+      "That cramped box",
+      "The undersized structure",
+      "That miserable hut",
+      "Our cosy little home"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 16,
+    "q": "Which question evaluates the strength of a reason in an argument?",
+    "opts": [
+      "Does the writer use a long sentence?",
+      "Is the title short?",
+      "Does the paragraph end with a noun?",
+      "Does the evidence actually support the conclusion?"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 17,
+    "q": "“The list of required readings ___ on the desk.”",
+    "opts": [
+      "are",
+      "is",
+      "have",
+      "were"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 17,
+    "q": "“The exam encourages students ___ revise regularly.”",
+    "opts": [
+      "to",
+      "by",
+      "from",
+      "of"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 17,
+    "q": "“The tutor distributed a syllabus. ___ document described the assignments.”",
+    "opts": [
+      "The",
+      "An",
+      "Several",
+      "Many"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 17,
+    "q": "“Some students revised widely, ___ others studied only the sample test.”",
+    "opts": [
+      "because of",
+      "despite",
+      "during",
+      "whereas"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 17,
+    "q": "“Neither the exercises nor the final essay ___ optional.”",
+    "opts": [
+      "are",
+      "have",
+      "is",
+      "be"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 17,
+    "q": "“The teacher gave students a choice so that ___ could explore their own interests.”",
+    "opts": [
+      "she",
+      "it",
+      "they",
+      "he"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 17,
+    "q": "“Last term the class ___ a passage each week.”",
+    "opts": [
+      "analyses",
+      "analysed",
+      "will analyse",
+      "has been analysing since"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 18,
+    "q": "Which task calls for scanning the memory passage?",
+    "opts": [
+      "Identifying its general subject",
+      "Predicting its overall organization",
+      "Summarizing all paragraphs",
+      "Finding how many bits make one byte"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 18,
+    "q": "What is the best first step when skimming an article on storage?",
+    "opts": [
+      "Calculate every conversion",
+      "Copy every definition",
+      "Check every reference alphabetically",
+      "Read its title, headings and topic sentences"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 18,
+    "q": "The passage defines one K as 1,024 bytes. How many bytes does 2K represent in that passage?",
+    "opts": [
+      "1,026",
+      "512",
+      "2,048",
+      "16"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 18,
+    "q": "“Random access and speed are required. The former allows direct retrieval.” What does “the former” identify?",
+    "opts": [
+      "Speed",
+      "Random access",
+      "Retrieval time",
+      "Storage capacity"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 18,
+    "q": "Which search term would locate an explanation of the relationship between primary memory and the processor?",
+    "opts": [
+      "Printer",
+      "CPU",
+      "Monitor",
+      "Keyboard"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 18,
+    "q": "“Data are temporarily available for processing.” Which word suggests limited duration?",
+    "opts": [
+      "Temporarily",
+      "Available",
+      "Processing",
+      "Data"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 18,
+    "q": "A reader needs the overall difference between primary and secondary storage before a discussion. What should the reader do first?",
+    "opts": [
+      "Memorize every number",
+      "Scan for the word byte only",
+      "Read the glossary in reverse",
+      "Skim the sections on both types"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 19,
+    "q": "Which statement covers a passage comparing core, semiconductor and bubble memory?",
+    "opts": [
+      "Core memory alone is described",
+      "All memory uses bubbles",
+      "Several kinds of memory have distinct characteristics",
+      "All computers have identical capacity"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 19,
+    "q": "“The cells are arranged in rows.” What language function does this sentence perform?",
+    "opts": [
+      "Defining a cause",
+      "Describing an arrangement",
+      "Giving an instruction",
+      "Making a prediction"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 19,
+    "q": "“Unlike core memory, this device uses chips.” What is the writer doing?",
+    "opts": [
+      "Contrasting two technologies",
+      "Listing steps in assembly",
+      "Explaining a word origin",
+      "Giving a time estimate"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 19,
+    "q": "Which sentence provides an example of a category?",
+    "opts": [
+      "Core memory is one kind of computer memory",
+      "Information must be stored",
+      "The unit is small",
+      "Memory is needed"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 19,
+    "q": "Which term should you scan for to locate discussion of a specific magnetic storage technology named in Lesson 19?",
+    "opts": [
+      "Screen resolution",
+      "Printing speed",
+      "Keyboard layout",
+      "Bubble memory"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 19,
+    "q": "“Information must be retained so that it can be processed.” What does “so that” introduce?",
+    "opts": [
+      "Contrast",
+      "Chronology",
+      "Purpose",
+      "An example"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 19,
+    "q": "“Memory, or storage for information, is essential.” What does the phrase between commas do?",
+    "opts": [
+      "Places events in order",
+      "Reports an objection",
+      "Explains the term memory",
+      "Specifies a quantity"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 20,
+    "q": "According to the problem-solving passage, what should a programmer do before designing an algorithm?",
+    "opts": [
+      "Define the problem",
+      "Enter test data",
+      "Translate code",
+      "Print results"
+    ],
+    "a": 0
+  },
+  {
+    "lesson": 20,
+    "q": "Which option best describes an algorithm?",
+    "opts": [
+      "A fault found during testing",
+      "A device for storing results",
+      "A single item of input",
+      "An ordered set of steps to solve a problem"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 20,
+    "q": "After an algorithm is designed, what does translating it into a program produce?",
+    "opts": [
+      "A new problem statement",
+      "A list of users",
+      "A repair log",
+      "Instructions in a programming language"
+    ],
+    "a": 3
+  },
+  {
+    "lesson": 20,
+    "q": "Which grouping consistently classifies devices by their role?",
+    "opts": [
+      "Input, expensive and portable devices",
+      "Old, output and red devices",
+      "Input, output and storage devices",
+      "Large, new and storage devices"
+    ],
+    "a": 2
+  },
+  {
+    "lesson": 20,
+    "q": "“A typing mistake resulted in the wrong total.” What is the effect?",
+    "opts": [
+      "The typing mistake",
+      "The wrong total",
+      "The act of entering data in general",
+      "The choice of keyboard"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 20,
+    "q": "“The program stopped owing to a missing file.” Which phrase introduces the cause?",
+    "opts": [
+      "The program",
+      "Owing to",
+      "Stopped",
+      "A file alone"
+    ],
+    "a": 1
+  },
+  {
+    "lesson": 20,
+    "q": "Which revision preserves the relationship in “The test failed because a value was missing”?",
+    "opts": [
+      "A missing value caused the test to fail",
+      "Test failure caused the value to disappear",
+      "The test passed despite the missing value",
+      "The value was added after a successful test"
+    ],
+    "a": 0
+  }
+]

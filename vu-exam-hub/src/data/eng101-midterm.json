@@ -11,105 +11,105 @@
           {
             "id": "eng101-l1",
             "num": 1,
-            "title": "Lesson 1: Reading and Dictionary",
-            "sourcePage": 5,
-            "sourceLabel": "Handout pp. 4–11 (PDF pp. 5–12)",
+            "title": "Lesson 1: Dictionary skills: spelling, meaning and usage",
+            "sourceUrl": "/handouts/eng101/lesson01.pdf",
+            "sourceLabel": "Lesson 1 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Use the whole dictionary entry",
-                "text": "A dictionary gives spelling, pronunciation, part of speech, meaning, origin and usage. Read the pronunciation key and labels rather than looking only at the first definition."
+                "heading": "Compare entries",
+                "text": "Look up theatre and catalogue and record their alternative spellings, theater and catalog. Check any regional labels in your dictionary. For fast and set, count the numbered senses under each part of speech separately. The total depends on the dictionary you use."
               },
               {
-                "heading": "Choose meaning from context",
-                "text": "In “play a match”, play is a verb about a game; in “watch a play”, it is a noun meaning a dramatic work. Read the surrounding sentence, identify the part of speech, then choose the matching dictionary sense."
+                "heading": "Choose the sense of play",
+                "text": "Amna plays the sitar, so play describes performing music. A play produced by an arts club is a dramatic work. In a play on words, look for two meanings or two similar sounds. Weak and week sound alike but have different meanings."
               },
               {
-                "heading": "Labels and related words",
-                "text": "Br/Am distinguish British and American usage; formal, informal, slang and obsolete restrict where a word fits. Synonyms have similar meanings; antonyms have opposite meanings. Revise the handout exercises on dictionary order, labels and word senses."
+                "heading": "Look up the whole expression",
+                "text": "A speaker who holds forth talks at length. Someone who is hard up has little money. Look up these phrases as units, then check the usage labels on expressions such as guys and cool. In the foreign-phrase exercise, distinguish e.g. (for example), et al. (and others) and per se (in itself)."
               }
             ]
           },
           {
             "id": "eng101-l2",
             "num": 2,
-            "title": "Lesson 2: Pronunciation",
-            "sourcePage": 13,
-            "sourceLabel": "Handout pp. 12–15 (PDF pp. 13–16)",
+            "title": "Lesson 2: Pronunciation: sound symbols and word stress",
+            "sourceUrl": "/handouts/eng101/lesson02.pdf",
+            "sourceLabel": "Lesson 2 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Read sounds, not just letters",
-                "text": "English spelling does not map consistently to sounds: ch sounds different in chorus and church. Dictionary phonemic symbols inside / / identify sounds. Use the handout sound chart and video lecture to practise aloud."
+                "heading": "Read the sound between slashes",
+                "text": "The ch in chorus represents /k/, in church it represents /tʃ/, and in machine it represents /ʃ/. The same /ʃ/ also occurs in ration. Consult the dictionary transcription when spelling leaves the sound uncertain."
               },
               {
-                "heading": "Vowels and consonants",
-                "text": "The pronunciation model taught in this handout has 7 short vowels, 5 long vowels and 8 diphthongs: 20 vowel phonemes, alongside 24 consonant phonemes. A diphthong glides between two vowel sounds. These counts describe the course model, not every English accent."
+                "heading": "Use the lesson’s sound chart",
+                "text": "The pronunciation model in the PDF groups its 20 vowel sounds into seven short vowels, five long vowels and eight diphthongs. The length mark /ː/ identifies a long vowel. A diphthong glides from one vowel quality to another within one syllable. The chart also identifies 24 consonant sounds."
               },
               {
-                "heading": "Word stress changes meaning",
-                "text": "Stress gives extra prominence to a syllable. PREsent is a noun or adjective; preSENT is a verb. Learn stress together with spelling and meaning. Do not assume identical spellings always have identical pronunciation."
+                "heading": "Hear the stressed syllable",
+                "text": "Say MO-ther, ho-TEL and ba-NA-na aloud. Stress can also distinguish grammatical roles. A RE-bel is a person, while to re-BEL is an action. Read the dictionary stress mark together with the part-of-speech label."
               }
             ]
           },
           {
             "id": "eng101-l3",
             "num": 3,
-            "title": "Lesson 3: Reading for Main Idea",
-            "sourcePage": 17,
-            "sourceLabel": "Handout pp. 16–19 (PDF pp. 17–20)",
+            "title": "Lesson 3: Topic sentences and supporting details",
+            "sourceUrl": "/handouts/eng101/lesson03.pdf",
+            "sourceLabel": "Lesson 3 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Topic versus main idea",
-                "text": "The topic is the subject, often a short phrase. The main idea is the writer’s central statement about that subject. “Libraries” is a topic; “Libraries support independent learning” is a main idea."
+                "heading": "Find the subject and the claim",
+                "text": "The opening passage introduces newly discovered plants, then explains why scientists need to name and classify them. Plants is the broad subject. The need for consistent identification explains why the author brings in growers, foresters and other specialists."
               },
               {
-                "heading": "Find supporting details",
-                "text": "Examples, reasons and facts explain the main idea. Ask what all sentences have in common. An option naming one example is usually too narrow; an option making a much larger claim is too broad."
+                "heading": "Read for meaning",
+                "text": "In the lesson’s listening example, a listener attends to a speaker, reviews the message and evaluates it. Trace what those actions have in common. Each contributes to understanding a message, so a summary about just one action would be too narrow."
               },
               {
-                "heading": "Try it",
-                "text": "“The library lends books, provides computers and offers quiet rooms. These services help students study.” Topic: library services. Main idea: the library helps students study through several services. Computers are one supporting detail."
+                "heading": "Test each detail against the topic sentence",
+                "text": "In the anxiety exercise, a racing heart and a feeling of powerlessness both illustrate responses to anxiety. A definition of fear shifts the subject. Apply the same test to the exercises about infant speech and the causes of famine."
               }
             ]
           },
           {
             "id": "eng101-l4",
             "num": 4,
-            "title": "Lesson 4: Reading: Topic, Main Idea",
-            "sourcePage": 21,
-            "sourceLabel": "Handout pp. 20–24 (PDF pp. 21–25)",
+            "title": "Lesson 4: What is a computer? Reading for the main idea",
+            "sourceUrl": "/handouts/eng101/lesson04.pdf",
+            "sourceLabel": "Lesson 4 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Read twice with a purpose",
-                "text": "Read the whole passage for its general message first. Then pause after each paragraph and identify its topic, central point and supporting details. Avoid stopping at every unfamiliar word on the first pass."
+                "heading": "Follow the process",
+                "text": "The opening explains how switches with two possible states can represent information. Later paragraphs move from the hardware to its purpose. The machine accepts data and instructions, processes them and communicates results."
               },
               {
-                "heading": "Match the scope of the answer",
-                "text": "The computer passage illustrates how paragraphs develop different aspects of one subject. A main-idea answer must cover the passage, not merely repeat an interesting sentence from one paragraph."
+                "heading": "Distinguish operations",
+                "text": "Adding numbers is an arithmetic operation. Comparing two values to decide whether one is greater is a logical operation. A computer can carry out either one rapidly when the necessary instructions and data are available."
               },
               {
-                "heading": "Example and common trap",
-                "text": "“A computer accepts input, processes instructions and produces output.” The overall idea is information processing. “It accepts input” is true but incomplete. A true option is not necessarily the best main-idea answer."
+                "heading": "Choose a statement that covers the passage",
+                "text": "Speed explains why people use computers, but the passage also discusses storage, input and output. For the true-or-false exercise, test broad claims such as “any decision” against the limited comparisons the passage actually describes."
               }
             ]
           },
           {
             "id": "eng101-l5",
             "num": 5,
-            "title": "Lesson 5: References and Connectives",
-            "sourcePage": 26,
-            "sourceLabel": "Handout pp. 25–29 (PDF pp. 26–30)",
+            "title": "Lesson 5: Reference words and connectives",
+            "sourceUrl": "/handouts/eng101/lesson05.pdf",
+            "sourceLabel": "Lesson 5 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Track reference words",
-                "text": "Pronouns and substitutes such as it, they, this, one and the same avoid repetition. Find the word or idea they refer to and substitute it back into the sentence. Check both grammar and meaning."
+                "heading": "Identify the relationship",
+                "text": "Therefore and hence introduce a result. However and although introduce contrast. Likewise signals similarity, while for instance introduces an example. In “The cable broke, so the terminal stopped,” the second event follows from the first."
               },
               {
-                "heading": "Recognize the relationship",
-                "text": "However and but mark contrast; therefore and consequently mark result; because gives a reason; similarly shows comparison; moreover adds information; for instance introduces an example."
+                "heading": "Recover the referent",
+                "text": "For it, they or which, reread the surrounding clause and substitute the proposed noun. In a sentence about a machine that can make decisions, the machine is the decision maker. Check both the number of the noun and whether it makes sense with the verb."
               },
               {
-                "heading": "Former and latter",
-                "text": "In “Hardware and software work together; the former is physical”, former means the first item, hardware. Latter means the second item, software. A nearby noun is not automatically the correct reference."
+                "heading": "Apply the clues to computer history",
+                "text": "The worksheet also asks you to put calculating devices in sequence and match terms with descriptions. An abacus uses beads for counting, while a slide rule is associated with multiplication and division. Use the time expressions and reference words to keep the devices distinct."
               }
             ]
           }
@@ -123,105 +123,105 @@
           {
             "id": "eng101-l6",
             "num": 6,
-            "title": "Lesson 6: Reading Skills",
-            "sourcePage": 31,
-            "sourceLabel": "Handout pp. 30–35 (PDF pp. 31–36)",
+            "title": "Lesson 6: History of computers: reading for evidence",
+            "sourceUrl": "/handouts/eng101/lesson06.pdf",
+            "sourceLabel": "Lesson 6 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Use context before checking",
-                "text": "The history-of-computers passage practises main ideas, details, vocabulary and references together. Infer an unfamiliar word from nearby explanation, then confirm it in a dictionary after reading."
+                "heading": "Trace the central development",
+                "text": "The exercises follow changes from early counting aids to mechanical calculation and electronic circuits. A summary about the development of computers covers the sequence. A prediction about a future machine covers just one part."
               },
               {
-                "heading": "Follow chronological order",
-                "text": "Dates, before, later and then help arrange developments. For historical passages, build a short event sequence and answer from the passage rather than replacing its content with outside knowledge."
+                "heading": "Reconstruct the timeline",
+                "text": "Match the abacus to counting, Henry Briggs to logarithm tables and Charles Babbage to the Analytical Engine. Then place vacuum tubes, transistors and chips in the sequence described. Check each entry against the time-and-event table."
               },
               {
-                "heading": "Separate evidence from assumption",
-                "text": "For a stated/not-stated question, locate evidence. A plausible claim can still be not stated. For true/false questions, look for agreement or contradiction in the actual wording."
+                "heading": "Correct a claim with evidence",
+                "text": "A statement can name the right devices but reverse their order. The worksheet says transistors replaced vacuum tubes. Reversing the two changes the meaning. For vocabulary and reference questions, return to the indicated paragraph before choosing a synonym, antonym or antecedent."
               }
             ]
           },
           {
             "id": "eng101-l7",
             "num": 7,
-            "title": "Lesson 7: Reading and Vocabulary: Word Formation",
-            "sourcePage": 37,
-            "sourceLabel": "Handout pp. 36–42 (PDF pp. 37–43)",
+            "title": "Lesson 7: Word formation: stems and suffixes",
+            "sourceUrl": "/handouts/eng101/lesson07.pdf",
+            "sourceLabel": "Lesson 7 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Break words into parts",
-                "text": "A stem carries the basic meaning. A prefix comes before it; a suffix comes after it. Prefixes and suffixes are both affixes. In reusable, re- comes before use and -able comes after it."
+                "heading": "Build a family around act",
+                "text": "React adds a prefix, action adds a suffix, and reaction adds both to act. In actively, first identify active and then the adverb ending -ly. Breaking a long word into stages helps explain both its meaning and its role in a sentence."
               },
               {
-                "heading": "Meaning and grammatical role",
-                "text": "A prefix often changes meaning: re- can mean again. A suffix often changes word class: -able forms adjectives, while -tion commonly forms nouns. Confirm the full word in context because these are patterns, not absolute rules."
+                "heading": "Recognize the job of a suffix",
+                "text": "The ending in typist names a person. The ending in cleanliness names a condition. In comparable, -able expresses a capability. Compare electrical, an adjective, with electrically, an adverb that describes how something operates."
               },
               {
-                "heading": "Build word families",
-                "text": "Practise calculate/calculation/calculable, depend/dependence/dependable and technology/technological. In “a reliable machine”, the slot before machine needs an adjective; in “works reliably”, the adverb describes works."
+                "heading": "Fit the form to the sentence",
+                "text": "A computer can calculate, performs calculations and may produce a calculable result. After can, choose the base verb. After an article, look for a noun or a noun with a modifier. Apply those checks to the communication, dependence and technology families in the exercises."
               }
             ]
           },
           {
             "id": "eng101-l8",
             "num": 8,
-            "title": "Lesson 8: Word Formation: Prefixes",
-            "sourcePage": 44,
-            "sourceLabel": "Handout pp. 43–50 (PDF pp. 44–51)",
+            "title": "Lesson 8: Prefixes, synonyms and shades of meaning",
+            "sourceUrl": "/handouts/eng101/lesson08.pdf",
+            "sourceLabel": "Lesson 8 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Decode familiar prefixes",
-                "text": "un-, non-, dis-, in-, im- and il- can express negation. re- often means again, pre- before and post- after. Identify the stem before guessing the meaning of an unfamiliar word."
+                "heading": "Interpret a prefix in context",
+                "text": "Reorganize means organize again, and overheat means become too hot. In illimitability, start with limit and work outward to the idea of being without limits. Substitute that meaning into the sentence about the dictator’s power."
               },
               {
-                "heading": "Check the whole meaning",
-                "text": "Unhappy means not happy; rewrite means write again. Do not assume every opening letter sequence is a prefix. Context is still the final check."
+                "heading": "Read prefixes of size and number",
+                "text": "Semi- can mean half, as in semicircle. Equi- indicates equality in equidistant. Mono-, bi- and tri- indicate one, two and three. Use the base word to decide what is being counted or compared."
               },
               {
-                "heading": "Learn vocabulary in pairs",
-                "text": "Synonyms have similar meanings and antonyms have opposite meanings in the relevant context. The lesson’s vocabulary includes lucid (clear), irate (angry), intrepid (fearless) and impoverished (poor). Put each word into your own sentence."
+                "heading": "Choose a synonym for the intended sense",
+                "text": "An apt remark can be an appropriate remark. Someone apt to laugh is likely to laugh, so appropriate would change the meaning there. Blame assigns responsibility, while denounce expresses strong public disapproval. For an antonym, identify the sense first and then look for its opposite."
               }
             ]
           },
           {
             "id": "eng101-l9",
             "num": 9,
-            "title": "Lesson 9: Description and Locating Information",
-            "sourcePage": 52,
-            "sourceLabel": "Handout pp. 51–58 (PDF pp. 52–59)",
+            "title": "Lesson 9: Processing data: description and word families",
+            "sourceUrl": "/handouts/eng101/lesson09.pdf",
+            "sourceLabel": "Lesson 9 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Scan, locate, verify",
-                "text": "Read the question, identify distinctive words or their synonyms, locate the relevant paragraph, then read around the match. Finding one shared word is not enough to prove an answer."
+                "heading": "Follow data through a system",
+                "text": "The passage calls the prepared information data. Calculating, adding information and comparing values are forms of processing. Follow the description from instructions and data entering the machine to a result being produced or stored."
               },
               {
-                "heading": "Understand descriptive passages",
-                "text": "Descriptions explain what something is, its parts and its functions. The handout uses input, processing and output to describe computers; identify the role each part plays in the passage."
+                "heading": "Locate evidence in the description",
+                "text": "The exercises ask about characteristics shared by computers, equipment and the retention of data. Locate the paragraph about each function. Hardware names the physical equipment, while the instructions specify what the equipment does."
               },
               {
-                "heading": "Make a paragraph map",
-                "text": "Write a two- or three-word label for each paragraph, such as common characteristics or storage devices. Use this map to find information quickly. Recheck pronouns and qualifiers in the target sentence."
+                "heading": "Use word forms precisely",
+                "text": "A manufacturer may offer different machines. A buyer sees a difference and can differentiate between models. Apply the same test to reliable and reliably. A machine is reliable, while reliably describes how it performs an operation."
               }
             ]
           },
           {
             "id": "eng101-l10",
             "num": 10,
-            "title": "Lesson 10: Reading: Word Forms",
-            "sourcePage": 60,
-            "sourceLabel": "Handout pp. 59–65 (PDF pp. 60–66)",
+            "title": "Lesson 10: Mainframes: comparisons and word forms",
+            "sourceUrl": "/handouts/eng101/lesson10.pdf",
+            "sourceLabel": "Lesson 10 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Use grammar to choose a word",
-                "text": "A word family can contain nouns, verbs, adjectives and adverbs. Identify the missing word’s job before choosing: “the operation” needs a noun, “they operate” a verb and “operational equipment” an adjective."
+                "heading": "Compare digital and analog descriptions",
+                "text": "The writer compares digital calculation to a cash register working in steps and analog calculation to a speedometer tracking a changing quantity. A hybrid combines features of both. Use the analogies to explain the distinction in your own words."
               },
               {
-                "heading": "Read comparisons accurately",
-                "text": "The mainframe passage compares types and functions. Contrast signals such as whereas organize differences. Avoid treating one comparison as the entire main idea."
+                "heading": "Read contrast and reference together",
+                "text": "Whereas introduces the comparison between a smaller machine taking several steps and a larger one using a single instruction. Both types later refers to digital and analog machines. Recover the two nouns before answering a reference question."
               },
               {
-                "heading": "Try a word family",
-                "text": "“The system processes data.” Process is a verb. “Data processing is useful.” Processing names an activity. “The processor is fast.” Processor names a device. Suffixes help, but the sentence determines the role."
+                "heading": "Separate an example from the main idea",
+                "text": "The passage covers processing capacity, machine types and the physical requirements of an installation. A statement about hybrids alone misses much of that scope. In the vocabulary work, distinguish the action of processing from a processor that performs it."
               }
             ]
           }
@@ -235,105 +235,105 @@
           {
             "id": "eng101-l11",
             "num": 11,
-            "title": "Lesson 11: Understanding Reading",
-            "sourcePage": 67,
-            "sourceLabel": "Handout pp. 66–72 (PDF pp. 67–73)",
+            "title": "Lesson 11: Reading speed, rhetoric and inference",
+            "sourceUrl": "/handouts/eng101/lesson11.pdf",
+            "sourceLabel": "Lesson 11 worksheet (PDF)",
             "pts": [
               {
+                "heading": "Recognize vocalization",
+                "text": "The lesson uses vocalization for forming the sound of each word while reading. Practise reading a short passage silently, then explain its main claim from memory. That checks whether you understood what you read at the faster pace."
+              },
+              {
                 "heading": "Ask why, what and how",
-                "text": "Why identifies the writer’s purpose. What identifies the message and major points. How identifies the organization and techniques used to communicate them."
+                "text": "Why did the writer produce this text? What central statement and subpoints does it make? How are the supporting parts arranged? These questions connect the writer’s purpose to the way the passage is organized."
               },
               {
-                "heading": "Purpose and tone differ",
-                "text": "Common purposes are to inform, persuade and entertain. Tone is the writer’s attitude, such as serious, amused or critical. A persuasive passage can use facts; facts alone do not make its main purpose informative."
-              },
-              {
-                "heading": "Read in meaningful groups",
-                "text": "The handout encourages silent, purposeful reading rather than forming every word with the lips. Adjust speed to difficulty and pause to check comprehension; speed without understanding is not the goal."
+                "heading": "Infer only as far as the clue allows",
+                "text": "Sohail regularly sits in the last row. That choice suggests a seating preference. It gives little evidence about his eyesight, his preparation or his feelings about the course. State the observed action before choosing an explanation."
               }
             ]
           },
           {
             "id": "eng101-l12",
             "num": 12,
-            "title": "Lesson 12: Making Inferences",
-            "sourcePage": 74,
-            "sourceLabel": "Handout pp. 73–79 (PDF pp. 74–80)",
+            "title": "Lesson 12: Inferences, observations and time clues",
+            "sourceUrl": "/handouts/eng101/lesson12.pdf",
+            "sourceLabel": "Lesson 12 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Read between the lines",
-                "text": "The writer implies; the reader infers. An inference is a reasoned conclusion drawn from clues, even when it is not directly stated. It must fit the evidence."
+                "heading": "Distinguish evidence from a possible story",
+                "text": "Officers walking in a school hallway establish that officers are present. A dog cringing when someone reaches toward it suggests fear. Neither observation tells you the precise event that caused it. Choose the conclusion with the fewest unsupported assumptions."
               },
               {
-                "heading": "Prefer the smallest supported conclusion",
-                "text": "“Sara took an umbrella after hearing thunder” suggests she expected rain. It does not prove a storm lasted all day. Avoid adding details that the text cannot support."
+                "heading": "Read an attitude from several clues",
+                "text": "In the exercise about an upset man, his behaviour can support the inference that he is in a bad mood. Losing a job or quarrelling with a particular person would require more evidence. Apply that same standard to the picture and passage exercises."
               },
               {
-                "heading": "Inference is not certainty",
-                "text": "More evidence strengthens an inference, but another explanation may still exist. Eliminate options that contradict the passage or require several unsupported assumptions."
+                "heading": "Check what kind of claim you are reading",
+                "text": "The later exercises move from observation to judgments and chronology. Ask whether a claim can be checked or expresses a personal evaluation. In the computing-history paragraph, before, during and since then locate events relative to a reference time."
               }
             ]
           },
           {
             "id": "eng101-l13",
             "num": 13,
-            "title": "Lesson 13: Assessing the Text",
-            "sourcePage": 81,
-            "sourceLabel": "Handout pp. 80–85 (PDF pp. 81–86)",
+            "title": "Lesson 13: Assessing texts: fact, opinion and time sequence",
+            "sourceUrl": "/handouts/eng101/lesson13.pdf",
+            "sourceLabel": "Lesson 13 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Fact versus opinion",
-                "text": "A factual claim can be checked using objective evidence. An opinion expresses a judgment, belief or preference. “The hall has 200 seats” is testable; “It is the loveliest hall” depends on judgment."
+                "heading": "Test whether a claim can be checked",
+                "text": "Rainfall can be observed. Calling the weather bad adds a judgment that depends on the speaker’s purpose. Even a checkable claim can turn out to be inaccurate when evidence is examined."
               },
               {
-                "heading": "Look for value judgments",
-                "text": "Words such as best, beautiful and should may signal opinion. Do not classify solely by one word: ask whether the actual claim can be objectively verified. A confident tone does not turn opinion into fact."
+                "heading": "Recognize opinions presented as facts",
+                "text": "Calling Edgar Allan Poe the greatest horror writer ranks him by a personal standard. A confident tone does not settle that ranking. Read each exercise sentence for words that evaluate, then identify what evidence could establish its factual details."
               },
               {
-                "heading": "Recognize time sequences",
-                "text": "Before, during, after, subsequently and finally explain order. Identify what comes first and what follows. Sequence alone does not prove that one event caused another."
+                "heading": "Order events around a reference time",
+                "text": "Before places an event earlier, meanwhile signals overlap and afterwards places an event later. In the computing passage, since then points back to a time already introduced. Identify that starting point before interpreting the developments that follow."
               }
             ]
           },
           {
             "id": "eng101-l14",
             "num": 14,
-            "title": "Lesson 14: Assessing Texts: Character and Examples",
-            "sourcePage": 87,
-            "sourceLabel": "Handout pp. 86–90 (PDF pp. 87–91)",
+            "title": "Lesson 14: Characterization and exemplification",
+            "sourceUrl": "/handouts/eng101/lesson14.pdf",
+            "sourceLabel": "Lesson 14 worksheet (PDF)",
             "pts": [
               {
-                "heading": "How writers reveal character",
-                "text": "Writers use actions, dialogue, direct description, comparisons and memorable details. “She returned the lost wallet without taking a reward” suggests honesty through action rather than a direct label."
+                "heading": "Read character through action",
+                "text": "In Great Expectations, Mrs Gargery trims the butter and divides the bread with a fixed series of forceful movements. The repeated precision suggests how firmly she controls this ordinary task. Support a character judgment with one movement that prompted it."
               },
               {
-                "heading": "Link interpretation to words",
-                "text": "When asked about a character, identify the action or description supporting your choice. One trait does not justify a whole invented biography."
+                "heading": "Listen to the speaker’s diction",
+                "text": "Jeeves uses elaborate, formal wording, then reduces it to a brief reply when his employer asks for clarification. Gradgrind’s repeated concern with facts and calculations gives him a different voice. The writing exercise asks for one telling detail for each character."
               },
               {
-                "heading": "Spot exemplification",
-                "text": "For example, for instance, such as and namely introduce illustrations or specifics. An example supports a broader statement; sometimes examples appear without an explicit marker."
+                "heading": "Connect an illustration to its general idea",
+                "text": "Addition and division illustrate arithmetic operations. The words such as introduce those examples. For instance may also follow an example, between commas. When there is no marker, ask which general point the particular case makes clearer."
               }
             ]
           },
           {
             "id": "eng101-l15",
             "num": 15,
-            "title": "Lesson 15: Interpreting Visual Data",
-            "sourcePage": 92,
-            "sourceLabel": "Handout pp. 91–101 (PDF pp. 92–102)",
+            "title": "Lesson 15: Reading tables, graphs and maps; making comparisons",
+            "sourceUrl": "/handouts/eng101/lesson15.pdf",
+            "sourceLabel": "Lesson 15 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Read the labels first",
-                "text": "Check a table or chart’s title, units, row and column headings, axis scales, legend and footnotes. A bar’s height is meaningful only in relation to the scale. Make comparisons using the same units."
+                "heading": "Read labels before drawing conclusions",
+                "text": "The death-rate exercise asks about changes across causes and years. Check the unit and the relevant row and column before interpreting a number as a percentage. For the language graph, identify which languages it includes before making a claim about all speakers."
               },
               {
-                "heading": "Extract and compare",
-                "text": "Suppose a table shows books borrowed: Monday 20, Tuesday 35, Wednesday 25. Tuesday is highest, the total is 80 and Tuesday exceeds Monday by 15. A rise from 20 to 35 is 75%, not 15%."
+                "heading": "Use a map as evidence",
+                "text": "The Japan exercise asks you to locate islands, bays and cities. Find Honshu, locate Mutsu Bay and use the compass directions to describe their relationship. Repeat the procedure with Nagasaki and Kyushu."
               },
               {
-                "heading": "Comparison language",
-                "text": "As…as expresses equality; more/less…than expresses inequality; highest or most expresses a superlative within a group. Revise the handout’s original tables and charts as well as these examples."
+                "heading": "Express comparisons accurately",
+                "text": "Use a comparative for a difference between two values and a superlative for an extreme within a group. Compare quickly, more quickly and most quickly. As much as signals equivalence. In the microcomputer passage, identify the feature being compared each time, such as price, capacity or portability."
               }
             ]
           }
@@ -347,105 +347,105 @@
           {
             "id": "eng101-l16",
             "num": 16,
-            "title": "Lesson 16: Evaluating Texts: Tone and Arguments",
-            "sourcePage": 103,
-            "sourceLabel": "Handout pp. 102–108 (PDF pp. 103–109)",
+            "title": "Lesson 16: Tone: the writer’s attitude",
+            "sourceUrl": "/handouts/eng101/lesson16.pdf",
+            "sourceLabel": "Lesson 16 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Identify tone from evidence",
-                "text": "Sentimental language expresses affection connected to memory; optimistic language expects a positive outcome; bitter language expresses resentment. Irony may contrast literal wording with intended meaning or expectation with outcome."
+                "heading": "Hold the subject constant",
+                "text": "Five speakers describe a shabby house. The one recalling a childhood home sounds sentimental. The speaker who accepts its faults sounds tolerant. Both see the same condition, but they attach different feelings to it."
               },
               {
-                "heading": "Separate point and support",
-                "text": "An argument makes a claim and supports it with reasons or evidence. Ask whether the support is relevant and sufficient. An emphatic statement is not itself proof."
+                "heading": "Use the wording as evidence",
+                "text": "The speaker who links the house to poor job prospects sounds bitter. The one expecting repairs sounds optimistic. The exaggerated plan involving rubbish bins creates humour. For each choice, point to the expectation, memory or exaggeration that supports it."
               },
               {
-                "heading": "Watch for faulty reasoning",
-                "text": "A hasty generalization uses too little evidence. False cause assumes causation without adequate grounds. A false comparison treats importantly different cases as equivalent. An either-or fallacy presents only two choices when more exist."
+                "heading": "Apply the tone word bank",
+                "text": "For the remaining passage exercise, distinguish a caring voice from an angry or critical one by asking what the speaker values or objects to. An objective account reports details with little emotional judgment. Optimistic and pessimistic voices differ in what outcome they expect."
               }
             ]
           },
           {
             "id": "eng101-l17",
             "num": 17,
-            "title": "Lesson 17: Cloze for Comprehension",
-            "sourcePage": 110,
-            "sourceLabel": "Handout pp. 109–114 (PDF pp. 110–115)",
+            "title": "Lesson 17: Cloze comprehension: restoring missing words",
+            "sourceUrl": "/handouts/eng101/lesson17.pdf",
+            "sourceLabel": "Lesson 17 worksheet (PDF)",
             "pts": [
               {
-                "heading": "What a cloze task tests",
-                "text": "A cloze passage removes words and asks you to restore meaning. Both grammatical words and vocabulary may be missing. The handout’s exercises usually require one word per blank."
+                "heading": "Use grammar and the argument",
+                "text": "In the examination passage, find the subject before filling the verb gap. The singular subject in “What has to be learnt” takes is before “strictly laid down.” Then reread the argument about prescribed reading to check that the sentence makes sense."
               },
               {
-                "heading": "Use the whole passage",
-                "text": "Read once for the overall meaning. Then inspect grammar, nearby collocations, references and logical connections. Read beyond the immediate sentence before choosing an answer."
+                "heading": "Use clues beyond the blank",
+                "text": "The circus letter uses selected deletions at uneven intervals. Last week establishes a past time for the trip, while a later reference to the red Mini helps identify whose car a pronoun refers to. Read ahead when the clue appears later."
               },
               {
-                "heading": "Check your completed text",
-                "text": "“Although the task was difficult, she completed it.” Although introduces contrast. “She succeeded because she practised.” Because introduces a reason. A word must fit both grammar and meaning; a grammatical word can still be wrong in context."
+                "heading": "Reconstruct a whole passage",
+                "text": "The exercises include a warming passage, the Oliver story and a description of a robot. In the robot passage, jobs done by people needs a participle, and such as introduces examples. Read the completed passage once more for tense, reference and continuity."
               }
             ]
           },
           {
             "id": "eng101-l18",
             "num": 18,
-            "title": "Lesson 18: Skimming and Scanning",
-            "sourcePage": 116,
-            "sourceLabel": "Handout pp. 115–121 (PDF pp. 116–122)",
+            "title": "Lesson 18: Primary and secondary memory: locating information",
+            "sourceUrl": "/handouts/eng101/lesson18.pdf",
+            "sourceLabel": "Lesson 18 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Choose the right reading speed",
-                "text": "Skimming gets the overall meaning quickly by using headings and key sentences. Scanning searches for a specific item such as a number, name or definition. Read closely after finding the relevant section."
+                "heading": "Preview the main contrast",
+                "text": "Primary memory holds programs and data for immediate processing by the CPU. The passage contrasts that role with keeping material in secondary storage. Skim for the two categories first, then scan for a term such as address or sequential access."
               },
               {
-                "heading": "Apply the techniques",
-                "text": "For the primary/secondary memory passage, skim for the two broad categories; scan for a particular storage example. Treat technical details as reading evidence from the historical passage."
+                "heading": "Interpret a definition or quantity",
+                "text": "An address identifies a storage location, while its contents are the information held there. In the passage’s units, one K is 1,024 bytes and one byte is eight bits. Keep the unit attached to the number when answering a capacity question."
               },
               {
-                "heading": "Watch stated versus unstated claims",
-                "text": "Do not turn “costlier” into “more important”. The handout contrasts sequential and random access: identify the exact comparison rather than bringing assumptions to the question."
+                "heading": "Find the function of a connective",
+                "text": "The worksheet asks you to pair an idea with its example marker and illustration. Memory sizes illustrate quantities of K. In addition to adds another property, and likewise signals similarity. Identify the ideas on both sides of each expression."
               }
             ]
           },
           {
             "id": "eng101-l19",
             "num": 19,
-            "title": "Lesson 19: Scanning and Language Functions",
-            "sourcePage": 123,
-            "sourceLabel": "Handout pp. 122–128 (PDF pp. 123–129)",
+            "title": "Lesson 19: Types of memory, time sequence and definitions",
+            "sourceUrl": "/handouts/eng101/lesson19.pdf",
+            "sourceLabel": "Lesson 19 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Recognize what language does",
-                "text": "A sentence may define, describe, exemplify, compare or classify. “Memory is storage for information” defines; “Memory includes several types” classifies. Meaning and structure reveal the function."
+                "heading": "Organize the memory comparison",
+                "text": "The questions distinguish core, semiconductor and bubble memory. A detail about the earliest type belongs under core memory. The main idea must cover all three. Use the features table to place each detail with the technology it describes."
               },
               {
-                "heading": "Use scanning with references",
-                "text": "The handout’s memory passage compares core, semiconductor and bubble memory. Locate each category, then connect pronouns and result markers to the correct idea."
+                "heading": "Follow references and time markers",
+                "text": "For an expression about where wires crossed, return to the description of the core. For each entry in the time-sequence exercise, identify the development and the wording that places it before or after another one."
               },
               {
-                "heading": "Match function to markers",
-                "text": "Is called often introduces a definition; consists of describes composition; such as gives examples; as a result signals a consequence. Read the complete sentence because a phrase’s role depends on context."
+                "heading": "Take a definition apart",
+                "text": "The definition of a core gives the term (core), its group (ferrite ring) and a distinguishing property (it can be magnetized or demagnetized). Apply that structure to the abacus definition. The group is a bead frame, and the rest explains how its beads are used."
               }
             ]
           },
           {
             "id": "eng101-l20",
             "num": 20,
-            "title": "Lesson 20: Classifying; Cause and Effect",
-            "sourcePage": 130,
-            "sourceLabel": "Handout pp. 129–136 (PDF pp. 130–137)",
+            "title": "Lesson 20: Problem solving, cause and effect, and classification",
+            "sourceUrl": "/handouts/eng101/lesson20.pdf",
+            "sourceLabel": "Lesson 20 worksheet (PDF)",
             "pts": [
               {
-                "heading": "Classification groups by a basis",
-                "text": "Classifying places items into categories using shared characteristics. Phrases include can be divided into, types of and falls into. Keep categories based on the same criterion."
+                "heading": "Trace the six steps",
+                "text": "Define the problem, design an algorithm, translate it into a program, enter the program, test it and finally run it with data. In the passage’s flowchart, arrows show the order of events. Branches and loops show alternative routes and repetition."
               },
               {
-                "heading": "Separate cause from effect",
-                "text": "The cause answers why; the effect answers what happened. “Because the cable failed, the connection stopped”: cable failure is the cause and the lost connection the effect. Result in points toward an effect; result from points toward a cause."
+                "heading": "Identify causes and results",
+                "text": "Entering the program makes its instructions available to the machine. Testing can reveal a bug in them. When a sentence uses because, look for the reason that follows. When it uses therefore, look for the conclusion drawn from the preceding steps."
               },
               {
-                "heading": "Follow a procedure",
-                "text": "The problem-solving passage starts with defining the problem, then constructing an algorithm, translating it into a program, entering and testing it, and finally running it with data. Focus on sequence, references and reasoning; its equipment examples reflect the historical handout."
+                "heading": "Turn a classification diagram into sentences",
+                "text": "Follow one branch at a time through the computer-system diagram. The control unit directs operations, while the arithmetic and logic unit calculates and compares. Internal storage belongs under primary memory. A printer belongs under output because it presents a result."
               }
             ]
           }
