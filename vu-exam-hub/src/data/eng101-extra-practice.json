@@ -8,7 +8,8 @@
       "Firmly attached",
       "Abstaining from food"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "The dye keeps its colour through washing, so “fast” describes resistance to fading."
   },
   {
     "lesson": 1,
@@ -19,7 +20,8 @@
       "cathedral",
       "catalogue"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "After “cat”, the “a” in “catalogue” comes before “e” and “h”."
   },
   {
     "lesson": 1,
@@ -30,7 +32,8 @@
       "theatre and theater",
       "loose and lose"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "“Theatre” is the usual British spelling and “theater” is the usual American spelling."
   },
   {
     "lesson": 1,
@@ -41,7 +44,8 @@
       "Etymology",
       "Usage example"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "An entry’s etymology traces the word back to its earlier forms and languages."
   },
   {
     "lesson": 1,
@@ -52,7 +56,8 @@
       "Solidify",
       "Fixed"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "The instruction tells you where to put the glass."
   },
   {
     "lesson": 1,
@@ -63,7 +68,8 @@
       "Regional label",
       "Stress mark"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "“Child” has the irregular plural “children” instead of the usual ending “-s”."
   },
   {
     "lesson": 1,
@@ -74,7 +80,8 @@
       "reply and respond",
       "begin and start"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "To expand is to grow larger, while to contract is to grow smaller."
   },
   {
     "lesson": 2,
@@ -85,7 +92,8 @@
       "kit",
       "city"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "The “ch” in “chorus” sounds like the /k/ in “kit”."
   },
   {
     "lesson": 2,
@@ -96,7 +104,8 @@
       "chemistry",
       "choral"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "Both “church” and “chip” begin with the sound /tʃ/."
   },
   {
     "lesson": 2,
@@ -107,7 +116,8 @@
       "chip",
       "zip"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "The “sh” in “ship” makes the same sound as the “ch” in “machine”."
   },
   {
     "lesson": 2,
@@ -118,7 +128,8 @@
       "Stress always falls on the last letter",
       "Long words have only short vowels"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "Transcription shows which sound to use when a spelling like “ch” has several pronunciations."
   },
   {
     "lesson": 2,
@@ -129,7 +140,8 @@
       "pin and pane",
       "pin and bin"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "Only the first sound changes from /p/ to /b/, leaving /ɪn/ unchanged."
   },
   {
     "lesson": 2,
@@ -140,7 +152,8 @@
       "tomb",
       "time"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "The vowel in “time” glides from /a/ towards /ɪ/ in one syllable."
   },
   {
     "lesson": 2,
@@ -151,7 +164,8 @@
       "Second",
       "Neither"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Here “record” is a verb, pronounced re-CORD."
   },
   {
     "lesson": 3,
@@ -162,7 +176,8 @@
       "The price of flowers",
       "Where plants get energy"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "The sentence explains why shared names help researchers identify plants."
   },
   {
     "lesson": 3,
@@ -173,7 +188,8 @@
       "Florists discover every new plant",
       "Plant names change each week"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "Each occupation gives another example of someone who needs accurate plant names."
   },
   {
     "lesson": 3,
@@ -184,7 +200,8 @@
       "Foresters measure tree height",
       "Taxonomists organize knowledge about plants"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "Both naming and grouping help scientists organize information about species."
   },
   {
     "lesson": 3,
@@ -195,7 +212,8 @@
       "When does the garden catalogue species?",
       "Which title covers the whole text?"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "“When” asks for the specific detail “each spring”."
   },
   {
     "lesson": 3,
@@ -206,7 +224,8 @@
       "One local name may refer to several species",
       "Some roots store starch"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "A name shared by several species makes it hard to tell which plant someone means."
   },
   {
     "lesson": 3,
@@ -217,7 +236,8 @@
       "Climate change",
       "Flower sales"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "Plant taxonomy covers both naming plants and classifying them into groups."
   },
   {
     "lesson": 3,
@@ -228,7 +248,8 @@
       "In the second example only",
       "In the title by necessity"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "The final statement connects the examples by identifying their common point."
   },
   {
     "lesson": 4,
@@ -239,7 +260,8 @@
       "How to store one digit",
       "How a computer processes input"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "The title covers all three stages from receiving data to producing results."
   },
   {
     "lesson": 4,
@@ -250,7 +272,8 @@
       "Complex",
       "Portable"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "“Intricate” describes something with many connected parts."
   },
   {
     "lesson": 4,
@@ -261,7 +284,8 @@
       "All switches change together",
       "Switches operate only once"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "“On” and “off” are the two states the passage lists."
   },
   {
     "lesson": 4,
@@ -272,7 +296,8 @@
       "A shopper scans a code",
       "A sensor reads a weight"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "The displayed total is a result the computer gives the user."
   },
   {
     "lesson": 4,
@@ -283,7 +308,8 @@
       "Instructions guide processing",
       "A command directs an action"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "“Computer instructions” names a subject without saying anything about it."
   },
   {
     "lesson": 4,
@@ -294,7 +320,8 @@
       "Actions",
       "Data"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "The instructions act on the data that entered the machine."
   },
   {
     "lesson": 4,
@@ -305,7 +332,8 @@
       "Storage requires comparison",
       "Computers can perform several operations on data"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "Storing, comparing and adding are three distinct ways to work with data."
   },
   {
     "lesson": 5,
@@ -316,7 +344,8 @@
       "The earlier event that caused the damage",
       "A contrasting view"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "The file failed to open as a result of the damage."
   },
   {
     "lesson": 5,
@@ -327,7 +356,8 @@
       "Therefore",
       "In addition"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "“By contrast” highlights the size difference between the two machines."
   },
   {
     "lesson": 5,
@@ -338,7 +368,8 @@
       "A time limit",
       "A condition"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "“Similarly” introduces another task that both programs can perform."
   },
   {
     "lesson": 5,
@@ -349,7 +380,8 @@
       "Opposing arguments",
       "Examples of inputs"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "Speech and images are specific examples of the broader category “inputs”."
   },
   {
     "lesson": 5,
@@ -360,7 +392,8 @@
       "The notes",
       "The students"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "The notes are what Rina stored and later printed."
   },
   {
     "lesson": 5,
@@ -371,7 +404,8 @@
       "The cable broke",
       "Failed because"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "The clause after “because” explains why the network failed."
   },
   {
     "lesson": 5,
@@ -382,7 +416,8 @@
       "Definition",
       "Sequence"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "“Although” signals that the server worked despite the heat."
   },
   {
     "lesson": 6,
@@ -393,7 +428,8 @@
       "Grouping by price",
       "Development over time"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "The sequence moves from an early counting method to modern machines."
   },
   {
     "lesson": 6,
@@ -404,7 +440,8 @@
       "The abacus had been used before",
       "New devices immediately displaced every abacus"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "Immediate replacement would rule out any continued use of the abacus."
   },
   {
     "lesson": 6,
@@ -415,7 +452,8 @@
       "Locate the sentences relevant to the claim",
       "Ignore qualifiers"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Finding the relevant lines lets you compare the claim with the writer’s words."
   },
   {
     "lesson": 6,
@@ -426,7 +464,8 @@
       "It existed in the past",
       "It had a name"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "Needing two people to carry it shows how awkward the device was to move."
   },
   {
     "lesson": 6,
@@ -437,7 +476,8 @@
       "Initially",
       "Beforehand"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "“Subsequently” means later in the sequence of events."
   },
   {
     "lesson": 6,
@@ -448,7 +488,8 @@
       "A part inside the first model",
       "A model used before it"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "“Its successor” points to the next model in the series."
   },
   {
     "lesson": 6,
@@ -459,7 +500,8 @@
       "Every device became more popular",
       "Certain devices continued to be popular"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "“Certain” keeps the original claim limited to some devices."
   },
   {
     "lesson": 7,
@@ -470,7 +512,8 @@
       "-ly",
       "-tion"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Adding “-ly” forms “actively”, which describes how an action happens."
   },
   {
     "lesson": 7,
@@ -481,7 +524,8 @@
       "inter",
       "en"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "Removing “re-”, “en-” or “inter-” leaves “act” in each word."
   },
   {
     "lesson": 7,
@@ -492,7 +536,8 @@
       "actively",
       "activate"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "The suffix “-or” identifies the person who acts."
   },
   {
     "lesson": 7,
@@ -503,7 +548,8 @@
       "a",
       "the"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "“Activation” names the event that took a minute."
   },
   {
     "lesson": 7,
@@ -514,7 +560,8 @@
       "active",
       "reactivation"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "“Reactivation” includes “re-” before “act” and the ending “-ation”."
   },
   {
     "lesson": 7,
@@ -525,7 +572,8 @@
       "Capable of being washed",
       "Without washing"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Adding “-able” to “wash” means the device can be washed."
   },
   {
     "lesson": 7,
@@ -536,7 +584,8 @@
       "independently",
       "dependence"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "“Independently” is an adverb describing how the circuits operate."
   },
   {
     "lesson": 8,
@@ -547,7 +596,8 @@
       "Twice",
       "Together"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "To misread something is to read it incorrectly."
   },
   {
     "lesson": 8,
@@ -558,7 +608,8 @@
       "outwrite",
       "rewrite"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "The prefix “re-” tells you to repeat the action of writing."
   },
   {
     "lesson": 8,
@@ -569,7 +620,8 @@
       "Half",
       "Two"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "The prefix “bi-” refers to the two languages a bilingual person uses."
   },
   {
     "lesson": 8,
@@ -580,7 +632,8 @@
       "Unbounded",
       "Brief"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Something without limits has no bounds."
   },
   {
     "lesson": 8,
@@ -591,7 +644,8 @@
       "Connect before an event",
       "Connect between groups"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "Adding “dis-” to “connect” reverses the action of joining things."
   },
   {
     "lesson": 8,
@@ -602,7 +656,8 @@
       "re-",
       "per-"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "“Pre-” means before, as in viewing something before its release."
   },
   {
     "lesson": 8,
@@ -613,7 +668,8 @@
       "rapid and quick",
       "untrue and false"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "The prefix “il-” reverses the meaning of “legal”."
   },
   {
     "lesson": 9,
@@ -624,7 +680,8 @@
       "Data",
       "Printed results"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "“Data” is the term for information supplied to a computer for processing."
   },
   {
     "lesson": 9,
@@ -635,7 +692,8 @@
       "Comparing two stored scores",
       "Reading a barcode into a form"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Comparing scores uses values already in memory to determine how they relate."
   },
   {
     "lesson": 9,
@@ -646,7 +704,8 @@
       "In proportion to",
       "For the purpose of"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "The shared features remain the same even when designs differ."
   },
   {
     "lesson": 9,
@@ -657,7 +716,8 @@
       "Storage capacity",
       "Input codes"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "Output devices deliver the computer’s results to the user."
   },
   {
     "lesson": 9,
@@ -668,7 +728,8 @@
       "When are results printed?",
       "How much does a circuit cost?"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "The phrase “through circuits” identifies the path the data take."
   },
   {
     "lesson": 9,
@@ -679,7 +740,8 @@
       "Understanding emotion",
       "Following instructions"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "The clerk’s written steps play the same role as computer instructions."
   },
   {
     "lesson": 9,
@@ -690,7 +752,8 @@
       "It contains electronic circuits",
       "It displays the result"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "“Contains” tells us which parts make up the computer."
   },
   {
     "lesson": 10,
@@ -701,7 +764,8 @@
       "executable as",
       "executing"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "To execute instructions is to carry them out."
   },
   {
     "lesson": 10,
@@ -712,7 +776,8 @@
       "accessibly",
       "accessing to"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "“Access to memory” names the ability to retrieve stored information."
   },
   {
     "lesson": 10,
@@ -723,7 +788,8 @@
       "Secret instructions",
       "Very large quantities"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "“Immense” emphasizes the unusually large volume of data."
   },
   {
     "lesson": 10,
@@ -734,7 +800,8 @@
       "Computers process instructions",
       "The process takes a minute"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "“The process” names the activity that takes a minute."
   },
   {
     "lesson": 10,
@@ -745,7 +812,8 @@
       "quickly",
       "can"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "“Quickly” tells us how fast the instructions are executed."
   },
   {
     "lesson": 10,
@@ -756,7 +824,8 @@
       "The machine is a calculation",
       "The machine estimates its worth"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "“Calculates” expresses the action named by “calculation”."
   },
   {
     "lesson": 10,
@@ -767,7 +836,8 @@
       "The ownership of the machines",
       "The accuracy of all results"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "“One step” and “several steps” compare how many steps each machine needs."
   },
   {
     "lesson": 11,
@@ -778,7 +848,8 @@
       "Predicting a topic",
       "Forming the sounds of words while reading"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "Vocalization happens when readers sound out the words they see."
   },
   {
     "lesson": 11,
@@ -789,7 +860,8 @@
       "Recognizing units of meaning",
       "Memorizing page numbers"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Linking phrases helps the reader see how groups of words convey ideas together."
   },
   {
     "lesson": 11,
@@ -800,7 +872,8 @@
       "The young engineer / tested the circuit",
       "The young engineer tested the / circuit"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "The break keeps the subject together and separates it from what the engineer did."
   },
   {
     "lesson": 11,
@@ -811,7 +884,8 @@
       "Read every word aloud twice",
       "Measure time alone"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "Checking a summary reveals which ideas the reader missed at the faster pace."
   },
   {
     "lesson": 11,
@@ -822,7 +896,8 @@
       "Counting its verbs",
       "Measuring its length"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "Restating the main point shows that you can make sense of the paragraph."
   },
   {
     "lesson": 11,
@@ -833,7 +908,8 @@
       "Previewing headings",
       "Understanding vocabulary"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "Going back over a line you already understand takes extra time."
   },
   {
     "lesson": 11,
@@ -844,7 +920,8 @@
       "Read only the last word of each line",
       "Slow down and trace how the claims connect"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "Reading slowly gives you time to see how each claim supports the next."
   },
   {
     "lesson": 12,
@@ -855,7 +932,8 @@
       "The dog has never met a person",
       "The dog is hungry"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "Backing away suggests caution, though the dog’s exact motive is unknown."
   },
   {
     "lesson": 12,
@@ -866,7 +944,8 @@
       "The school is permanently unsafe",
       "Someone has confessed"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "You can see the officers walking without guessing why they are there."
   },
   {
     "lesson": 12,
@@ -877,7 +956,8 @@
       "Everyone arrived by bus",
       "Rain will last all week"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "Wet umbrellas suggest recent rain, though other explanations are possible."
   },
   {
     "lesson": 12,
@@ -888,7 +968,8 @@
       "His coat has two pockets",
       "His appointment begins in two minutes"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "A two-minute deadline explains why Ali keeps checking the time."
   },
   {
     "lesson": 12,
@@ -899,7 +980,8 @@
       "Does it use the author's exact words?",
       "Which details support this conclusion?"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "A sound inference needs details from the text that support it."
   },
   {
     "lesson": 12,
@@ -910,7 +992,8 @@
       "The character wants quiet",
       "The character dislikes visitors"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Whispering near a sleeping baby suggests a wish to avoid waking it."
   },
   {
     "lesson": 12,
@@ -921,7 +1004,8 @@
       "Treat the inference as a quotation",
       "Assume the author made a mistake"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "A conclusion should account for new clues as well as earlier ones."
   },
   {
     "lesson": 13,
@@ -932,7 +1016,8 @@
       "The route is dull",
       "The station is charming"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "A timetable lists scheduled departures, so you can check the stated time."
   },
   {
     "lesson": 13,
@@ -943,7 +1028,8 @@
       "Three-storey",
       "Superb"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "“Superb” expresses the reviewer’s high opinion of something."
   },
   {
     "lesson": 13,
@@ -954,7 +1040,8 @@
       "The hall has 80 seats and a delightful design",
       "The seats are numbered"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "You can count the seats, while “delightful” expresses a personal judgment."
   },
   {
     "lesson": 13,
@@ -965,7 +1052,8 @@
       "Checking the cable",
       "Switching off the unit"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "“Before” places the cable check ahead of switching on the unit."
   },
   {
     "lesson": 13,
@@ -976,7 +1064,8 @@
       "Previously",
       "Eventually"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "“Meanwhile” introduces an event happening while another is in progress."
   },
   {
     "lesson": 13,
@@ -987,7 +1076,8 @@
       "A librarian's decorating preferences",
       "An opinion about libraries"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "The lending records show how many books went out during that month."
   },
   {
     "lesson": 13,
@@ -998,7 +1088,8 @@
       "The phrase mentions a campus",
       "It contains an adjective of size"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "People may judge buildings by different qualities, such as beauty or comfort."
   },
   {
     "lesson": 14,
@@ -1009,7 +1100,8 @@
       "She is particular about her routine",
       "She is baking a fresh loaf"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Trimming every edge shows that small details matter to her."
   },
   {
     "lesson": 14,
@@ -1020,7 +1112,8 @@
       "Mina was diligent",
       "Mina was conscientious"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "Counting twice lets readers infer that Mina is careful."
   },
   {
     "lesson": 14,
@@ -1031,7 +1124,8 @@
       "Vanity",
       "Indifference"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "Giving away part of his last slice shows a willingness to share even when he has little."
   },
   {
     "lesson": 14,
@@ -1042,7 +1136,8 @@
       "She travelled by bus",
       "She knew the clerk's name"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "Tapping and interrupting suggest that she finds waiting difficult."
   },
   {
     "lesson": 14,
@@ -1053,7 +1148,8 @@
       "Light and the cook",
       "The knife and a mirror"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "“Like” compares the shine of the knife to the reflection in a mirror."
   },
   {
     "lesson": 14,
@@ -1064,7 +1160,8 @@
       "Even so",
       "For instance"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "“For instance” signals that a specific example will follow."
   },
   {
     "lesson": 14,
@@ -1075,7 +1172,8 @@
       "He enforced every rule without exception",
       "He bought bread each morning"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Strict enforcement of every rule gives a concrete example of stern behaviour."
   },
   {
     "lesson": 15,
@@ -1086,7 +1184,8 @@
       "12 deaths in the whole country",
       "12 people in the age group"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "The table heading sets the unit for every value, including 12."
   },
   {
     "lesson": 15,
@@ -1097,7 +1196,8 @@
       "80 percent",
       "100 percent"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "The drop of 40 is half the original rate of 80."
   },
   {
     "lesson": 15,
@@ -1108,7 +1208,8 @@
       "The pneumonia label alone",
       "The pneumonia row and 1970 column"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "The row selects the cause and the column selects the year."
   },
   {
     "lesson": 15,
@@ -1119,7 +1220,8 @@
       "2.5",
       "14"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Divide the later rate by the earlier one to get 10 ÷ 4 = 2.5."
   },
   {
     "lesson": 15,
@@ -1130,7 +1232,8 @@
       "The rate rounds to zero at that precision",
       "The underlying count had to be zero"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Even a small positive rate such as 0.03 rounds to 0.0."
   },
   {
     "lesson": 15,
@@ -1141,7 +1244,8 @@
       "Only the number 20",
       "The lengths of the reports"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "Using the same population unit accounts for differences in town size."
   },
   {
     "lesson": 15,
@@ -1152,7 +1256,8 @@
       "It stayed constant",
       "It doubled each year"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "The value climbs from 8 to 12, then drops to 9."
   },
   {
     "lesson": 16,
@@ -1163,7 +1268,8 @@
       "Indifferent",
       "Sentimental"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "“Happiest evenings” shows fondness for memories of the house."
   },
   {
     "lesson": 16,
@@ -1174,7 +1280,8 @@
       "Optimistic",
       "Fearful"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "The speaker expects repairs to turn the house into a lovely home."
   },
   {
     "lesson": 16,
@@ -1185,7 +1292,8 @@
       "Amusement",
       "Admiration"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "“Ten years of promises” suggests bitterness about the long delay."
   },
   {
     "lesson": 16,
@@ -1196,7 +1304,8 @@
       "Later buses are obviously best",
       "Everyone ought to agree"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "The survey shows that 75 students finish too late to catch the last bus."
   },
   {
     "lesson": 16,
@@ -1207,7 +1316,8 @@
       "The library is open all night",
       "Classes should end earlier"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "The class schedule is the reason given for extending library hours."
   },
   {
     "lesson": 16,
@@ -1218,7 +1328,8 @@
       "That miserable hut",
       "Our cosy little home"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "“Our” suggests attachment and “cosy” gives the small space a warm feel."
   },
   {
     "lesson": 16,
@@ -1229,7 +1340,8 @@
       "Does the paragraph end with a noun?",
       "Does the evidence actually support the conclusion?"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "A reason is strong when it provides relevant support for the claim."
   },
   {
     "lesson": 17,
@@ -1240,7 +1352,8 @@
       "have",
       "were"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "The subject is the singular “list”, so it takes “is”."
   },
   {
     "lesson": 17,
@@ -1251,7 +1364,8 @@
       "from",
       "of"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "The pattern is “encourage someone to do something”."
   },
   {
     "lesson": 17,
@@ -1262,7 +1376,8 @@
       "Several",
       "Many"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "“The” points back to the syllabus already mentioned."
   },
   {
     "lesson": 17,
@@ -1273,7 +1388,8 @@
       "during",
       "whereas"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "“Whereas” contrasts the two groups’ study habits."
   },
   {
     "lesson": 17,
@@ -1284,7 +1400,8 @@
       "is",
       "be"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "With “neither … nor”, the nearer subject “essay” takes the singular verb “is”."
   },
   {
     "lesson": 17,
@@ -1295,7 +1412,8 @@
       "they",
       "he"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "“They” refers to the students who can explore their interests."
   },
   {
     "lesson": 17,
@@ -1306,7 +1424,8 @@
       "will analyse",
       "has been analysing since"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "“Last term” places the weekly action in the past."
   },
   {
     "lesson": 18,
@@ -1317,7 +1436,8 @@
       "Summarizing all paragraphs",
       "Finding how many bits make one byte"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "Scanning helps you locate one specific number in the passage."
   },
   {
     "lesson": 18,
@@ -1328,7 +1448,8 @@
       "Check every reference alphabetically",
       "Read its title, headings and topic sentences"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "Headings and topic sentences reveal the main ideas at a glance."
   },
   {
     "lesson": 18,
@@ -1339,7 +1460,8 @@
       "2,048",
       "16"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Twice 1,024 bytes gives 2,048 bytes."
   },
   {
     "lesson": 18,
@@ -1350,7 +1472,8 @@
       "Retrieval time",
       "Storage capacity"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "“The former” refers to the first of the two items listed."
   },
   {
     "lesson": 18,
@@ -1361,7 +1484,8 @@
       "Monitor",
       "Keyboard"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "CPU stands for central processing unit, another name for the processor."
   },
   {
     "lesson": 18,
@@ -1372,7 +1496,8 @@
       "Processing",
       "Data"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "“Temporarily” means the data are available for a limited time."
   },
   {
     "lesson": 18,
@@ -1383,7 +1508,8 @@
       "Read the glossary in reverse",
       "Skim the sections on both types"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "Skimming both sections gives a quick overview of the differences."
   },
   {
     "lesson": 19,
@@ -1394,7 +1520,8 @@
       "Several kinds of memory have distinct characteristics",
       "All computers have identical capacity"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "The main idea needs to cover all three types and their differences."
   },
   {
     "lesson": 19,
@@ -1405,7 +1532,8 @@
       "Giving an instruction",
       "Making a prediction"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "“In rows” tells us how the cells are positioned."
   },
   {
     "lesson": 19,
@@ -1416,7 +1544,8 @@
       "Explaining a word origin",
       "Giving a time estimate"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "“Unlike” highlights a difference between the device and core memory."
   },
   {
     "lesson": 19,
@@ -1427,7 +1556,8 @@
       "The unit is small",
       "Memory is needed"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "“One kind of” identifies core memory as a member of a larger category."
   },
   {
     "lesson": 19,
@@ -1438,7 +1568,8 @@
       "Keyboard layout",
       "Bubble memory"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "“Bubble memory” names the technology that stores data in magnetic bubbles."
   },
   {
     "lesson": 19,
@@ -1449,7 +1580,8 @@
       "Purpose",
       "An example"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "The clause after “so that” explains why the information must be kept."
   },
   {
     "lesson": 19,
@@ -1460,7 +1592,8 @@
       "Explains the term memory",
       "Specifies a quantity"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "“Storage for information” restates the meaning of “memory” in simpler words."
   },
   {
     "lesson": 20,
@@ -1471,7 +1604,8 @@
       "Translate code",
       "Print results"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "Knowing the required result helps the programmer choose the steps to reach it."
   },
   {
     "lesson": 20,
@@ -1482,7 +1616,8 @@
       "A single item of input",
       "An ordered set of steps to solve a problem"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "An algorithm specifies what to do and in what order."
   },
   {
     "lesson": 20,
@@ -1493,7 +1628,8 @@
       "A repair log",
       "Instructions in a programming language"
     ],
-    "a": 3
+    "a": 3,
+    "exp": "Coding expresses the algorithm’s steps in a programming language."
   },
   {
     "lesson": 20,
@@ -1504,7 +1640,8 @@
       "Input, output and storage devices",
       "Large, new and storage devices"
     ],
-    "a": 2
+    "a": 2,
+    "exp": "Each group describes what the devices do with information."
   },
   {
     "lesson": 20,
@@ -1515,7 +1652,8 @@
       "The act of entering data in general",
       "The choice of keyboard"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "The words after “resulted in” name the outcome of the mistake."
   },
   {
     "lesson": 20,
@@ -1526,7 +1664,8 @@
       "Stopped",
       "A file alone"
     ],
-    "a": 1
+    "a": 1,
+    "exp": "“Owing to” means “because of” and introduces the missing file as the reason."
   },
   {
     "lesson": 20,
@@ -1537,6 +1676,7 @@
       "The test passed despite the missing value",
       "The value was added after a successful test"
     ],
-    "a": 0
+    "a": 0,
+    "exp": "Both sentences identify the missing value as the cause of the failed test."
   }
 ]
