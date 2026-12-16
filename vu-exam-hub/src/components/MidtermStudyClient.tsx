@@ -509,6 +509,11 @@ export function MidtermStudyClient({
                 <h1 className="mb-7 font-sans text-2xl font-bold leading-tight tracking-[-0.02em] sm:text-3xl">
                   Midterm study guide
                 </h1>
+                {courseId === "mth202" && (
+                  <Link href="/courses/mth202/midterm/mock" className="my-5 inline-block rounded-lg bg-[var(--accent)] px-4 py-3 font-medium text-[var(--bg)]">
+                    Take the 60-minute mock exam →
+                  </Link>
+                )}
                 {courseId === "eng101" && (
                   <section className="mb-6 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5">
                     <h2 className="text-lg font-semibold">Understand → practise → test yourself</h2>
@@ -622,9 +627,9 @@ export function MidtermStudyClient({
                   topicId={currentTopic.id}
                   points={currentTopic.pts}
                 />
-                {courseId === "eng101" && currentTopic.sourceUrl && (
+                {currentTopic.sourceUrl && (
                   <a href={currentTopic.sourceUrl} target="_blank" rel="noreferrer" className="mt-5 block text-sm text-[var(--accent)] underline">
-                    Read the original: {currentTopic.sourceLabel} ↗
+                    {currentTopic.sourceLabel} ↗
                   </a>
                 )}
 

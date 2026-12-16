@@ -1,11 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BSSE_COURSES, getCourseById } from "@/data/courses";
-import cs101Data from "@/data/cs101-midterm.json";
-import cs201Data from "@/data/cs201-midterm.json";
-import eng101Data from "@/data/eng101-midterm.json";
+import { midtermBundles } from "@/data/midterm-bundles";
 import {
-  MidtermBundle,
   MidtermStudyClient,
 } from "@/components/MidtermStudyClient";
 
@@ -25,11 +22,11 @@ export default async function CourseMidtermPage({
     notFound();
   }
 
-  if (course.id === "cs101" || course.id === "cs201" || course.id === "eng101") {
+  if (midtermBundles[course.id]) {
     return (
       <MidtermStudyClient
         key={course.id}
-        data={(course.id === "eng101" ? eng101Data : course.id === "cs201" ? cs201Data : cs101Data) as MidtermBundle}
+        data={midtermBundles[course.id]}
         courseId={course.id}
         courseCode={course.code}
       />

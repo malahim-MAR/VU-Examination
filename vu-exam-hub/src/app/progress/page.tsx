@@ -2,9 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import cs101Data from "@/data/cs101-midterm.json";
-import cs201Data from "@/data/cs201-midterm.json";
-import eng101Data from "@/data/eng101-midterm.json";
+import { midtermBundles } from "@/data/midterm-bundles";
 
 interface StoredState {
   done: Record<number, boolean>;
@@ -20,6 +18,7 @@ export default function ProgressPage() {
         <select id="progress-course" value={courseId} onChange={(event) => setCourseId(event.target.value)} className="rounded-lg border border-black/15 bg-white p-2 text-sm text-black dark:bg-[#1C1C1E] dark:text-white">
           <option value="cs201">CS201 · Introduction to Programming</option>
           <option value="cs101">CS101 · Introduction to Computing</option>
+          <option value="mth202">MTH202 · Discrete Mathematics</option>
           <option value="eng101">ENG101 · English Comprehension</option>
         </select>
       </div>
@@ -30,7 +29,7 @@ export default function ProgressPage() {
 
 function CourseProgress({ courseId }: { courseId: string }) {
   const courseCode = courseId.toUpperCase();
-  const data = courseId === "eng101" ? eng101Data : courseId === "cs201" ? cs201Data : cs101Data;
+  const data = midtermBundles[courseId];
   const [state, setState] = useState<StoredState>({ done: {}, best: {} });
 
   useEffect(() => {

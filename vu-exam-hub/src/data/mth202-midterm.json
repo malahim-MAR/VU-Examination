@@ -1,0 +1,811 @@
+{
+  "study": {
+    "subject": "MTH202 · Discrete Mathematics",
+    "exam": "Fall 2026 · Lectures 1–22 · 60 minutes · 38 marks",
+    "chapters": [
+      {
+        "id": "mth-part-1",
+        "title": "Logic and circuits",
+        "range": "Lectures 1–6",
+        "topics": [
+          {
+            "id": "mth202-l1",
+            "num": 1,
+            "title": "Lecture 1 · Statements and connectives",
+            "sourceUrl": "/handouts/mth202/lecture1.pdf",
+            "sourceLabel": "Lecture 1 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Statements and connectives",
+                "text": "A statement has a definite truth value. A command or an open sentence such as x > 2 needs a different analysis. Negation reverses truth, conjunction requires both inputs, and inclusive disjunction requires at least one."
+              },
+              {
+                "heading": "Worked example",
+                "text": "Let p mean “the door is open” and q mean “the light is on”. The sentence “the door is open but the light is off” becomes p ∧ ¬q. With p true and q false, both conjuncts are true."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l2",
+            "num": 2,
+            "title": "Lecture 2 · Truth tables and equivalence",
+            "sourceUrl": "https://www.youtube.com/watch?v=vjF_x1sQ8R8",
+            "sourceLabel": "Lecture 2 video on YouTube",
+            "pts": [
+              {
+                "heading": "Truth tables and equivalence",
+                "text": "List all 2ⁿ assignments for n distinct variables. Evaluate inner operations first. Equivalent formulas have identical final columns on every row."
+              },
+              {
+                "heading": "Worked example",
+                "text": "For input pairs TT, TF, FT, FF, the column for ¬(p ∨ q) is F,F,F,T. The column for ¬p ∧ ¬q matches it row for row. This proves one of De Morgan’s laws."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l3",
+            "num": 3,
+            "title": "Lecture 3 · Implication and its variants",
+            "sourceUrl": "/handouts/mth202/lecture3.pdf",
+            "sourceLabel": "Lecture 3 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Implication and its variants",
+                "text": "The only false case of p → q has p true and q false. Rewrite it as ¬p ∨ q. Swap the propositions for the converse and negate both for the inverse."
+              },
+              {
+                "heading": "Worked example",
+                "text": "“If n is divisible by 4, n is even” has the equivalent contrapositive “If n is odd, n is not divisible by 4”. The converse fails at n = 6."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l4",
+            "num": 4,
+            "title": "Lecture 4 · Biconditionals",
+            "sourceUrl": "/handouts/mth202/lecture4.pdf",
+            "sourceLabel": "Lecture 4 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Biconditionals",
+                "text": "Read p ↔ q as two requirements, p → q and q → p. The biconditional holds when the inputs agree, including when both are false."
+              },
+              {
+                "heading": "Worked example",
+                "text": "For integers, n is even iff n + 1 is odd. Check both directions by writing an even n as 2k and an odd n + 1 as 2j + 1."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l5",
+            "num": 5,
+            "title": "Lecture 5 · Testing arguments",
+            "sourceUrl": "https://www.youtube.com/watch?v=85Dhj2I8fcA",
+            "sourceLabel": "Lecture 5 video on YouTube",
+            "pts": [
+              {
+                "heading": "Testing arguments",
+                "text": "Test validity by looking for a row with true premises and a false conclusion. One such row disproves validity. Modus ponens uses p → q and p to conclude q."
+              },
+              {
+                "heading": "Worked example",
+                "text": "“If the pump runs, the lamp lights. The lamp lights. Therefore the pump runs.” Set pump = false and lamp = true. Both premises hold while the conclusion fails."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l6",
+            "num": 6,
+            "title": "Lecture 6 · Logic gates and circuits",
+            "sourceUrl": "https://www.youtube.com/watch?v=S1ofeLmjyPc",
+            "sourceLabel": "Lecture 6 video on YouTube",
+            "pts": [
+              {
+                "heading": "Logic gates and circuits",
+                "text": "Label every wire with a Boolean expression. A NOT gate complements its input, AND requires both switches on, and OR needs at least one on. Build the expression from the inputs toward the output."
+              },
+              {
+                "heading": "Worked example",
+                "text": "Feed a and b into OR, then feed that output and ¬c into AND. The circuit computes (a ∨ b) ∧ ¬c. For inputs (0,1,0) its intermediate outputs are 1 and 1, giving 1."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mth-part-2",
+        "title": "Sets and counting",
+        "range": "Lectures 7–10",
+        "topics": [
+          {
+            "id": "mth202-l7",
+            "num": 7,
+            "title": "Lecture 7 · Sets and membership",
+            "sourceUrl": "/handouts/mth202/lecture7.pdf",
+            "sourceLabel": "Lecture 7 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Sets and membership",
+                "text": "A roster lists distinct elements. A set-builder description gives a membership rule. Use ∈ for membership and ⊆ when every member of one set belongs to another."
+              },
+              {
+                "heading": "Worked example",
+                "text": "Let A = {2,4,4}. Then A = {2,4}, so its cardinality is 2. The number 2 belongs to A and the singleton {2} is a proper subset of A."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l8",
+            "num": 8,
+            "title": "Lecture 8 · Set operations",
+            "sourceUrl": "/handouts/mth202/lecture8.pdf",
+            "sourceLabel": "Lecture 8 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Set operations",
+                "text": "Union includes elements in either set. Intersection keeps shared elements. A ∖ B keeps members of A outside B. Complement uses a specified universal set."
+              },
+              {
+                "heading": "Worked example",
+                "text": "For U = {1,2,3,4}, A = {1,3}, B = {2,3}, the union is {1,2,3}, the intersection is {3}, A ∖ B is {1}, and the complement of A is {2,4}."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l9",
+            "num": 9,
+            "title": "Lecture 9 · Proving set identities",
+            "sourceUrl": "/handouts/mth202/lecture9.pdf",
+            "sourceLabel": "Lecture 9 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Proving set identities",
+                "text": "To prove set equality, show membership in each side implies membership in the other. Alternatively rewrite with distributive, complement and identity laws."
+              },
+              {
+                "heading": "Worked example",
+                "text": "Distribute in (A ∩ B) ∪ (A ∩ Bᶜ) to obtain A ∩ (B ∪ Bᶜ). The bracket is U, so the expression reduces to A."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l10",
+            "num": 10,
+            "title": "Lecture 10 · Counting, partitions and power sets",
+            "sourceUrl": "https://www.youtube.com/watch?v=haxRdGn4gjI",
+            "sourceLabel": "Lecture 10 video on YouTube",
+            "pts": [
+              {
+                "heading": "Counting, partitions and power sets",
+                "text": "In a two-set Venn diagram subtract the overlap once from the sum of the two sizes. A partition covers a set with disjoint nonempty blocks. A power set contains all subsets."
+              },
+              {
+                "heading": "Worked example",
+                "text": "If 14 students take art, 9 take music and 4 take both, 19 take at least one. For S = {a,b}, the power set is {∅,{a},{b},{a,b}}, while {{a},{b}} is one partition."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mth-part-3",
+        "title": "Relations",
+        "range": "Lectures 11–14",
+        "topics": [
+          {
+            "id": "mth202-l11",
+            "num": 11,
+            "title": "Lecture 11 · Cartesian products and relations",
+            "sourceUrl": "/handouts/mth202/lecture11.pdf",
+            "sourceLabel": "Lecture 11 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Cartesian products and relations",
+                "text": "A × B contains ordered pairs with first entry in A and second in B. Any subset is a relation from A to B. A matrix marks a 1 in row a and column b precisely when aRb."
+              },
+              {
+                "heading": "Worked example",
+                "text": "For R = {(1,b),(2,b)} from {1,2} to {a,b}, both rows are [0,1]. Its domain is {1,2} and its range is {b}."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l12",
+            "num": 12,
+            "title": "Lecture 12 · Equivalence relations",
+            "sourceUrl": "/handouts/mth202/lecture12.pdf",
+            "sourceLabel": "Lecture 12 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Equivalence relations",
+                "text": "Reflexivity needs every diagonal pair. Symmetry needs a reverse for each pair. Transitivity needs the shortcut (a,c) whenever (a,b) and (b,c) occur. Equivalence requires all three."
+              },
+              {
+                "heading": "Worked example",
+                "text": "Same parity on integers is reflexive and symmetric. If x and y share parity and y and z share parity, x and z do too. The two equivalence classes are the even and odd integers."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l13",
+            "num": 13,
+            "title": "Lecture 13 · Partial orders",
+            "sourceUrl": "/handouts/mth202/lecture13.pdf",
+            "sourceLabel": "Lecture 13 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Partial orders",
+                "text": "Irreflexivity excludes every diagonal pair. Antisymmetry allows arrows both ways only between equal elements. A partial order is reflexive, antisymmetric and transitive."
+              },
+              {
+                "heading": "Worked example",
+                "text": "Set inclusion orders subsets of {1,2}. If A ⊆ B and B ⊆ A, they are equal. The singletons {1} and {2} are incomparable, so this order is partial."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l14",
+            "num": 14,
+            "title": "Lecture 14 · Operations on relations",
+            "sourceUrl": "/handouts/mth202/lecture14.pdf",
+            "sourceLabel": "Lecture 14 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Operations on relations",
+                "text": "Reverse each ordered pair to find the inverse. Take the complement relative to the full Cartesian product. For S ∘ R, follow R first and S second, matching the middle entry."
+              },
+              {
+                "heading": "Worked example",
+                "text": "If R = {(1,a),(2,b)} and S = {(a,u),(b,u)}, both paths terminate at u. Thus S ∘ R = {(1,u),(2,u)}."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mth-part-4",
+        "title": "Functions",
+        "range": "Lectures 15–18",
+        "topics": [
+          {
+            "id": "mth202-l15",
+            "num": 15,
+            "title": "Lecture 15 · Functions and images",
+            "sourceUrl": "/handouts/mth202/lecture15.pdf",
+            "sourceLabel": "Lecture 15 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Functions and images",
+                "text": "A function assigns exactly one output to every domain element. The range collects attained values. The preimage of a set collects every input whose output belongs to it."
+              },
+              {
+                "heading": "Worked example",
+                "text": "For f(x) = x² on the integers, the image of {−2,2,3} is {4,9}. The preimage of {9} is {−3,3}. Repeated outputs are allowed."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l16",
+            "num": 16,
+            "title": "Lecture 16 · Injection, surjection and bijection",
+            "sourceUrl": "/handouts/mth202/lecture16.pdf",
+            "sourceLabel": "Lecture 16 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Injection, surjection and bijection",
+                "text": "Test injectivity by assuming equal outputs and deriving equal inputs. Test surjectivity by solving f(x) = y for each y in the declared codomain. A bijection passes both tests."
+              },
+              {
+                "heading": "Worked example",
+                "text": "The map f(n) = 2n on integers is injective by cancellation. With codomain ℤ it misses 1. With codomain the even integers it is bijective."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l17",
+            "num": 17,
+            "title": "Lecture 17 · Inverses and composition",
+            "sourceUrl": "/handouts/mth202/lecture17.pdf",
+            "sourceLabel": "Lecture 17 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Inverses and composition",
+                "text": "For a bijection, solve y = f(x) for x to find the inverse. In (g ∘ f)(x), evaluate f first. Equal functions with the same domain and codomain agree at every input."
+              },
+              {
+                "heading": "Worked example",
+                "text": "Let f(x) = 2x + 1 and g(x) = x² on ℝ. Then (g ∘ f)(2) = 25 and (f ∘ g)(2) = 9. Solving y = 2x + 1 gives f⁻¹(y) = (y − 1)/2."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l18",
+            "num": 18,
+            "title": "Lecture 18 · Function algebra and cardinality",
+            "sourceUrl": "/handouts/mth202/lecture18.pdf",
+            "sourceLabel": "Lecture 18 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Function algebra and cardinality",
+                "text": "Add and multiply real-valued functions pointwise on their common domain. For a quotient also exclude zeros of the denominator. Two sets have the same cardinality when a bijection pairs their elements."
+              },
+              {
+                "heading": "Worked example",
+                "text": "The positive integers and positive even integers have equal cardinality. Pair n with 2n. Each even integer 2k has exactly one partner k."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mth-part-5",
+        "title": "Sequences, series and recursion",
+        "range": "Lectures 19–22",
+        "topics": [
+          {
+            "id": "mth202-l19",
+            "num": 19,
+            "title": "Lecture 19 · Arithmetic and geometric sequences",
+            "sourceUrl": "/handouts/mth202/lecture19.pdf",
+            "sourceLabel": "Lecture 19 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Arithmetic and geometric sequences",
+                "text": "For indices starting at 1, arithmetic terms follow aₙ = a₁ + (n − 1)d. Geometric terms follow aₙ = a₁rⁿ⁻¹. Check the first index before substituting."
+              },
+              {
+                "heading": "Worked example",
+                "text": "The list 6,10,14,… has d = 4 and a₅ = 6 + 4·4 = 22. The list 3,6,12,… has r = 2 and a₅ = 3·2⁴ = 48."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l20",
+            "num": 20,
+            "title": "Lecture 20 · Series and summation",
+            "sourceUrl": "/handouts/mth202/lecture20.pdf",
+            "sourceLabel": "Lecture 20 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Series and summation",
+                "text": "Expand the first and last summands to check bounds. An arithmetic sum is n(a₁ + aₙ)/2. A finite geometric sum is a₁(1 − rⁿ)/(1 − r) for r ≠ 1."
+              },
+              {
+                "heading": "Worked example",
+                "text": "For 3 + 6 + 12 + 24 the formula gives 3(1 − 2⁴)/(1 − 2) = 45. For an infinite geometric series with absolute ratio below 1, the sum is a₁/(1 − r)."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l21",
+            "num": 21,
+            "title": "Lecture 21 · Recursive functions and sequences",
+            "sourceUrl": "/handouts/mth202/lecture21.pdf",
+            "sourceLabel": "Lecture 21 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Recursive functions and sequences",
+                "text": "State initial values and a recurrence using smaller inputs. Each recursive evaluation must reach a base case. A two-term recurrence generally needs two starting values."
+              },
+              {
+                "heading": "Worked example",
+                "text": "With F₀ = F₁ = 1 and Fₙ = Fₙ₋₁ + Fₙ₋₂, compute F₂ = 2, F₃ = 3 and F₄ = 5. For factorial the single base 0! = 1 gives 3! = 3·2·1·1 = 6."
+              }
+            ]
+          },
+          {
+            "id": "mth202-l22",
+            "num": 22,
+            "title": "Lecture 22 · Recursive sets and expressions",
+            "sourceUrl": "/handouts/mth202/lecture22.pdf",
+            "sourceLabel": "Lecture 22 handout (PDF)",
+            "pts": [
+              {
+                "heading": "Recursive sets and expressions",
+                "text": "Give initial members, construction rules and a restriction that only objects generated by the rules belong. To establish membership, exhibit a finite sequence of rule applications."
+              },
+              {
+                "heading": "Worked example",
+                "text": "Start with the empty string ε and allow w ↦ (w). This yields ε, (), (()), ((())), … . Every nonempty generated string has one outer pair surrounding a smaller generated string. The rule alone cannot generate ()()."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quizzes": [
+    {
+      "from": 1,
+      "to": 6,
+      "qs": [
+        {
+          "lesson": 1,
+          "q": "Which sentence has a truth value without assigning a variable?",
+          "opts": [
+            "Open the gate.",
+            "Is it noon?",
+            "11 is prime.",
+            "x > 4."
+          ],
+          "a": 2,
+          "exp": "A statement can be assigned true or false. The first sentence asserts a fact about 11."
+        },
+        {
+          "lesson": 2,
+          "q": "Which expression is equivalent to ¬(p ∧ q)?",
+          "opts": [
+            "¬p ∧ ¬q",
+            "¬p ∨ ¬q",
+            "p ∨ q",
+            "p ∧ ¬q"
+          ],
+          "a": 1,
+          "exp": "De Morgan’s law negates each input and changes conjunction to disjunction."
+        },
+        {
+          "lesson": 3,
+          "q": "When is p → q false?",
+          "opts": [
+            "p true, q false",
+            "Both true",
+            "Both false",
+            "p false, q true"
+          ],
+          "a": 0,
+          "exp": "An implication fails precisely when its hypothesis holds and its conclusion fails."
+        },
+        {
+          "lesson": 4,
+          "q": "For inputs TT, TF, FT, FF, which column gives p ↔ q?",
+          "opts": [
+            "TTTF",
+            "FTTF",
+            "TFFF",
+            "TFFT"
+          ],
+          "a": 3,
+          "exp": "The first and last assignments have matching truth values."
+        },
+        {
+          "lesson": 5,
+          "q": "Which assignment disproves the argument p → q, q, therefore p?",
+          "opts": [
+            "Both false",
+            "Both true",
+            "p false, q true",
+            "p true, q false"
+          ],
+          "a": 2,
+          "exp": "This row makes both premises true while p is false."
+        },
+        {
+          "lesson": 6,
+          "q": "A NAND gate negates an AND result. Which inputs give output 0?",
+          "opts": [
+            "1 and 0",
+            "1 and 1",
+            "0 and 1",
+            "0 and 0"
+          ],
+          "a": 1,
+          "exp": "AND produces 1 only with two 1s. Its negation then gives 0."
+        },
+        {
+          "lesson": 2,
+          "q": "How many truth-table rows are needed for a formula with four distinct variables?",
+          "opts": [
+            "16",
+            "4",
+            "8",
+            "32"
+          ],
+          "a": 0,
+          "exp": "Each variable takes two values independently, giving 2⁴ assignments."
+        },
+        {
+          "lesson": 5,
+          "q": "From p → q and ¬q, which conclusion follows?",
+          "opts": [
+            "p",
+            "q",
+            "p ∧ q",
+            "¬p"
+          ],
+          "a": 3,
+          "exp": "If p held, q would hold. The premises therefore force ¬p by modus tollens."
+        }
+      ]
+    },
+    {
+      "from": 7,
+      "to": 10,
+      "qs": [
+        {
+          "lesson": 7,
+          "q": "How many elements does {1,{1},1} contain?",
+          "opts": [
+            "2",
+            "1",
+            "3",
+            "0"
+          ],
+          "a": 0,
+          "exp": "The number 1 and its singleton set are distinct. Repeating 1 adds no element."
+        },
+        {
+          "lesson": 8,
+          "q": "If A = {1,3,5} and B = {3,4}, what is A ∖ B?",
+          "opts": [
+            "{4}",
+            "{3}",
+            "{1,3,4,5}",
+            "{1,5}"
+          ],
+          "a": 3,
+          "exp": "Remove the common element 3 from A."
+        },
+        {
+          "lesson": 9,
+          "q": "Simplify A ∩ (A ∪ B).",
+          "opts": [
+            "B",
+            "A ∪ B",
+            "A",
+            "∅"
+          ],
+          "a": 2,
+          "exp": "Every member of A already belongs to the union. Intersecting keeps exactly A."
+        },
+        {
+          "lesson": 10,
+          "q": "How many subsets does a four-element set have?",
+          "opts": [
+            "8",
+            "16",
+            "4",
+            "24"
+          ],
+          "a": 1,
+          "exp": "Each element has two independent choices, included or excluded, giving 2⁴ subsets."
+        },
+        {
+          "lesson": 10,
+          "q": "In a group of 30, 18 study logic, 12 study sets, and 7 study both. How many study neither?",
+          "opts": [
+            "0",
+            "5",
+            "7",
+            "11"
+          ],
+          "a": 2,
+          "exp": "There are 18 + 12 − 7 = 23 in the union, leaving 7 outside it."
+        }
+      ]
+    },
+    {
+      "from": 11,
+      "to": 14,
+      "qs": [
+        {
+          "lesson": 11,
+          "q": "How many relations are possible from a two-element set to a three-element set?",
+          "opts": [
+            "64",
+            "6",
+            "8",
+            "9"
+          ],
+          "a": 0,
+          "exp": "The Cartesian product contains six pairs. Any subset of those six pairs defines a relation."
+        },
+        {
+          "lesson": 12,
+          "q": "Which requirement is missing if a relation has all loops and reverse edges but lacks a required two-step shortcut?",
+          "opts": [
+            "Symmetry",
+            "Reflexivity",
+            "Nonempty domain",
+            "Transitivity"
+          ],
+          "a": 3,
+          "exp": "Transitivity requires the direct edge from the beginning to the end of each two-step path."
+        },
+        {
+          "lesson": 13,
+          "q": "Which relation on integers is a partial order?",
+          "opts": [
+            "≠",
+            "<",
+            "≤",
+            "Has the same parity as"
+          ],
+          "a": 2,
+          "exp": "The usual ≤ is reflexive, antisymmetric and transitive. Distinct integers can have the same parity."
+        },
+        {
+          "lesson": 14,
+          "q": "R contains (2,a) and S contains (a,7). Which pair must S ∘ R contain?",
+          "opts": [
+            "(7,2)",
+            "(2,7)",
+            "(a,a)",
+            "(2,a)"
+          ],
+          "a": 1,
+          "exp": "The middle value a links input 2 to output 7."
+        }
+      ]
+    },
+    {
+      "from": 15,
+      "to": 18,
+      "qs": [
+        {
+          "lesson": 15,
+          "q": "For f(x) = x² on ℝ, what is the preimage of {4}?",
+          "opts": [
+            "{−2,2}",
+            "{2}",
+            "{16}",
+            "{−4,4}"
+          ],
+          "a": 0,
+          "exp": "Solve x² = 4 and retain both real roots."
+        },
+        {
+          "lesson": 16,
+          "q": "Which function from ℤ to ℤ is bijective?",
+          "opts": [
+            "f(n) = 2n",
+            "f(n) = n²",
+            "f(n) = 0",
+            "f(n) = n − 3"
+          ],
+          "a": 3,
+          "exp": "For any integer y, exactly one integer n = y + 3 maps to it."
+        },
+        {
+          "lesson": 17,
+          "q": "If f(x) = x + 3 and g(x) = 2x, find (g ∘ f)(4).",
+          "opts": [
+            "11",
+            "8",
+            "14",
+            "7"
+          ],
+          "a": 2,
+          "exp": "First evaluate f(4) = 7. Applying g doubles 7."
+        },
+        {
+          "lesson": 18,
+          "q": "For f(x) = 1 and g(x) = x − 2 on ℝ, which x must be excluded from f/g?",
+          "opts": [
+            "−2",
+            "2",
+            "0",
+            "1"
+          ],
+          "a": 1,
+          "exp": "At x = 2 the denominator vanishes, so division is undefined."
+        },
+        {
+          "lesson": 16,
+          "q": "Which change makes x ↦ x² bijective when its codomain is the nonnegative reals?",
+          "opts": [
+            "Use all reals as domain.",
+            "Use the nonnegative reals as domain.",
+            "Use all integers as domain.",
+            "Use the positive integers as domain."
+          ],
+          "a": 1,
+          "exp": "Each nonnegative real y has exactly one nonnegative square root."
+        }
+      ]
+    },
+    {
+      "from": 19,
+      "to": 22,
+      "qs": [
+        {
+          "lesson": 19,
+          "q": "What is the eighth term of 5,8,11,… if the difference stays constant?",
+          "opts": [
+            "26",
+            "29",
+            "24",
+            "21"
+          ],
+          "a": 0,
+          "exp": "Starting at term 1, take seven steps of size 3 to obtain 5 + 21."
+        },
+        {
+          "lesson": 20,
+          "q": "Find the sum of 8 + 4 + 2 + 1 + … .",
+          "opts": [
+            "15",
+            "12",
+            "The series diverges.",
+            "16"
+          ],
+          "a": 3,
+          "exp": "The common ratio is 1/2. The infinite sum is 8/(1 − 1/2)."
+        },
+        {
+          "lesson": 21,
+          "q": "If b₀ = 2 and bₙ = 3bₙ₋₁ + 1 for n ≥ 1, find b₂.",
+          "opts": [
+            "19",
+            "7",
+            "22",
+            "21"
+          ],
+          "a": 2,
+          "exp": "The first step gives 7 and the second gives 3·7 + 1 = 22."
+        },
+        {
+          "lesson": 22,
+          "q": "Start a set at 2 and repeatedly add 3. Which number belongs?",
+          "opts": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
+          "a": 1,
+          "exp": "Generated values are 2 + 3k for nonnegative integers k. Four steps yield 14."
+        },
+        {
+          "lesson": 20,
+          "q": "Evaluate Σ from k = 2 to 5 of (2k − 1).",
+          "opts": [
+            "24",
+            "25",
+            "16",
+            "15"
+          ],
+          "a": 0,
+          "exp": "The four terms are 3, 5, 7 and 9. Their sum is 24."
+        }
+      ]
+    }
+  ],
+  "examNotes": [
+    "Section A offers 27 MCQs. Each correct answer earns one mark, up to 22 marks.",
+    "Section B offers three 3-mark questions and three 5-mark questions. Attempt at most two in each category for up to 16 marks.",
+    "Semester work carries 40% overall. Quizzes and assignments carry 10–20% and the mid-semester examination carries 20–30%. The end-semester examination carries the remaining 60%.",
+    "The mock uses the original practice questions below. Use the marking guides to assess your written solutions."
+  ],
+  "subjective": [
+    {
+      "marks": 3,
+      "question": "Write the converse and contrapositive of “If n is divisible by 6, n is divisible by 3”. Give an integer counterexample to the converse.",
+      "answer": "1 mark · Converse: if 3 divides n, then 6 divides n.\n1 mark · Contrapositive: if 3 does not divide n, then 6 does not divide n.\n1 mark · n = 3 satisfies the converse hypothesis but fails its conclusion."
+    },
+    {
+      "marks": 3,
+      "question": "In a class of 40, 22 students use Python, 18 use Java and 8 use both. Find the numbers using only Python, either language, and neither.",
+      "answer": "1 mark · Python only = 22 − 8 = 14.\n1 mark · Union = 22 + 18 − 8 = 32.\n1 mark · Neither = 40 − 32 = 8."
+    },
+    {
+      "marks": 3,
+      "question": "A sequence has a₁ = 4 and aₙ = 2aₙ₋₁ − 1 for n ≥ 2. Calculate its next three terms and show each substitution.",
+      "answer": "1 mark · a₂ = 2(4) − 1 = 7.\n1 mark · a₃ = 2(7) − 1 = 13.\n1 mark · a₄ = 2(13) − 1 = 25."
+    },
+    {
+      "marks": 5,
+      "question": "On {1,2,3}, let xRy mean x and y have the same parity. List the pairs, prove equivalence, and give the classes.",
+      "answer": "1 mark · R = {(1,1),(1,3),(2,2),(3,1),(3,3)}.\n1 mark · Every element has its own parity, giving reflexivity.\n1 mark · Sharing parity works in either direction, giving symmetry.\n1 mark · If x shares parity with y and y with z, all three share parity, giving transitivity.\n1 mark · The classes are {1,3} and {2}."
+    },
+    {
+      "marks": 5,
+      "question": "Prove f(x) = 3x − 2 from ℝ to ℝ is bijective. Find its inverse and check both compositions.",
+      "answer": "1 mark · Equal outputs give 3a − 2 = 3b − 2, hence a = b.\n1 mark · For any real y, the real x = (y + 2)/3 satisfies f(x) = y.\n1 mark · Together these establish bijectivity, with f⁻¹(y) = (y + 2)/3.\n1 mark · f⁻¹(f(x)) = (3x − 2 + 2)/3 = x.\n1 mark · f(f⁻¹(y)) = 3((y + 2)/3) − 2 = y."
+    },
+    {
+      "marks": 5,
+      "question": "A theatre has 12 rows. The first has 8 seats and each later row has 3 more seats than the preceding row. Derive the nth term, find the last row size, and calculate the total.",
+      "answer": "1 mark · This is arithmetic with common difference 3.\n1 mark · Row n has 8 + 3(n − 1) seats.\n1 mark · Row 12 has 8 + 33 = 41 seats.\n1 mark · Sum = 12(8 + 41)/2.\n1 mark · The theatre has 294 seats."
+    }
+  ]
+}
